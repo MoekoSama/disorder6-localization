@@ -1,0 +1,4506 @@
+{
+  "project": "DISORDER6",
+  "schema_version": "3.0-byte-exact-pascal-verified",
+  "old_zh_trusted": false,
+  "total_unique_name_cards": 114,
+  "name_cards": [
+    {
+      "field": "$nwws",
+      "display_name_jp": "ジョー",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 6,
+      "full_max_bytes": 12,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 5768,
+      "xbox360_occurrences": 5768,
+      "ps3_old_zh": "乔",
+      "xbox360_old_zh": "乔",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x330bc3",
+          "tag_off": "0xe00",
+          "text_start": "0xe06",
+          "text_end": "0xe0c",
+          "after_4bytes_hex": "02802c0c"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x330bc3",
+          "tag_off": "0xf42",
+          "text_start": "0xf48",
+          "text_end": "0xf4e",
+          "after_4bytes_hex": "12804c0e"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x330bc3",
+          "tag_off": "0x106e",
+          "text_start": "0x1074",
+          "text_end": "0x107a",
+          "after_4bytes_hex": "12803010"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "シーナ",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 6,
+      "full_max_bytes": 12,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 1003,
+      "xbox360_occurrences": 1003,
+      "ps3_old_zh": "希娜",
+      "xbox360_old_zh": "希娜",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x330bc3",
+          "tag_off": "0x12e5",
+          "text_start": "0x12eb",
+          "text_end": "0x12f1",
+          "after_4bytes_hex": "12801c14"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x330bc3",
+          "tag_off": "0x15af",
+          "text_start": "0x15b5",
+          "text_end": "0x15bb",
+          "after_4bytes_hex": "3180d817"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x330bc3",
+          "tag_off": "0x16c3",
+          "text_start": "0x16c9",
+          "text_end": "0x16cf",
+          "after_4bytes_hex": "3180b018"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "シーナ",
+      "embedded_sub_tag": "$Tdid6:粃",
+      "display_max_bytes": 6,
+      "full_max_bytes": 22,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 915,
+      "xbox360_occurrences": 915,
+      "ps3_old_zh": "希娜",
+      "xbox360_old_zh": "希娜",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x3ab8eb",
+          "tag_off": "0x864",
+          "text_start": "0x86a",
+          "text_end": "0x870",
+          "after_4bytes_hex": "02802c06"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3ab8eb",
+          "tag_off": "0x1380",
+          "text_start": "0x1386",
+          "text_end": "0x138c",
+          "after_4bytes_hex": "02802410"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3ab8eb",
+          "tag_off": "0x1574",
+          "text_start": "0x157a",
+          "text_end": "0x1580",
+          "after_4bytes_hex": "35805012"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "ヒナコ",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 6,
+      "full_max_bytes": 12,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 766,
+      "xbox360_occurrences": 766,
+      "ps3_old_zh": "雏子",
+      "xbox360_old_zh": "雏子",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x3953e3",
+          "tag_off": "0xcf4",
+          "text_start": "0xcfa",
+          "text_end": "0xd00",
+          "after_4bytes_hex": "0c80340e"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3953e3",
+          "tag_off": "0xfc7",
+          "text_start": "0xfcd",
+          "text_end": "0xfd3",
+          "after_4bytes_hex": "02803010"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3953e3",
+          "tag_off": "0x11b3",
+          "text_start": "0x11b9",
+          "text_end": "0x11bf",
+          "after_4bytes_hex": "2180c412"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "アユミ",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 6,
+      "full_max_bytes": 12,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 724,
+      "xbox360_occurrences": 724,
+      "ps3_old_zh": "亚由美",
+      "xbox360_old_zh": "亚由美",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x3b24b7",
+          "tag_off": "0x896",
+          "text_start": "0x89c",
+          "text_end": "0x8a2",
+          "after_4bytes_hex": "2a80080a"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3b24b7",
+          "tag_off": "0x97d",
+          "text_start": "0x983",
+          "text_end": "0x989",
+          "after_4bytes_hex": "0280fc0a"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3b24b7",
+          "tag_off": "0xb77",
+          "text_start": "0xb7d",
+          "text_end": "0xb83",
+          "after_4bytes_hex": "2a80cc0d"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "ゲンジ",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 6,
+      "full_max_bytes": 12,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 688,
+      "xbox360_occurrences": 688,
+      "ps3_old_zh": "源氏",
+      "xbox360_old_zh": "源氏",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x3b24b7",
+          "tag_off": "0x3945",
+          "text_start": "0x394b",
+          "text_end": "0x3951",
+          "after_4bytes_hex": "2a805c46"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3b24b7",
+          "tag_off": "0x3b0c",
+          "text_start": "0x3b12",
+          "text_end": "0x3b18",
+          "after_4bytes_hex": "2a807048"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3b24b7",
+          "tag_off": "0x3c78",
+          "text_start": "0x3c7e",
+          "text_end": "0x3c84",
+          "after_4bytes_hex": "0c80fc49"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "シーナ",
+      "embedded_sub_tag": "$Tdid6:マリカ",
+      "display_max_bytes": 6,
+      "full_max_bytes": 26,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 664,
+      "xbox360_occurrences": 664,
+      "ps3_old_zh": "希娜",
+      "xbox360_old_zh": "希娜",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x37db83",
+          "tag_off": "0xdc5a",
+          "text_start": "0xdc60",
+          "text_end": "0xdc66",
+          "after_4bytes_hex": "2680d8e0"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x37db83",
+          "tag_off": "0xe4fb",
+          "text_start": "0xe501",
+          "text_end": "0xe507",
+          "after_4bytes_hex": "2680c4ea"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x37db83",
+          "tag_off": "0xe636",
+          "text_start": "0xe63c",
+          "text_end": "0xe642",
+          "after_4bytes_hex": "268020ec"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "コバヤカワ",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 10,
+      "full_max_bytes": 16,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 556,
+      "xbox360_occurrences": 556,
+      "ps3_old_zh": "小早川",
+      "xbox360_old_zh": "小早川",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x37db83",
+          "tag_off": "0xaf23",
+          "text_start": "0xaf29",
+          "text_end": "0xaf33",
+          "after_4bytes_hex": "268020b5"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x37db83",
+          "tag_off": "0xb028",
+          "text_start": "0xb02e",
+          "text_end": "0xb038",
+          "after_4bytes_hex": "268010b6"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x37db83",
+          "tag_off": "0xb0e2",
+          "text_start": "0xb0e8",
+          "text_end": "0xb0f2",
+          "after_4bytes_hex": "268090b6"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "マリヲ",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 6,
+      "full_max_bytes": 12,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 425,
+      "xbox360_occurrences": 425,
+      "ps3_old_zh": "真理夫",
+      "xbox360_old_zh": "真理夫",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x37db83",
+          "tag_off": "0x403f",
+          "text_start": "0x4045",
+          "text_end": "0x404b",
+          "after_4bytes_hex": "0c80b049"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x37db83",
+          "tag_off": "0x4897",
+          "text_start": "0x489d",
+          "text_end": "0x48a3",
+          "after_4bytes_hex": "2680c450"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x37db83",
+          "tag_off": "0x495b",
+          "text_start": "0x4961",
+          "text_end": "0x4967",
+          "after_4bytes_hex": "26806051"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "ダテ",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 4,
+      "full_max_bytes": 10,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 346,
+      "xbox360_occurrences": 346,
+      "ps3_old_zh": "伊达",
+      "xbox360_old_zh": "伊达",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x37db83",
+          "tag_off": "0xb56e",
+          "text_start": "0xb574",
+          "text_end": "0xb578",
+          "after_4bytes_hex": "2680bcba"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x37db83",
+          "tag_off": "0xb66d",
+          "text_start": "0xb673",
+          "text_end": "0xb677",
+          "after_4bytes_hex": "268074bb"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x37db83",
+          "tag_off": "0xbbe4",
+          "text_start": "0xbbea",
+          "text_end": "0xbbee",
+          "after_4bytes_hex": "0c807cbf"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "ルミ",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 4,
+      "full_max_bytes": 10,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 343,
+      "xbox360_occurrences": 343,
+      "ps3_old_zh": "露米",
+      "xbox360_old_zh": "露米",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x3e0363",
+          "tag_off": "0x2cf9",
+          "text_start": "0x2cff",
+          "text_end": "0x2d03",
+          "after_4bytes_hex": "22809833"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3e0363",
+          "tag_off": "0x2f4e",
+          "text_start": "0x2f54",
+          "text_end": "0x2f58",
+          "after_4bytes_hex": "16809036"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3e0363",
+          "tag_off": "0x30fb",
+          "text_start": "0x3101",
+          "text_end": "0x3105",
+          "after_4bytes_hex": "1680a438"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "シーナ",
+      "embedded_sub_tag": "$Tdid6:ハヤト",
+      "display_max_bytes": 6,
+      "full_max_bytes": 26,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 320,
+      "xbox360_occurrences": 320,
+      "ps3_old_zh": "希娜",
+      "xbox360_old_zh": "希娜",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x3e0363",
+          "tag_off": "0x2766",
+          "text_start": "0x276c",
+          "text_end": "0x2772",
+          "after_4bytes_hex": "0280382c"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3e0363",
+          "tag_off": "0x29ea",
+          "text_start": "0x29f0",
+          "text_end": "0x29f6",
+          "after_4bytes_hex": "1680f82f"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3e0363",
+          "tag_off": "0x2c61",
+          "text_start": "0x2c67",
+          "text_end": "0x2c6d",
+          "after_4bytes_hex": "1680fc32"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "シーナ",
+      "embedded_sub_tag": "$Tdid6:ユーノ",
+      "display_max_bytes": 6,
+      "full_max_bytes": 26,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 308,
+      "xbox360_occurrences": 308,
+      "ps3_old_zh": "希娜",
+      "xbox360_old_zh": "希娜",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x3953e3",
+          "tag_off": "0x7bb6",
+          "text_start": "0x7bbc",
+          "text_end": "0x7bc2",
+          "after_4bytes_hex": "2180f89a"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3953e3",
+          "tag_off": "0x7d36",
+          "text_start": "0x7d3c",
+          "text_end": "0x7d42",
+          "after_4bytes_hex": "2180989c"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3953e3",
+          "tag_off": "0x866f",
+          "text_start": "0x8675",
+          "text_end": "0x867b",
+          "after_4bytes_hex": "0c80709f"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "ヤス",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 4,
+      "full_max_bytes": 10,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 234,
+      "xbox360_occurrences": 234,
+      "ps3_old_zh": "康",
+      "xbox360_old_zh": "康",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x42012b",
+          "tag_off": "0xbd3b",
+          "text_start": "0xbd41",
+          "text_end": "0xbd45",
+          "after_4bytes_hex": "2080e0f2"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x42012b",
+          "tag_off": "0xc04f",
+          "text_start": "0xc055",
+          "text_end": "0xc059",
+          "after_4bytes_hex": "1680dcf6"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x42012b",
+          "tag_off": "0xc239",
+          "text_start": "0xc23f",
+          "text_end": "0xc243",
+          "after_4bytes_hex": "2080f4f9"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "タツ",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 4,
+      "full_max_bytes": 10,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 205,
+      "xbox360_occurrences": 205,
+      "ps3_old_zh": "龙",
+      "xbox360_old_zh": "龙",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x42012b",
+          "tag_off": "0x21de",
+          "text_start": "0x21e4",
+          "text_end": "0x21e8",
+          "after_4bytes_hex": "2080002a"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x42012b",
+          "tag_off": "0x24c9",
+          "text_start": "0x24cf",
+          "text_end": "0x24d3",
+          "after_4bytes_hex": "1680442e"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x42012b",
+          "tag_off": "0x2928",
+          "text_start": "0x292e",
+          "text_end": "0x2932",
+          "after_4bytes_hex": "16808c35"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "マキ",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 4,
+      "full_max_bytes": 10,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 152,
+      "xbox360_occurrences": 152,
+      "ps3_old_zh": "真纪",
+      "xbox360_old_zh": "真纪",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x3a5c77",
+          "tag_off": "0x4c3c",
+          "text_start": "0x4c42",
+          "text_end": "0x4c46",
+          "after_4bytes_hex": "3780cc4b"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3a5c77",
+          "tag_off": "0x5111",
+          "text_start": "0x5117",
+          "text_end": "0x511b",
+          "after_4bytes_hex": "0c80c04f"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3a5c77",
+          "tag_off": "0x542e",
+          "text_start": "0x5434",
+          "text_end": "0x5438",
+          "after_4bytes_hex": "3780b853"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "キューティー",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 12,
+      "full_max_bytes": 18,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 141,
+      "xbox360_occurrences": 141,
+      "ps3_old_zh": "俏蒂",
+      "xbox360_old_zh": "俏蒂",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x49987b",
+          "tag_off": "0x7e49",
+          "text_start": "0x7e4f",
+          "text_end": "0x7e5b",
+          "after_4bytes_hex": "18807c94"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x49987b",
+          "tag_off": "0x7f97",
+          "text_start": "0x7f9d",
+          "text_end": "0x7fa9",
+          "after_4bytes_hex": "0280a895"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x49987b",
+          "tag_off": "0x8107",
+          "text_start": "0x810d",
+          "text_end": "0x8119",
+          "after_4bytes_hex": "02805c97"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "シマヅ",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 6,
+      "full_max_bytes": 12,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 127,
+      "xbox360_occurrences": 127,
+      "ps3_old_zh": "岛津",
+      "xbox360_old_zh": "岛津",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x3fad53",
+          "tag_off": "0x1730",
+          "text_start": "0x1736",
+          "text_end": "0x173c",
+          "after_4bytes_hex": "0280c012"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3fad53",
+          "tag_off": "0x17f8",
+          "text_start": "0x17fe",
+          "text_end": "0x1804",
+          "after_4bytes_hex": "2180a813"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3fad53",
+          "tag_off": "0x18e8",
+          "text_start": "0x18ee",
+          "text_end": "0x18f4",
+          "after_4bytes_hex": "2180d814"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "少女",
+      "embedded_sub_tag": "$Tdid6:シーナ",
+      "display_max_bytes": 4,
+      "full_max_bytes": 24,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 125,
+      "xbox360_occurrences": 125,
+      "ps3_old_zh": "少女",
+      "xbox360_old_zh": "少女",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x3636d7",
+          "tag_off": "0x814c",
+          "text_start": "0x8152",
+          "text_end": "0x8156",
+          "after_4bytes_hex": "1b80f46f"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3636d7",
+          "tag_off": "0x828d",
+          "text_start": "0x8293",
+          "text_end": "0x8297",
+          "after_4bytes_hex": "1b806071"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3636d7",
+          "tag_off": "0x862a",
+          "text_start": "0x8630",
+          "text_end": "0x8634",
+          "after_4bytes_hex": "1080a077"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "ジンナイ",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 8,
+      "full_max_bytes": 14,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 122,
+      "xbox360_occurrences": 122,
+      "ps3_old_zh": "阵内",
+      "xbox360_old_zh": "阵内",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x51f4cb",
+          "tag_off": "0x20db",
+          "text_start": "0x20e1",
+          "text_end": "0x20e9",
+          "after_4bytes_hex": "02800026"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x5a4dd3",
+          "tag_off": "0x37f0",
+          "text_start": "0x37f6",
+          "text_end": "0x37fe",
+          "after_4bytes_hex": "0280444d"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x5b76ff",
+          "tag_off": "0x719c",
+          "text_start": "0x71a2",
+          "text_end": "0x71aa",
+          "after_4bytes_hex": "02808884"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "シーナ",
+      "embedded_sub_tag": "$Tdid6:ユミコ",
+      "display_max_bytes": 6,
+      "full_max_bytes": 26,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 94,
+      "xbox360_occurrences": 94,
+      "ps3_old_zh": "希娜",
+      "xbox360_old_zh": "希娜",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x73b0fb",
+          "tag_off": "0x127ae",
+          "text_start": "0x127b4",
+          "text_end": "0x127ba",
+          "after_4bytes_hex": "2480b431"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x73b0fb",
+          "tag_off": "0x12a13",
+          "text_start": "0x12a19",
+          "text_end": "0x12a1f",
+          "after_4bytes_hex": "24807434"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x7776eb",
+          "tag_off": "0x76f1",
+          "text_start": "0x76f7",
+          "text_end": "0x76fd",
+          "after_4bytes_hex": "3b80f880"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "黒ずくめの女",
+      "embedded_sub_tag": "$Tdid6:アユミ",
+      "display_max_bytes": 12,
+      "full_max_bytes": 32,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 76,
+      "xbox360_occurrences": 76,
+      "ps3_old_zh": "黑衣女子",
+      "xbox360_old_zh": "黑衣女子",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x4a38cf",
+          "tag_off": "0x96ca",
+          "text_start": "0x96d0",
+          "text_end": "0x96dc",
+          "after_4bytes_hex": "278030cb"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x4a38cf",
+          "tag_off": "0x97e5",
+          "text_start": "0x97eb",
+          "text_end": "0x97f7",
+          "after_4bytes_hex": "278030cc"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x4a38cf",
+          "tag_off": "0x9b64",
+          "text_start": "0x9b6a",
+          "text_end": "0x9b76",
+          "after_4bytes_hex": "278078d0"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "？？？",
+      "embedded_sub_tag": "$Tdid6:ジョー",
+      "display_max_bytes": 6,
+      "full_max_bytes": 26,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 54,
+      "xbox360_occurrences": 54,
+      "ps3_old_zh": "？？？",
+      "xbox360_old_zh": "？？？",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x3636d7",
+          "tag_off": "0x259",
+          "text_start": "0x25f",
+          "text_end": "0x265",
+          "after_4bytes_hex": "02809801"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3636d7",
+          "tag_off": "0xdb8",
+          "text_start": "0xdbe",
+          "text_end": "0xdc4",
+          "after_4bytes_hex": "1b80e40d"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3636d7",
+          "tag_off": "0xe77",
+          "text_start": "0xe7d",
+          "text_end": "0xe83",
+          "after_4bytes_hex": "1b80680e"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "シーナ",
+      "embedded_sub_tag": "$Tdid6:ナヴィ",
+      "display_max_bytes": 6,
+      "full_max_bytes": 26,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 48,
+      "xbox360_occurrences": 48,
+      "ps3_old_zh": "希娜",
+      "xbox360_old_zh": "希娜",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x62cb53",
+          "tag_off": "0x65ad",
+          "text_start": "0x65b3",
+          "text_end": "0x65b9",
+          "after_4bytes_hex": "2a804475"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x62cb53",
+          "tag_off": "0x67d2",
+          "text_start": "0x67d8",
+          "text_end": "0x67de",
+          "after_4bytes_hex": "2a80bc77"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x62cb53",
+          "tag_off": "0x68fd",
+          "text_start": "0x6903",
+          "text_end": "0x6909",
+          "after_4bytes_hex": "2a808079"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "男の娘？",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 8,
+      "full_max_bytes": 14,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 36,
+      "xbox360_occurrences": 36,
+      "ps3_old_zh": "男の娘？",
+      "xbox360_old_zh": "男の娘？",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x49987b",
+          "tag_off": "0x6fd5",
+          "text_start": "0x6fdb",
+          "text_end": "0x6fe3",
+          "after_4bytes_hex": "02808482"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x49987b",
+          "tag_off": "0x8c3f",
+          "text_start": "0x8c45",
+          "text_end": "0x8c4d",
+          "after_4bytes_hex": "358068a4"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x4e0b3f",
+          "tag_off": "0x5a2",
+          "text_start": "0x5a8",
+          "text_end": "0x5b0",
+          "after_4bytes_hex": "21803405"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "セオ",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 4,
+      "full_max_bytes": 10,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 36,
+      "xbox360_occurrences": 36,
+      "ps3_old_zh": "塞奥",
+      "xbox360_old_zh": "塞奥",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x588adf",
+          "tag_off": "0x25a0",
+          "text_start": "0x25a6",
+          "text_end": "0x25aa",
+          "after_4bytes_hex": "11807024"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x588adf",
+          "tag_off": "0x2834",
+          "text_start": "0x283a",
+          "text_end": "0x283e",
+          "after_4bytes_hex": "11802028"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x588adf",
+          "tag_off": "0x2afc",
+          "text_start": "0x2b02",
+          "text_end": "0x2b06",
+          "after_4bytes_hex": "11809429"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "女性",
+      "embedded_sub_tag": "$Tdid6:コバヤカワ",
+      "display_max_bytes": 4,
+      "full_max_bytes": 28,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 30,
+      "xbox360_occurrences": 30,
+      "ps3_old_zh": "女性",
+      "xbox360_old_zh": "女性",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x330bc3",
+          "tag_off": "0x23d8",
+          "text_start": "0x23de",
+          "text_end": "0x23e2",
+          "after_4bytes_hex": "1280d827"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x330bc3",
+          "tag_off": "0x2b23",
+          "text_start": "0x2b29",
+          "text_end": "0x2b2d",
+          "after_4bytes_hex": "12807432"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x330bc3",
+          "tag_off": "0x2e0f",
+          "text_start": "0x2e15",
+          "text_end": "0x2e19",
+          "after_4bytes_hex": "1280d436"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "女の人？",
+      "embedded_sub_tag": "$Tdid6:キューティー",
+      "display_max_bytes": 8,
+      "full_max_bytes": 34,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 27,
+      "xbox360_occurrences": 27,
+      "ps3_old_zh": "女人　？",
+      "xbox360_old_zh": "女人　？",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x42012b",
+          "tag_off": "0xab2e",
+          "text_start": "0xab34",
+          "text_end": "0xab3c",
+          "after_4bytes_hex": "20803cd8"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x42012b",
+          "tag_off": "0xad12",
+          "text_start": "0xad18",
+          "text_end": "0xad20",
+          "after_4bytes_hex": "168068da"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x42012b",
+          "tag_off": "0xb46b",
+          "text_start": "0xb471",
+          "text_end": "0xb479",
+          "after_4bytes_hex": "1680e0e6"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "武装メイド？",
+      "embedded_sub_tag": "$Tdid6:武装メイド",
+      "display_max_bytes": 12,
+      "full_max_bytes": 36,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 27,
+      "xbox360_occurrences": 27,
+      "ps3_old_zh": "武装女仆　？",
+      "xbox360_old_zh": "武装女仆　？",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x4e0b3f",
+          "tag_off": "0x8d0",
+          "text_start": "0x8d6",
+          "text_end": "0x8e2",
+          "after_4bytes_hex": "2180c008"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x4e0b3f",
+          "tag_off": "0x19eb",
+          "text_start": "0x19f1",
+          "text_end": "0x19fd",
+          "after_4bytes_hex": "2180981a"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x4e0b3f",
+          "tag_off": "0x32c3",
+          "text_start": "0x32c9",
+          "text_end": "0x32d5",
+          "after_4bytes_hex": "1080403a"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "酔った工員",
+      "embedded_sub_tag": "$Tdid6:工員Ｃ",
+      "display_max_bytes": 10,
+      "full_max_bytes": 30,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 26,
+      "xbox360_occurrences": 26,
+      "ps3_old_zh": "酔った工員",
+      "xbox360_old_zh": "酔った工員",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x40dfab",
+          "tag_off": "0xa9f5",
+          "text_start": "0xa9fb",
+          "text_end": "0xaa05",
+          "after_4bytes_hex": "218050dd"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x40dfab",
+          "tag_off": "0xabff",
+          "text_start": "0xac05",
+          "text_end": "0xac0f",
+          "after_4bytes_hex": "2180f0df"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x40dfab",
+          "tag_off": "0xad6b",
+          "text_start": "0xad71",
+          "text_end": "0xad7b",
+          "after_4bytes_hex": "168060e1"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "ユミコ",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 6,
+      "full_max_bytes": 12,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 25,
+      "xbox360_occurrences": 25,
+      "ps3_old_zh": "由美子",
+      "xbox360_old_zh": "由美子",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x5c22e3",
+          "tag_off": "0x1d3f4",
+          "text_start": "0x1d3fa",
+          "text_end": "0x1d400",
+          "after_4bytes_hex": "0280fcac"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x5c22e3",
+          "tag_off": "0x1d588",
+          "text_start": "0x1d58e",
+          "text_end": "0x1d594",
+          "after_4bytes_hex": "1b8050af"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x5c22e3",
+          "tag_off": "0x1d634",
+          "text_start": "0x1d63a",
+          "text_end": "0x1d640",
+          "after_4bytes_hex": "1b8088af"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "男性",
+      "embedded_sub_tag": "$Tdid6:警官Ａ",
+      "display_max_bytes": 4,
+      "full_max_bytes": 24,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 24,
+      "xbox360_occurrences": 24,
+      "ps3_old_zh": "男性",
+      "xbox360_old_zh": "男性",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x330bc3",
+          "tag_off": "0x5a28",
+          "text_start": "0x5a2e",
+          "text_end": "0x5a32",
+          "after_4bytes_hex": "0280e873"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x330bc3",
+          "tag_off": "0x5d81",
+          "text_start": "0x5d87",
+          "text_end": "0x5d8b",
+          "after_4bytes_hex": "02808078"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x330bc3",
+          "tag_off": "0x5f13",
+          "text_start": "0x5f19",
+          "text_end": "0x5f1d",
+          "after_4bytes_hex": "0280247b"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "オカマ？",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 8,
+      "full_max_bytes": 14,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 23,
+      "xbox360_occurrences": 23,
+      "ps3_old_zh": "オカマ？",
+      "xbox360_old_zh": "オカマ？",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x49987b",
+          "tag_off": "0x7609",
+          "text_start": "0x760f",
+          "text_end": "0x7617",
+          "after_4bytes_hex": "18803c89"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x49987b",
+          "tag_off": "0x8f9a",
+          "text_start": "0x8fa0",
+          "text_end": "0x8fa8",
+          "after_4bytes_hex": "028030a7"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x4e0b3f",
+          "tag_off": "0x82c",
+          "text_start": "0x832",
+          "text_end": "0x83a",
+          "after_4bytes_hex": "21800808"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "女の子",
+      "embedded_sub_tag": "$Tdid6:アユミ",
+      "display_max_bytes": 6,
+      "full_max_bytes": 26,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 23,
+      "xbox360_occurrences": 23,
+      "ps3_old_zh": "女孩",
+      "xbox360_old_zh": "女孩",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x4d5f77",
+          "tag_off": "0x68e9",
+          "text_start": "0x68ef",
+          "text_end": "0x68f5",
+          "after_4bytes_hex": "1680ac81"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x4d5f77",
+          "tag_off": "0x6b7e",
+          "text_start": "0x6b84",
+          "text_end": "0x6b8a",
+          "after_4bytes_hex": "16808885"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x4d5f77",
+          "tag_off": "0x6cfd",
+          "text_start": "0x6d03",
+          "text_end": "0x6d09",
+          "after_4bytes_hex": "2d800888"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "不審な男",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 8,
+      "full_max_bytes": 14,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 23,
+      "xbox360_occurrences": 23,
+      "ps3_old_zh": "不審な男",
+      "xbox360_old_zh": "不審な男",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x5aee1b",
+          "tag_off": "0x2445",
+          "text_start": "0x244b",
+          "text_end": "0x2453",
+          "after_4bytes_hex": "02803c26"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x5aee1b",
+          "tag_off": "0x26c8",
+          "text_start": "0x26ce",
+          "text_end": "0x26d6",
+          "after_4bytes_hex": "21808429"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x5aee1b",
+          "tag_off": "0x2ad2",
+          "text_start": "0x2ad8",
+          "text_end": "0x2ae0",
+          "after_4bytes_hex": "1680cc2e"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "男性",
+      "embedded_sub_tag": "$Tdid6:ゲンジ",
+      "display_max_bytes": 4,
+      "full_max_bytes": 24,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 18,
+      "xbox360_occurrences": 18,
+      "ps3_old_zh": "男性",
+      "xbox360_old_zh": "男性",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x3953e3",
+          "tag_off": "0x349",
+          "text_start": "0x34f",
+          "text_end": "0x353",
+          "after_4bytes_hex": "2180d402"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3953e3",
+          "tag_off": "0x3ff",
+          "text_start": "0x405",
+          "text_end": "0x409",
+          "after_4bytes_hex": "21806403"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3953e3",
+          "tag_off": "0x4b6",
+          "text_start": "0x4bc",
+          "text_end": "0x4c0",
+          "after_4bytes_hex": "21801804"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "男の人",
+      "embedded_sub_tag": "$Tdid6:ゲンジ",
+      "display_max_bytes": 6,
+      "full_max_bytes": 26,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 17,
+      "xbox360_occurrences": 17,
+      "ps3_old_zh": "男人",
+      "xbox360_old_zh": "男人",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x3a5c77",
+          "tag_off": "0x6bd",
+          "text_start": "0x6c3",
+          "text_end": "0x6c9",
+          "after_4bytes_hex": "02805804"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3a5c77",
+          "tag_off": "0x118a",
+          "text_start": "0x1190",
+          "text_end": "0x1196",
+          "after_4bytes_hex": "3780300d"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3a5c77",
+          "tag_off": "0x1214",
+          "text_start": "0x121a",
+          "text_end": "0x1220",
+          "after_4bytes_hex": "3780740d"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "白衣の男",
+      "embedded_sub_tag": "$Tdid6:白衣の男Ａ",
+      "display_max_bytes": 8,
+      "full_max_bytes": 32,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 16,
+      "xbox360_occurrences": 16,
+      "ps3_old_zh": "白大褂男",
+      "xbox360_old_zh": "白大褂男",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x5c22e3",
+          "tag_off": "0x4cc1",
+          "text_start": "0x4cc7",
+          "text_end": "0x4ccf",
+          "after_4bytes_hex": "02805044"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x5c22e3",
+          "tag_off": "0x6f22",
+          "text_start": "0x6f28",
+          "text_end": "0x6f30",
+          "after_4bytes_hex": "1b800c5a"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x5c22e3",
+          "tag_off": "0x6fc6",
+          "text_start": "0x6fcc",
+          "text_end": "0x6fd4",
+          "after_4bytes_hex": "0280585a"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "警官",
+      "embedded_sub_tag": "$Tdid6:警官Ｂ",
+      "display_max_bytes": 4,
+      "full_max_bytes": 24,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 13,
+      "xbox360_occurrences": 13,
+      "ps3_old_zh": "警官",
+      "xbox360_old_zh": "警官",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x4a38cf",
+          "tag_off": "0x101eb",
+          "text_start": "0x101f1",
+          "text_end": "0x101f5",
+          "after_4bytes_hex": "2780684d"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x4a38cf",
+          "tag_off": "0x10463",
+          "text_start": "0x10469",
+          "text_end": "0x1046d",
+          "after_4bytes_hex": "14809c50"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x4a38cf",
+          "tag_off": "0x10b5b",
+          "text_start": "0x10b61",
+          "text_end": "0x10b65",
+          "after_4bytes_hex": "14800c59"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "？？？",
+      "embedded_sub_tag": "$Tdid6:アユミ",
+      "display_max_bytes": 6,
+      "full_max_bytes": 26,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 13,
+      "xbox360_occurrences": 13,
+      "ps3_old_zh": "？？？",
+      "xbox360_old_zh": "？？？",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x52cc7f",
+          "tag_off": "0x299",
+          "text_start": "0x29f",
+          "text_end": "0x2a5",
+          "after_4bytes_hex": "1280e401"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x588adf",
+          "tag_off": "0x6764",
+          "text_start": "0x676a",
+          "text_end": "0x6770",
+          "after_4bytes_hex": "0280606a"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x5c22e3",
+          "tag_off": "0xe132",
+          "text_start": "0xe138",
+          "text_end": "0xe13e",
+          "after_4bytes_hex": "028044ba"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "刑事",
+      "embedded_sub_tag": "$Tdid6:シマヅ",
+      "display_max_bytes": 4,
+      "full_max_bytes": 24,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 12,
+      "xbox360_occurrences": 12,
+      "ps3_old_zh": "刑事",
+      "xbox360_old_zh": "刑事",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x42012b",
+          "tag_off": "0x10cfb",
+          "text_start": "0x10d01",
+          "text_end": "0x10d05",
+          "after_4bytes_hex": "20808c61"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x42012b",
+          "tag_off": "0x10e9f",
+          "text_start": "0x10ea5",
+          "text_end": "0x10ea9",
+          "after_4bytes_hex": "20809c63"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x42012b",
+          "tag_off": "0x11031",
+          "text_start": "0x11037",
+          "text_end": "0x1103b",
+          "after_4bytes_hex": "1680d064"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "警備員",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 6,
+      "full_max_bytes": 12,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 12,
+      "xbox360_occurrences": 12,
+      "ps3_old_zh": "警備員",
+      "xbox360_old_zh": "警備員",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x4ffab7",
+          "tag_off": "0xd7d",
+          "text_start": "0xd83",
+          "text_end": "0xd89",
+          "after_4bytes_hex": "15803c0f"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x4ffab7",
+          "tag_off": "0xed9",
+          "text_start": "0xedf",
+          "text_end": "0xee5",
+          "after_4bytes_hex": "02802011"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x4ffab7",
+          "tag_off": "0xfd6",
+          "text_start": "0xfdc",
+          "text_end": "0xfe2",
+          "after_4bytes_hex": "02800c12"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "？？？",
+      "embedded_sub_tag": "$Tdid6:ゲンジ",
+      "display_max_bytes": 6,
+      "full_max_bytes": 26,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 11,
+      "xbox360_occurrences": 11,
+      "ps3_old_zh": "？？？",
+      "xbox360_old_zh": "？？？",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x3b24b7",
+          "tag_off": "0x2811",
+          "text_start": "0x2817",
+          "text_end": "0x281d",
+          "after_4bytes_hex": "2a801832"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3b24b7",
+          "tag_off": "0x2b88",
+          "text_start": "0x2b8e",
+          "text_end": "0x2b94",
+          "after_4bytes_hex": "2a805436"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3b24b7",
+          "tag_off": "0x2cd1",
+          "text_start": "0x2cd7",
+          "text_end": "0x2cdd",
+          "after_4bytes_hex": "02809c37"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "？？？",
+      "embedded_sub_tag": "$Tdid6:粃",
+      "display_max_bytes": 6,
+      "full_max_bytes": 22,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 11,
+      "xbox360_occurrences": 11,
+      "ps3_old_zh": "？？？",
+      "xbox360_old_zh": "？？？",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x68a9af",
+          "tag_off": "0x2d24",
+          "text_start": "0x2d2a",
+          "text_end": "0x2d30",
+          "after_4bytes_hex": "2780f030"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x68a9af",
+          "tag_off": "0x2d76",
+          "text_start": "0x2d7c",
+          "text_end": "0x2d82",
+          "after_4bytes_hex": "27801c31"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x68a9af",
+          "tag_off": "0x2dba",
+          "text_start": "0x2dc0",
+          "text_end": "0x2dc6",
+          "after_4bytes_hex": "27806831"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "女性客",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 6,
+      "full_max_bytes": 12,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 10,
+      "xbox360_occurrences": 10,
+      "ps3_old_zh": "女性客",
+      "xbox360_old_zh": "女性客",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x570187",
+          "tag_off": "0x2828",
+          "text_start": "0x282e",
+          "text_end": "0x2834",
+          "after_4bytes_hex": "1080042b"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x570187",
+          "tag_off": "0x32cd",
+          "text_start": "0x32d3",
+          "text_end": "0x32d9",
+          "after_4bytes_hex": "21802437"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x570187",
+          "tag_off": "0x4923",
+          "text_start": "0x4929",
+          "text_end": "0x492f",
+          "after_4bytes_hex": "10809849"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "デカい男",
+      "embedded_sub_tag": "$Tdid6:デカ男",
+      "display_max_bytes": 8,
+      "full_max_bytes": 28,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 9,
+      "xbox360_occurrences": 9,
+      "ps3_old_zh": "大个男",
+      "xbox360_old_zh": "大个男",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x49987b",
+          "tag_off": "0x17d0",
+          "text_start": "0x17d6",
+          "text_end": "0x17de",
+          "after_4bytes_hex": "02806c16"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x49987b",
+          "tag_off": "0x1c00",
+          "text_start": "0x1c06",
+          "text_end": "0x1c0e",
+          "after_4bytes_hex": "3580941a"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x49987b",
+          "tag_off": "0x229b",
+          "text_start": "0x22a1",
+          "text_end": "0x22a9",
+          "after_4bytes_hex": "18809022"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "男の声",
+      "embedded_sub_tag": "$Tdid6:ゲンジ",
+      "display_max_bytes": 6,
+      "full_max_bytes": 26,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 8,
+      "xbox360_occurrences": 8,
+      "ps3_old_zh": "男声",
+      "xbox360_old_zh": "男声",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x3636d7",
+          "tag_off": "0x5d7e",
+          "text_start": "0x5d84",
+          "text_end": "0x5d8a",
+          "after_4bytes_hex": "1b80fc52"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3636d7",
+          "tag_off": "0x5de3",
+          "text_start": "0x5de9",
+          "text_end": "0x5def",
+          "after_4bytes_hex": "1b803853"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3636d7",
+          "tag_off": "0x5e38",
+          "text_start": "0x5e3e",
+          "text_end": "0x5e44",
+          "after_4bytes_hex": "02805453"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "警官",
+      "embedded_sub_tag": "$Tdid6:警官Ｅ",
+      "display_max_bytes": 4,
+      "full_max_bytes": 24,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 8,
+      "xbox360_occurrences": 8,
+      "ps3_old_zh": "警官",
+      "xbox360_old_zh": "警官",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x3f532f",
+          "tag_off": "0x9cf",
+          "text_start": "0x9d5",
+          "text_end": "0x9d9",
+          "after_4bytes_hex": "1080cc08"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3f532f",
+          "tag_off": "0xaae",
+          "text_start": "0xab4",
+          "text_end": "0xab8",
+          "after_4bytes_hex": "2580380a"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3f532f",
+          "tag_off": "0xccd",
+          "text_start": "0xcd3",
+          "text_end": "0xcd7",
+          "after_4bytes_hex": "25806c0c"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "やせた男",
+      "embedded_sub_tag": "$Tdid6:ヤサ男",
+      "display_max_bytes": 8,
+      "full_max_bytes": 28,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 8,
+      "xbox360_occurrences": 8,
+      "ps3_old_zh": "文弱男",
+      "xbox360_old_zh": "文弱男",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x49987b",
+          "tag_off": "0x1994",
+          "text_start": "0x199a",
+          "text_end": "0x19a2",
+          "after_4bytes_hex": "18802818"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x49987b",
+          "tag_off": "0x1b70",
+          "text_start": "0x1b76",
+          "text_end": "0x1b7e",
+          "after_4bytes_hex": "3580541a"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x49987b",
+          "tag_off": "0x1c5e",
+          "text_start": "0x1c64",
+          "text_end": "0x1c6c",
+          "after_4bytes_hex": "3580101b"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "キザぶった客",
+      "embedded_sub_tag": "$Tdid6:キザ男",
+      "display_max_bytes": 12,
+      "full_max_bytes": 32,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 8,
+      "xbox360_occurrences": 8,
+      "ps3_old_zh": "轻浮客人",
+      "xbox360_old_zh": "轻浮客人",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x4e0b3f",
+          "tag_off": "0x39d",
+          "text_start": "0x3a3",
+          "text_end": "0x3af",
+          "after_4bytes_hex": "21800803"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x4e0b3f",
+          "tag_off": "0x65f",
+          "text_start": "0x665",
+          "text_end": "0x671",
+          "after_4bytes_hex": "10809c05"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x4e0b3f",
+          "tag_off": "0xa53",
+          "text_start": "0xa59",
+          "text_end": "0xa65",
+          "after_4bytes_hex": "02808809"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "場内放送",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 8,
+      "full_max_bytes": 14,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 8,
+      "xbox360_occurrences": 8,
+      "ps3_old_zh": "場内放送",
+      "xbox360_old_zh": "場内放送",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x537f5f",
+          "tag_off": "0xc743",
+          "text_start": "0xc749",
+          "text_end": "0xc751",
+          "after_4bytes_hex": "2a800007"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x537f5f",
+          "tag_off": "0xc865",
+          "text_start": "0xc86b",
+          "text_end": "0xc873",
+          "after_4bytes_hex": "2a801c08"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x593293",
+          "tag_off": "0x256c",
+          "text_start": "0x2572",
+          "text_end": "0x257a",
+          "after_4bytes_hex": "2c804829"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "眠そうな宿直員",
+      "embedded_sub_tag": "$Tdid6:宿直員Ａ",
+      "display_max_bytes": 14,
+      "full_max_bytes": 36,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 8,
+      "xbox360_occurrences": 8,
+      "ps3_old_zh": "睡眼惺忪的值夜",
+      "xbox360_old_zh": "睡眼惺忪的值夜",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x537f5f",
+          "tag_off": "0xc97a",
+          "text_start": "0xc980",
+          "text_end": "0xc98e",
+          "after_4bytes_hex": "2a80fc08"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x537f5f",
+          "tag_off": "0xcbaf",
+          "text_start": "0xcbb5",
+          "text_end": "0xcbc3",
+          "after_4bytes_hex": "2a80740b"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x537f5f",
+          "tag_off": "0xcce7",
+          "text_start": "0xcced",
+          "text_end": "0xccfb",
+          "after_4bytes_hex": "2a80540c"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "女の子",
+      "embedded_sub_tag": "$Tdid6:ルミ",
+      "display_max_bytes": 6,
+      "full_max_bytes": 24,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 7,
+      "xbox360_occurrences": 7,
+      "ps3_old_zh": "女孩",
+      "xbox360_old_zh": "女孩",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x3e0363",
+          "tag_off": "0x229d",
+          "text_start": "0x22a3",
+          "text_end": "0x22a9",
+          "after_4bytes_hex": "22801027"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3e0363",
+          "tag_off": "0x2307",
+          "text_start": "0x230d",
+          "text_end": "0x2313",
+          "after_4bytes_hex": "22806427"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3e0363",
+          "tag_off": "0x23df",
+          "text_start": "0x23e5",
+          "text_end": "0x23eb",
+          "after_4bytes_hex": "22803c28"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "アナウンサー",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 12,
+      "full_max_bytes": 18,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 7,
+      "xbox360_occurrences": 7,
+      "ps3_old_zh": "アナウンサー",
+      "xbox360_old_zh": "アナウンサー",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x48a14f",
+          "tag_off": "0x1464",
+          "text_start": "0x146a",
+          "text_end": "0x1476",
+          "after_4bytes_hex": "10807014"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x48a14f",
+          "tag_off": "0x1d7f",
+          "text_start": "0x1d85",
+          "text_end": "0x1d91",
+          "after_4bytes_hex": "10806820"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x48a14f",
+          "tag_off": "0x28af",
+          "text_start": "0x28b5",
+          "text_end": "0x28c1",
+          "after_4bytes_hex": "10807032"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "ロンさん",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 8,
+      "full_max_bytes": 14,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 7,
+      "xbox360_occurrences": 7,
+      "ps3_old_zh": "ロンさん",
+      "xbox360_old_zh": "ロンさん",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x4d253f",
+          "tag_off": "0x28eb",
+          "text_start": "0x28f1",
+          "text_end": "0x28f9",
+          "after_4bytes_hex": "02808832"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x4d253f",
+          "tag_off": "0x29f9",
+          "text_start": "0x29ff",
+          "text_end": "0x2a07",
+          "after_4bytes_hex": "27808c33"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x4d253f",
+          "tag_off": "0x2a74",
+          "text_start": "0x2a7a",
+          "text_end": "0x2a82",
+          "after_4bytes_hex": "2780e433"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "社長",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 4,
+      "full_max_bytes": 10,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 7,
+      "xbox360_occurrences": 7,
+      "ps3_old_zh": "社長",
+      "xbox360_old_zh": "社長",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x570187",
+          "tag_off": "0x5e87",
+          "text_start": "0x5e8d",
+          "text_end": "0x5e91",
+          "after_4bytes_hex": "02805464"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x570187",
+          "tag_off": "0x60cd",
+          "text_start": "0x60d3",
+          "text_end": "0x60d7",
+          "after_4bytes_hex": "21805067"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x570187",
+          "tag_off": "0x64a2",
+          "text_start": "0x64a8",
+          "text_end": "0x64ac",
+          "after_4bytes_hex": "2180006c"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "白衣の男",
+      "embedded_sub_tag": "$Tdid6:白衣の男Ｂ",
+      "display_max_bytes": 8,
+      "full_max_bytes": 32,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 7,
+      "xbox360_occurrences": 7,
+      "ps3_old_zh": "白大褂男",
+      "xbox360_old_zh": "白大褂男",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x5c22e3",
+          "tag_off": "0x4d4c",
+          "text_start": "0x4d52",
+          "text_end": "0x4d5a",
+          "after_4bytes_hex": "02809844"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x5c22e3",
+          "tag_off": "0x8403",
+          "text_start": "0x8409",
+          "text_end": "0x8411",
+          "after_4bytes_hex": "1b80dc6a"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x5c22e3",
+          "tag_off": "0x84c0",
+          "text_start": "0x84c6",
+          "text_end": "0x84ce",
+          "after_4bytes_hex": "1b80c06b"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "警官",
+      "embedded_sub_tag": "$Tdid6:警官Ａ",
+      "display_max_bytes": 4,
+      "full_max_bytes": 24,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 6,
+      "xbox360_occurrences": 6,
+      "ps3_old_zh": "警官",
+      "xbox360_old_zh": "警官",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x4a38cf",
+          "tag_off": "0x1015b",
+          "text_start": "0x10161",
+          "text_end": "0x10165",
+          "after_4bytes_hex": "2780244d"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x537f5f",
+          "tag_off": "0x1d25e",
+          "text_start": "0x1d264",
+          "text_end": "0x1d268",
+          "after_4bytes_hex": "2a804443"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x593293",
+          "tag_off": "0x8b6",
+          "text_start": "0x8bc",
+          "text_end": "0x8c0",
+          "after_4bytes_hex": "2c807009"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "？？？",
+      "embedded_sub_tag": "$Tdid6:コバヤカワ",
+      "display_max_bytes": 6,
+      "full_max_bytes": 30,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 6,
+      "xbox360_occurrences": 6,
+      "ps3_old_zh": "？？？",
+      "xbox360_old_zh": "？？？",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x501723",
+          "tag_off": "0x1e85",
+          "text_start": "0x1e8b",
+          "text_end": "0x1e91",
+          "after_4bytes_hex": "3480ac23"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x6eb477",
+          "tag_off": "0x1a14e",
+          "text_start": "0x1a154",
+          "text_end": "0x1a15a",
+          "after_4bytes_hex": "0280ac20"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x76b827",
+          "tag_off": "0x6b1e",
+          "text_start": "0x6b24",
+          "text_end": "0x6b2a",
+          "after_4bytes_hex": "0280fc70"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "男性客",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 6,
+      "full_max_bytes": 12,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 6,
+      "xbox360_occurrences": 6,
+      "ps3_old_zh": "男性客",
+      "xbox360_old_zh": "男性客",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x570187",
+          "tag_off": "0x2993",
+          "text_start": "0x2999",
+          "text_end": "0x299f",
+          "after_4bytes_hex": "1080282d"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x570187",
+          "tag_off": "0x4a62",
+          "text_start": "0x4a68",
+          "text_end": "0x4a6e",
+          "after_4bytes_hex": "0280a04a"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x570187",
+          "tag_off": "0x4caa",
+          "text_start": "0x4cb0",
+          "text_end": "0x4cb6",
+          "after_4bytes_hex": "1080784d"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "警備員",
+      "embedded_sub_tag": "$Tdid6:警備員Ｂ",
+      "display_max_bytes": 6,
+      "full_max_bytes": 28,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 6,
+      "xbox360_occurrences": 6,
+      "ps3_old_zh": "警備員",
+      "xbox360_old_zh": "警備員",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x5c22e3",
+          "tag_off": "0x1e790",
+          "text_start": "0x1e796",
+          "text_end": "0x1e79c",
+          "after_4bytes_hex": "1080c8c0"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x5c22e3",
+          "tag_off": "0x1efa8",
+          "text_start": "0x1efae",
+          "text_end": "0x1efb4",
+          "after_4bytes_hex": "1b8084c8"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x5c22e3",
+          "tag_off": "0x1f051",
+          "text_start": "0x1f057",
+          "text_end": "0x1f05d",
+          "after_4bytes_hex": "1b8020c9"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "医者",
+      "embedded_sub_tag": "$Tdid6:ジンナイ",
+      "display_max_bytes": 4,
+      "full_max_bytes": 26,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 6,
+      "xbox360_occurrences": 6,
+      "ps3_old_zh": "医者",
+      "xbox360_old_zh": "医者",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x7c068f",
+          "tag_off": "0x3334",
+          "text_start": "0x333a",
+          "text_end": "0x333e",
+          "after_4bytes_hex": "1280683f"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x7c068f",
+          "tag_off": "0x3445",
+          "text_start": "0x344b",
+          "text_end": "0x344f",
+          "after_4bytes_hex": "0280f840"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x7c068f",
+          "tag_off": "0x35b7",
+          "text_start": "0x35bd",
+          "text_end": "0x35c1",
+          "after_4bytes_hex": "1a80b442"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "？？？",
+      "embedded_sub_tag": "$Tdid6:シーナ",
+      "display_max_bytes": 6,
+      "full_max_bytes": 26,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 5,
+      "xbox360_occurrences": 5,
+      "ps3_old_zh": "？？？",
+      "xbox360_old_zh": "？？？",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x3636d7",
+          "tag_off": "0x578f",
+          "text_start": "0x5795",
+          "text_end": "0x579b",
+          "after_4bytes_hex": "0280584f"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x68a9af",
+          "tag_off": "0x2bd3",
+          "text_start": "0x2bd9",
+          "text_end": "0x2bdf",
+          "after_4bytes_hex": "27801030"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x68a9af",
+          "tag_off": "0x2c31",
+          "text_start": "0x2c37",
+          "text_end": "0x2c3d",
+          "after_4bytes_hex": "27804030"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "少女の声",
+      "embedded_sub_tag": "$Tdid6:シーナ",
+      "display_max_bytes": 8,
+      "full_max_bytes": 28,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 5,
+      "xbox360_occurrences": 5,
+      "ps3_old_zh": "少女",
+      "xbox360_old_zh": "少女",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x3636d7",
+          "tag_off": "0x767a",
+          "text_start": "0x7680",
+          "text_end": "0x7688",
+          "after_4bytes_hex": "10803c64"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3636d7",
+          "tag_off": "0x77d7",
+          "text_start": "0x77dd",
+          "text_end": "0x77e5",
+          "after_4bytes_hex": "02806865"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3636d7",
+          "tag_off": "0x7ad2",
+          "text_start": "0x7ad8",
+          "text_end": "0x7ae0",
+          "after_4bytes_hex": "02808468"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "女性",
+      "embedded_sub_tag": "$Tdid6:セオ",
+      "display_max_bytes": 4,
+      "full_max_bytes": 22,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 5,
+      "xbox360_occurrences": 5,
+      "ps3_old_zh": "女性",
+      "xbox360_old_zh": "女性",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x3953e3",
+          "tag_off": "0x3a4",
+          "text_start": "0x3aa",
+          "text_end": "0x3ae",
+          "after_4bytes_hex": "21801803"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3953e3",
+          "tag_off": "0x465",
+          "text_start": "0x46b",
+          "text_end": "0x46f",
+          "after_4bytes_hex": "2180a003"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3953e3",
+          "tag_off": "0x620",
+          "text_start": "0x626",
+          "text_end": "0x62a",
+          "after_4bytes_hex": "21804005"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "警官",
+      "embedded_sub_tag": "$Tdid6:警官Ｃ",
+      "display_max_bytes": 4,
+      "full_max_bytes": 24,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 5,
+      "xbox360_occurrences": 5,
+      "ps3_old_zh": "警官",
+      "xbox360_old_zh": "警官",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x4a38cf",
+          "tag_off": "0x10254",
+          "text_start": "0x1025a",
+          "text_end": "0x1025e",
+          "after_4bytes_hex": "1480944d"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x64861b",
+          "tag_off": "0x2c34",
+          "text_start": "0x2c3a",
+          "text_end": "0x2c3e",
+          "after_4bytes_hex": "2e80dc36"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x64861b",
+          "tag_off": "0x3075",
+          "text_start": "0x307b",
+          "text_end": "0x307f",
+          "after_4bytes_hex": "2e805c3d"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "若い男",
+      "embedded_sub_tag": "$Tdid6:若者",
+      "display_max_bytes": 6,
+      "full_max_bytes": 24,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 5,
+      "xbox360_occurrences": 5,
+      "ps3_old_zh": "年轻男",
+      "xbox360_old_zh": "年轻男",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x50aec7",
+          "tag_off": "0x29ab",
+          "text_start": "0x29b1",
+          "text_end": "0x29b7",
+          "after_4bytes_hex": "1080a42e"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x50aec7",
+          "tag_off": "0x2af1",
+          "text_start": "0x2af7",
+          "text_end": "0x2afd",
+          "after_4bytes_hex": "10800c30"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x50aec7",
+          "tag_off": "0x2ee4",
+          "text_start": "0x2eea",
+          "text_end": "0x2ef0",
+          "after_4bytes_hex": "10809034"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "？？？",
+      "embedded_sub_tag": "$Tdid6:マリヲ",
+      "display_max_bytes": 6,
+      "full_max_bytes": 26,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 5,
+      "xbox360_occurrences": 5,
+      "ps3_old_zh": "？？？",
+      "xbox360_old_zh": "？？？",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x5293ab",
+          "tag_off": "0x241f",
+          "text_start": "0x2425",
+          "text_end": "0x242b",
+          "after_4bytes_hex": "20805c2c"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x65a0b3",
+          "tag_off": "0x297d",
+          "text_start": "0x2983",
+          "text_end": "0x2989",
+          "after_4bytes_hex": "02800428"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x6c5693",
+          "tag_off": "0x2bfc",
+          "text_start": "0x2c02",
+          "text_end": "0x2c08",
+          "after_4bytes_hex": "33805434"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "サラリーマン",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 12,
+      "full_max_bytes": 18,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 5,
+      "xbox360_occurrences": 5,
+      "ps3_old_zh": "サラリーマン",
+      "xbox360_old_zh": "サラリーマン",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x570187",
+          "tag_off": "0x59b8",
+          "text_start": "0x59be",
+          "text_end": "0x59ca",
+          "after_4bytes_hex": "10804c5e"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x570187",
+          "tag_off": "0x6013",
+          "text_start": "0x6019",
+          "text_end": "0x6025",
+          "after_4bytes_hex": "21809066"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x570187",
+          "tag_off": "0x612f",
+          "text_start": "0x6135",
+          "text_end": "0x6141",
+          "after_4bytes_hex": "1080c467"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "部下",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 4,
+      "full_max_bytes": 10,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 5,
+      "xbox360_occurrences": 5,
+      "ps3_old_zh": "部下",
+      "xbox360_old_zh": "部下",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x5c22e3",
+          "tag_off": "0xa6fa",
+          "text_start": "0xa700",
+          "text_end": "0xa704",
+          "after_4bytes_hex": "10803485"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x5c22e3",
+          "tag_off": "0xb17b",
+          "text_start": "0xb181",
+          "text_end": "0xb185",
+          "after_4bytes_hex": "1b805890"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x5c22e3",
+          "tag_off": "0xb20d",
+          "text_start": "0xb213",
+          "text_end": "0xb217",
+          "after_4bytes_hex": "1b80c090"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "刑事",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 4,
+      "full_max_bytes": 10,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 4,
+      "xbox360_occurrences": 4,
+      "ps3_old_zh": "刑事",
+      "xbox360_old_zh": "刑事",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x3ab8eb",
+          "tag_off": "0x4f95",
+          "text_start": "0x4f9b",
+          "text_end": "0x4f9f",
+          "after_4bytes_hex": "3580b449"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3fad53",
+          "tag_off": "0x2cb6",
+          "text_start": "0x2cbc",
+          "text_end": "0x2cc0",
+          "after_4bytes_hex": "2180fc26"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3fad53",
+          "tag_off": "0x40ac",
+          "text_start": "0x40b2",
+          "text_end": "0x40b6",
+          "after_4bytes_hex": "0280f83a"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "男",
+      "embedded_sub_tag": "$Tdid6:タツ",
+      "display_max_bytes": 2,
+      "full_max_bytes": 20,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 4,
+      "xbox360_occurrences": 4,
+      "ps3_old_zh": "男",
+      "xbox360_old_zh": "男",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x50aec7",
+          "tag_off": "0x5c8d",
+          "text_start": "0x5c93",
+          "text_end": "0x5c95",
+          "after_4bytes_hex": "1080d86a"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x50aec7",
+          "tag_off": "0x675b",
+          "text_start": "0x6761",
+          "text_end": "0x6763",
+          "after_4bytes_hex": "1080f877"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x50aec7",
+          "tag_off": "0x68aa",
+          "text_start": "0x68b0",
+          "text_end": "0x68b2",
+          "after_4bytes_hex": "1080ac79"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "？？？",
+      "embedded_sub_tag": "$Tdid6:ヒナコ",
+      "display_max_bytes": 6,
+      "full_max_bytes": 26,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 4,
+      "xbox360_occurrences": 4,
+      "ps3_old_zh": "？？？",
+      "xbox360_old_zh": "？？？",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x59c3d7",
+          "tag_off": "0x391",
+          "text_start": "0x397",
+          "text_end": "0x39d",
+          "after_4bytes_hex": "22809002"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x6c5693",
+          "tag_off": "0x4839",
+          "text_start": "0x483f",
+          "text_end": "0x4845",
+          "after_4bytes_hex": "0280a452"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x6eb477",
+          "tag_off": "0x1a6",
+          "text_start": "0x1ac",
+          "text_end": "0x1b2",
+          "after_4bytes_hex": "02804c01"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "看護師",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 6,
+      "full_max_bytes": 12,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 4,
+      "xbox360_occurrences": 4,
+      "ps3_old_zh": "看護師",
+      "xbox360_old_zh": "看護師",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x65a0b3",
+          "tag_off": "0x743a",
+          "text_start": "0x7440",
+          "text_end": "0x7446",
+          "after_4bytes_hex": "1080208f"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x65a0b3",
+          "tag_off": "0xbe02",
+          "text_start": "0xbe08",
+          "text_end": "0xbe0e",
+          "after_4bytes_hex": "2780f0f9"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x65a0b3",
+          "tag_off": "0x11336",
+          "text_start": "0x1133c",
+          "text_end": "0x11342",
+          "after_4bytes_hex": "2780b46d"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "若い女",
+      "embedded_sub_tag": "$Tdid6:女子学生",
+      "display_max_bytes": 6,
+      "full_max_bytes": 28,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 3,
+      "xbox360_occurrences": 3,
+      "ps3_old_zh": "年轻女",
+      "xbox360_old_zh": "年轻女",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x50aec7",
+          "tag_off": "0x40bc",
+          "text_start": "0x40c2",
+          "text_end": "0x40c8",
+          "after_4bytes_hex": "1080644a"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x50aec7",
+          "tag_off": "0x424f",
+          "text_start": "0x4255",
+          "text_end": "0x425b",
+          "after_4bytes_hex": "0280bc4b"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x50aec7",
+          "tag_off": "0x4959",
+          "text_start": "0x495f",
+          "text_end": "0x4965",
+          "after_4bytes_hex": "29808c54"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "暴漢",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 4,
+      "full_max_bytes": 10,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 3,
+      "xbox360_occurrences": 3,
+      "ps3_old_zh": "暴漢",
+      "xbox360_old_zh": "暴漢",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x5c22e3",
+          "tag_off": "0x1e68a",
+          "text_start": "0x1e690",
+          "text_end": "0x1e694",
+          "after_4bytes_hex": "1b8008c0"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x5c22e3",
+          "tag_off": "0x1e892",
+          "text_start": "0x1e898",
+          "text_end": "0x1e89c",
+          "after_4bytes_hex": "1b80b8c1"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x5c22e3",
+          "tag_off": "0x1e947",
+          "text_start": "0x1e94d",
+          "text_end": "0x1e951",
+          "after_4bytes_hex": "1b8058c2"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "女の子",
+      "embedded_sub_tag": "$Tdid6:マリヲ",
+      "display_max_bytes": 6,
+      "full_max_bytes": 26,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 3,
+      "xbox360_occurrences": 3,
+      "ps3_old_zh": "女孩",
+      "xbox360_old_zh": "女孩",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x5e8813",
+          "tag_off": "0x172e",
+          "text_start": "0x1734",
+          "text_end": "0x173a",
+          "after_4bytes_hex": "2380fc19"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x5e8813",
+          "tag_off": "0x1b19",
+          "text_start": "0x1b1f",
+          "text_end": "0x1b25",
+          "after_4bytes_hex": "2380481f"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x5e8813",
+          "tag_off": "0x1ee0",
+          "text_start": "0x1ee6",
+          "text_end": "0x1eec",
+          "after_4bytes_hex": "23806424"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "みんな",
+      "embedded_sub_tag": "$Tdid6:合成",
+      "display_max_bytes": 6,
+      "full_max_bytes": 24,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 3,
+      "xbox360_occurrences": 3,
+      "ps3_old_zh": "みんな",
+      "xbox360_old_zh": "みんな",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x606737",
+          "tag_off": "0x2f53",
+          "text_start": "0x2f59",
+          "text_end": "0x2f5f",
+          "after_4bytes_hex": "16800039"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x615933",
+          "tag_off": "0xb8cc",
+          "text_start": "0xb8d2",
+          "text_end": "0xb8d8",
+          "after_4bytes_hex": "0300ba00"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x615933",
+          "tag_off": "0x13800",
+          "text_start": "0x13806",
+          "text_end": "0x1380c",
+          "after_4bytes_hex": "05003800"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "ジョー＆シーナ",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 14,
+      "full_max_bytes": 20,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 2,
+      "xbox360_occurrences": 2,
+      "ps3_old_zh": "乔＆希娜",
+      "xbox360_old_zh": "乔＆希娜",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x330bc3",
+          "tag_off": "0x572f",
+          "text_start": "0x5735",
+          "text_end": "0x5743",
+          "after_4bytes_hex": "0280986f"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x537f5f",
+          "tag_off": "0x556d",
+          "text_start": "0x5573",
+          "text_end": "0x5581",
+          "after_4bytes_hex": "1880706f"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x33259b",
+          "tag_off": "0x57bc",
+          "text_start": "0x57c2",
+          "text_end": "0x57d0",
+          "after_4bytes_hex": "0c80d86f"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "工員",
+      "embedded_sub_tag": "$Tdid6:工員Ａ",
+      "display_max_bytes": 4,
+      "full_max_bytes": 24,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 2,
+      "xbox360_occurrences": 2,
+      "ps3_old_zh": "工員",
+      "xbox360_old_zh": "工員",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x3d3aef",
+          "tag_off": "0xb3d3",
+          "text_start": "0xb3d9",
+          "text_end": "0xb3dd",
+          "after_4bytes_hex": "388068e0"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x3d3aef",
+          "tag_off": "0xb6a5",
+          "text_start": "0xb6ab",
+          "text_end": "0xb6af",
+          "after_4bytes_hex": "388014e4"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x3d5f67",
+          "tag_off": "0xb3d3",
+          "text_start": "0xb3d9",
+          "text_end": "0xb3dd",
+          "after_4bytes_hex": "388068e0"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "ジョー＆シーナ",
+      "embedded_sub_tag": "$Tdid6:合成",
+      "display_max_bytes": 14,
+      "full_max_bytes": 32,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 2,
+      "xbox360_occurrences": 2,
+      "ps3_old_zh": "乔＆希娜",
+      "xbox360_old_zh": "乔＆希娜",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x3eb717",
+          "tag_off": "0x60a0",
+          "text_start": "0x60a6",
+          "text_end": "0x60b4",
+          "after_4bytes_hex": "1080a46f"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x4354a3",
+          "tag_off": "0x262a",
+          "text_start": "0x2630",
+          "text_end": "0x263e",
+          "after_4bytes_hex": "0280e424"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x3edb8f",
+          "tag_off": "0x60a0",
+          "text_start": "0x60a6",
+          "text_end": "0x60b4",
+          "after_4bytes_hex": "1080a46f"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "店員",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 4,
+      "full_max_bytes": 10,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 2,
+      "xbox360_occurrences": 2,
+      "ps3_old_zh": "店員",
+      "xbox360_old_zh": "店員",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x42012b",
+          "tag_off": "0xe2d0",
+          "text_start": "0xe2d6",
+          "text_end": "0xe2da",
+          "after_4bytes_hex": "02807824"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x42012b",
+          "tag_off": "0xe35d",
+          "text_start": "0xe363",
+          "text_end": "0xe367",
+          "after_4bytes_hex": "02803025"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x4235c7",
+          "tag_off": "0xe2d0",
+          "text_start": "0xe2d6",
+          "text_end": "0xe2da",
+          "after_4bytes_hex": "02807824"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "？？？",
+      "embedded_sub_tag": "$Tdid6:ルミ",
+      "display_max_bytes": 6,
+      "full_max_bytes": 24,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 2,
+      "xbox360_occurrences": 2,
+      "ps3_old_zh": "？？？",
+      "xbox360_old_zh": "？？？",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x42012b",
+          "tag_off": "0xfc3c",
+          "text_start": "0xfc42",
+          "text_end": "0xfc48",
+          "after_4bytes_hex": "2080504b"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x76b827",
+          "tag_off": "0x7e15",
+          "text_start": "0x7e1b",
+          "text_end": "0x7e21",
+          "after_4bytes_hex": "3b808084"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x4235c7",
+          "tag_off": "0xfc3c",
+          "text_start": "0xfc42",
+          "text_end": "0xfc48",
+          "after_4bytes_hex": "2080504b"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "女性の声",
+      "embedded_sub_tag": "$Tdid6:コバヤカワ",
+      "display_max_bytes": 8,
+      "full_max_bytes": 32,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 2,
+      "xbox360_occurrences": 2,
+      "ps3_old_zh": "女声",
+      "xbox360_old_zh": "女声",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x4c85c3",
+          "tag_off": "0x270",
+          "text_start": "0x276",
+          "text_end": "0x27e",
+          "after_4bytes_hex": "1080ec01"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x5fb1ef",
+          "tag_off": "0x747e",
+          "text_start": "0x7484",
+          "text_end": "0x748c",
+          "after_4bytes_hex": "2880487c"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x4cc29b",
+          "tag_off": "0x270",
+          "text_start": "0x276",
+          "text_end": "0x27e",
+          "after_4bytes_hex": "1080ec01"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "シーナ",
+      "embedded_sub_tag": "$Tdid6:�}リカ",
+      "display_max_bytes": 6,
+      "full_max_bytes": 26,
+      "cp932_strict_ok": false,
+      "ps3_occurrences": 2,
+      "xbox360_occurrences": 2,
+      "ps3_old_zh": "希娜",
+      "xbox360_old_zh": "希娜",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x4cb347",
+          "tag_off": "0xb07",
+          "text_start": "0xb0d",
+          "text_end": "0xb13",
+          "after_4bytes_hex": "2880e80b"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x5fb1ef",
+          "tag_off": "0x4b9",
+          "text_start": "0x4bf",
+          "text_end": "0x4c5",
+          "after_4bytes_hex": "2880c803"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x4cf01f",
+          "tag_off": "0xb07",
+          "text_start": "0xb0d",
+          "text_end": "0xb13",
+          "after_4bytes_hex": "2880e80b"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "ウェイトレス",
+      "embedded_sub_tag": "$Tdid6:マキ",
+      "display_max_bytes": 12,
+      "full_max_bytes": 30,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 2,
+      "xbox360_occurrences": 2,
+      "ps3_old_zh": "女服务员",
+      "xbox360_old_zh": "女服务员",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x4d5f77",
+          "tag_off": "0x35f",
+          "text_start": "0x365",
+          "text_end": "0x371",
+          "after_4bytes_hex": "16800402"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x4d5f77",
+          "tag_off": "0xc83",
+          "text_start": "0xc89",
+          "text_end": "0xc95",
+          "after_4bytes_hex": "2d80580b"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x4dad13",
+          "tag_off": "0x35f",
+          "text_start": "0x365",
+          "text_end": "0x371",
+          "after_4bytes_hex": "16800402"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "？？？",
+      "embedded_sub_tag": "$Tdid6:工員Ｃ",
+      "display_max_bytes": 6,
+      "full_max_bytes": 26,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 2,
+      "xbox360_occurrences": 2,
+      "ps3_old_zh": "？？？",
+      "xbox360_old_zh": "？？？",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x5e8813",
+          "tag_off": "0x337d",
+          "text_start": "0x3383",
+          "text_end": "0x3389",
+          "after_4bytes_hex": "18802840"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x5e8813",
+          "tag_off": "0x3d83",
+          "text_start": "0x3d89",
+          "text_end": "0x3d8f",
+          "after_4bytes_hex": "2380744b"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x5ee53b",
+          "tag_off": "0x337d",
+          "text_start": "0x3383",
+          "text_end": "0x3389",
+          "after_4bytes_hex": "18802840"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "？？？",
+      "embedded_sub_tag": "$Tdid6:ジンナイ",
+      "display_max_bytes": 6,
+      "full_max_bytes": 28,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 2,
+      "xbox360_occurrences": 2,
+      "ps3_old_zh": "？？？",
+      "xbox360_old_zh": "？？？",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x65a0b3",
+          "tag_off": "0x1200",
+          "text_start": "0x1206",
+          "text_end": "0x120c",
+          "after_4bytes_hex": "2780c813"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x6c5693",
+          "tag_off": "0x3bfd",
+          "text_start": "0x3c03",
+          "text_end": "0x3c09",
+          "after_4bytes_hex": "02800446"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x65fddb",
+          "tag_off": "0x1200",
+          "text_start": "0x1206",
+          "text_end": "0x120c",
+          "after_4bytes_hex": "2780c813"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "？？？",
+      "embedded_sub_tag": "$Tdid6:マキ",
+      "display_max_bytes": 6,
+      "full_max_bytes": 24,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 2,
+      "xbox360_occurrences": 2,
+      "ps3_old_zh": "？？？",
+      "xbox360_old_zh": "？？？",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x678e7b",
+          "tag_off": "0x52b5",
+          "text_start": "0x52bb",
+          "text_end": "0x52c1",
+          "after_4bytes_hex": "1b808056"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x6eb477",
+          "tag_off": "0xff0",
+          "text_start": "0xff6",
+          "text_end": "0xffc",
+          "after_4bytes_hex": "12803811"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x67fd53",
+          "tag_off": "0x52b5",
+          "text_start": "0x52bb",
+          "text_end": "0x52c1",
+          "after_4bytes_hex": "1b808056"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "？？？",
+      "embedded_sub_tag": "$Tdid6:ヤス",
+      "display_max_bytes": 6,
+      "full_max_bytes": 24,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 2,
+      "xbox360_occurrences": 2,
+      "ps3_old_zh": "？？？",
+      "xbox360_old_zh": "？？？",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x678e7b",
+          "tag_off": "0x9fae",
+          "text_start": "0x9fb4",
+          "text_end": "0x9fba",
+          "after_4bytes_hex": "028040ac"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x6eb477",
+          "tag_off": "0x9ce",
+          "text_start": "0x9d4",
+          "text_end": "0x9da",
+          "after_4bytes_hex": "1280e80b"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x67fd53",
+          "tag_off": "0x9fae",
+          "text_start": "0x9fb4",
+          "text_end": "0x9fba",
+          "after_4bytes_hex": "028040ac"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "女性の声",
+      "embedded_sub_tag": "$Tdid6:ヒナコ",
+      "display_max_bytes": 8,
+      "full_max_bytes": 28,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 2,
+      "xbox360_occurrences": 2,
+      "ps3_old_zh": "女声",
+      "xbox360_old_zh": "女声",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x6e05d7",
+          "tag_off": "0xc64",
+          "text_start": "0xc6a",
+          "text_end": "0xc72",
+          "after_4bytes_hex": "2980f00b"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x6e05d7",
+          "tag_off": "0xcd6",
+          "text_start": "0xcdc",
+          "text_end": "0xce4",
+          "after_4bytes_hex": "2980280c"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x6e8467",
+          "tag_off": "0xc64",
+          "text_start": "0xc6a",
+          "text_end": "0xc72",
+          "after_4bytes_hex": "2980f00b"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "警備員",
+      "embedded_sub_tag": "$Tdid6:警備員Ｃ",
+      "display_max_bytes": 6,
+      "full_max_bytes": 28,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 2,
+      "xbox360_occurrences": 2,
+      "ps3_old_zh": "警備員",
+      "xbox360_old_zh": "警備員",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x6eb477",
+          "tag_off": "0x27913",
+          "text_start": "0x27919",
+          "text_end": "0x2791f",
+          "after_4bytes_hex": "12806445"
+        },
+        {
+          "platform": "ps3",
+          "buf_off": "0x6eb477",
+          "tag_off": "0x29733",
+          "text_start": "0x29739",
+          "text_end": "0x2973f",
+          "after_4bytes_hex": "2c80cc5a"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x6f3307",
+          "tag_off": "0x27913",
+          "text_start": "0x27919",
+          "text_end": "0x2791f",
+          "after_4bytes_hex": "12806445"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "？？？",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 6,
+      "full_max_bytes": 12,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "ps3_old_zh": "？？？",
+      "xbox360_old_zh": "？？？",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x330bc3",
+          "tag_off": "0x622",
+          "text_start": "0x628",
+          "text_end": "0x62e",
+          "after_4bytes_hex": "3180d803"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x33259b",
+          "tag_off": "0x6af",
+          "text_start": "0x6b5",
+          "text_end": "0x6bb",
+          "after_4bytes_hex": "39801804"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "少女の声",
+      "embedded_sub_tag": "$Tdid6:マリカ",
+      "display_max_bytes": 8,
+      "full_max_bytes": 28,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "ps3_old_zh": "少女",
+      "xbox360_old_zh": "少女",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x37db83",
+          "tag_off": "0xd488",
+          "text_start": "0xd48e",
+          "text_end": "0xd496",
+          "after_4bytes_hex": "0c8040d6"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x37fcc7",
+          "tag_off": "0xd515",
+          "text_start": "0xd51b",
+          "text_end": "0xd523",
+          "after_4bytes_hex": "148080d6"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "シーナ＆ジョー",
+      "embedded_sub_tag": "$Tdid6:合成",
+      "display_max_bytes": 14,
+      "full_max_bytes": 32,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "ps3_old_zh": "希娜与乔",
+      "xbox360_old_zh": "希娜与乔",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x3953e3",
+          "tag_off": "0x6554",
+          "text_start": "0x655a",
+          "text_end": "0x6568",
+          "after_4bytes_hex": "02800882"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x3975bb",
+          "tag_off": "0x65e1",
+          "text_start": "0x65e7",
+          "text_end": "0x65f5",
+          "after_4bytes_hex": "0c804882"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "工員",
+      "embedded_sub_tag": "$Tdid6:工員Ｂ",
+      "display_max_bytes": 4,
+      "full_max_bytes": 24,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "ps3_old_zh": "工員",
+      "xbox360_old_zh": "工員",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x3d3aef",
+          "tag_off": "0xb615",
+          "text_start": "0xb61b",
+          "text_end": "0xb61f",
+          "after_4bytes_hex": "3880c4e3"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x3d5f67",
+          "tag_off": "0xb615",
+          "text_start": "0xb61b",
+          "text_end": "0xb61f",
+          "after_4bytes_hex": "3880c4e3"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "男の人",
+      "embedded_sub_tag": "$Tdid6:シマヅ",
+      "display_max_bytes": 6,
+      "full_max_bytes": 26,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "ps3_old_zh": "男人",
+      "xbox360_old_zh": "男人",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x42012b",
+          "tag_off": "0x1038b",
+          "text_start": "0x10391",
+          "text_end": "0x10397",
+          "after_4bytes_hex": "2080d853"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x4235c7",
+          "tag_off": "0x1038b",
+          "text_start": "0x10391",
+          "text_end": "0x10397",
+          "after_4bytes_hex": "2080d853"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "ウェイトレス",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 12,
+      "full_max_bytes": 18,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "ps3_old_zh": "ウェイトレス",
+      "xbox360_old_zh": "ウェイトレス",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x48a14f",
+          "tag_off": "0x782",
+          "text_start": "0x788",
+          "text_end": "0x794",
+          "after_4bytes_hex": "22801c07"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x48df2b",
+          "tag_off": "0x782",
+          "text_start": "0x788",
+          "text_end": "0x794",
+          "after_4bytes_hex": "22801c07"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "ヒナコ＆ルミ",
+      "embedded_sub_tag": "$Tdid6:合成",
+      "display_max_bytes": 12,
+      "full_max_bytes": 30,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "ps3_old_zh": "雏子与露米",
+      "xbox360_old_zh": "雏子与露米",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x4965c7",
+          "tag_off": "0x190b",
+          "text_start": "0x1911",
+          "text_end": "0x191d",
+          "after_4bytes_hex": "02802c19"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x49a3f3",
+          "tag_off": "0x190b",
+          "text_start": "0x1911",
+          "text_end": "0x191d",
+          "after_4bytes_hex": "02802c19"
+        }
+      ]
+    },
+    {
+      "field": "$Tdid6_standalone",
+      "display_name_jp": "合成;$nwws2:ヒナコ＆ルミ＆シーナ",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 32,
+      "full_max_bytes": 39,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "ps3_old_zh": "合成;$nwws2:ヒナコ＆ルミ＆シーナ",
+      "xbox360_old_zh": "合成;$nwws2:ヒナコ＆ルミ＆シーナ",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x4965c7",
+          "tag_off": "0x1b3c",
+          "text_start": "0x1b43",
+          "text_end": "0x1b63",
+          "after_4bytes_hex": "0280381c"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x49a3f3",
+          "tag_off": "0x1b3c",
+          "text_start": "0x1b43",
+          "text_end": "0x1b63",
+          "after_4bytes_hex": "0280381c"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "コマーシャル",
+      "embedded_sub_tag": "$Tdid6:テレビからの声",
+      "display_max_bytes": 12,
+      "full_max_bytes": 40,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "ps3_old_zh": "广告；＄Ｔｄ",
+      "xbox360_old_zh": "广告；＄Ｔｄ",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x4cb347",
+          "tag_off": "0x5da",
+          "text_start": "0x5e0",
+          "text_end": "0x5ec",
+          "after_4bytes_hex": "1080fc04"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x4cf01f",
+          "tag_off": "0x5da",
+          "text_start": "0x5e0",
+          "text_end": "0x5ec",
+          "after_4bytes_hex": "1080fc04"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "ジョー＆ルミ",
+      "embedded_sub_tag": "$Tdid6:合成",
+      "display_max_bytes": 12,
+      "full_max_bytes": 30,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "ps3_old_zh": "乔　　＆ルミ",
+      "xbox360_old_zh": "乔　　＆ルミ",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x4d5f77",
+          "tag_off": "0x636d",
+          "text_start": "0x6373",
+          "text_end": "0x637f",
+          "after_4bytes_hex": "1680b87a"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x4dad13",
+          "tag_off": "0x636d",
+          "text_start": "0x6373",
+          "text_end": "0x637f",
+          "after_4bytes_hex": "1680b87a"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "警官たち",
+      "embedded_sub_tag": "",
+      "display_max_bytes": 8,
+      "full_max_bytes": 14,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "ps3_old_zh": "警官たち",
+      "xbox360_old_zh": "警官たち",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x537f5f",
+          "tag_off": "0x16823",
+          "text_start": "0x16829",
+          "text_end": "0x16831",
+          "after_4bytes_hex": "188020ca"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x53d4a7",
+          "tag_off": "0x16823",
+          "text_start": "0x16829",
+          "text_end": "0x16831",
+          "after_4bytes_hex": "188020ca"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "男性",
+      "embedded_sub_tag": "$Tdid6:警官Ｃ",
+      "display_max_bytes": 4,
+      "full_max_bytes": 24,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "ps3_old_zh": "男性",
+      "xbox360_old_zh": "男性",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x537f5f",
+          "tag_off": "0x18af9",
+          "text_start": "0x18aff",
+          "text_end": "0x18b03",
+          "after_4bytes_hex": "0280b0f7"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x53d4a7",
+          "tag_off": "0x18af9",
+          "text_start": "0x18aff",
+          "text_end": "0x18b03",
+          "after_4bytes_hex": "0280b0f7"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "幼女",
+      "embedded_sub_tag": "$Tdid6:シーナ",
+      "display_max_bytes": 4,
+      "full_max_bytes": 24,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "ps3_old_zh": "幼女",
+      "xbox360_old_zh": "幼女",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x593293",
+          "tag_off": "0x5a9b",
+          "text_start": "0x5aa1",
+          "text_end": "0x5aa5",
+          "after_4bytes_hex": "0280f068"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x598fbb",
+          "tag_off": "0x5a9b",
+          "text_start": "0x5aa1",
+          "text_end": "0x5aa5",
+          "after_4bytes_hex": "0280f068"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "警備員",
+      "embedded_sub_tag": "$Tdid6:警備員Ａ",
+      "display_max_bytes": 6,
+      "full_max_bytes": 28,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "ps3_old_zh": "警備員",
+      "xbox360_old_zh": "警備員",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x5c22e3",
+          "tag_off": "0x1e733",
+          "text_start": "0x1e739",
+          "text_end": "0x1e73f",
+          "after_4bytes_hex": "1b806cc0"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x5c800b",
+          "tag_off": "0x1e733",
+          "text_start": "0x1e739",
+          "text_end": "0x1e73f",
+          "after_4bytes_hex": "1b806cc0"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "救急隊員",
+      "embedded_sub_tag": "$Tdid6:救急隊員Ａ",
+      "display_max_bytes": 8,
+      "full_max_bytes": 32,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "ps3_old_zh": "救急隊員",
+      "xbox360_old_zh": "救急隊員",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x65a0b3",
+          "tag_off": "0x11436",
+          "text_start": "0x1143c",
+          "text_end": "0x11444",
+          "after_4bytes_hex": "2780846e"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x65fddb",
+          "tag_off": "0x11436",
+          "text_start": "0x1143c",
+          "text_end": "0x11444",
+          "after_4bytes_hex": "2780846e"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "救急隊員",
+      "embedded_sub_tag": "$Tdid6:救急隊員Ｂ",
+      "display_max_bytes": 8,
+      "full_max_bytes": 32,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "ps3_old_zh": "救急隊員",
+      "xbox360_old_zh": "救急隊員",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x65a0b3",
+          "tag_off": "0x114a4",
+          "text_start": "0x114aa",
+          "text_end": "0x114b2",
+          "after_4bytes_hex": "2780cc6e"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x65fddb",
+          "tag_off": "0x114a4",
+          "text_start": "0x114aa",
+          "text_end": "0x114b2",
+          "after_4bytes_hex": "2780cc6e"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "警官",
+      "embedded_sub_tag": "$Tdid6:警官Ｄ",
+      "display_max_bytes": 4,
+      "full_max_bytes": 24,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "ps3_old_zh": "警官",
+      "xbox360_old_zh": "警官",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x6a78bf",
+          "tag_off": "0x661",
+          "text_start": "0x667",
+          "text_end": "0x66b",
+          "after_4bytes_hex": "2880b005"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x6ae797",
+          "tag_off": "0x661",
+          "text_start": "0x667",
+          "text_end": "0x66b",
+          "after_4bytes_hex": "2880b005"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "？？？",
+      "embedded_sub_tag": "$Tdid6:タツ",
+      "display_max_bytes": 6,
+      "full_max_bytes": 24,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "ps3_old_zh": "？？？",
+      "xbox360_old_zh": "？？？",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x6c5693",
+          "tag_off": "0x32cc",
+          "text_start": "0x32d2",
+          "text_end": "0x32d8",
+          "after_4bytes_hex": "3380483b"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x6ccd7b",
+          "tag_off": "0x32cc",
+          "text_start": "0x32d2",
+          "text_end": "0x32d8",
+          "after_4bytes_hex": "3380483b"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "アユミ＆マリヲ",
+      "embedded_sub_tag": "$Tdid6:合成",
+      "display_max_bytes": 14,
+      "full_max_bytes": 32,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "ps3_old_zh": "亚由美＆マリヲ",
+      "xbox360_old_zh": "亚由美＆マリヲ",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x6eb477",
+          "tag_off": "0x241e3",
+          "text_start": "0x241e9",
+          "text_end": "0x241f7",
+          "after_4bytes_hex": "01001901"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x6f3307",
+          "tag_off": "0x241e3",
+          "text_start": "0x241e9",
+          "text_end": "0x241f7",
+          "after_4bytes_hex": "01001901"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "警備員　",
+      "embedded_sub_tag": "$Tdid6:部下",
+      "display_max_bytes": 8,
+      "full_max_bytes": 26,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "ps3_old_zh": "警備員",
+      "xbox360_old_zh": "警備員",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x6eb477",
+          "tag_off": "0x25580",
+          "text_start": "0x25586",
+          "text_end": "0x2558e",
+          "after_4bytes_hex": "2c801415"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x6f3307",
+          "tag_off": "0x25580",
+          "text_start": "0x25586",
+          "text_end": "0x2558e",
+          "after_4bytes_hex": "2c801415"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "警備員",
+      "embedded_sub_tag": "$Tdid6:警備員Ｄ",
+      "display_max_bytes": 6,
+      "full_max_bytes": 28,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "ps3_old_zh": "警備員",
+      "xbox360_old_zh": "警備員",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x6eb477",
+          "tag_off": "0x292c2",
+          "text_start": "0x292c8",
+          "text_end": "0x292ce",
+          "after_4bytes_hex": "2c80d458"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x6f3307",
+          "tag_off": "0x292c2",
+          "text_start": "0x292c8",
+          "text_end": "0x292ce",
+          "after_4bytes_hex": "2c80d458"
+        }
+      ]
+    },
+    {
+      "field": "$nwws",
+      "display_name_jp": "？？？",
+      "embedded_sub_tag": "$Tdid6:ユミコ",
+      "display_max_bytes": 6,
+      "full_max_bytes": 26,
+      "cp932_strict_ok": true,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "ps3_old_zh": "？？？",
+      "xbox360_old_zh": "？？？",
+      "old_zh_trusted": false,
+      "new_zh_display_name": "",
+      "review_status": "pending",
+      "sample_locs": [
+        {
+          "platform": "ps3",
+          "buf_off": "0x7776eb",
+          "tag_off": "0x229eb",
+          "text_start": "0x229f1",
+          "text_end": "0x229f7",
+          "after_4bytes_hex": "168030b3"
+        },
+        {
+          "platform": "xbox360",
+          "buf_off": "0x780e2b",
+          "tag_off": "0x229eb",
+          "text_start": "0x229f1",
+          "text_end": "0x229f7",
+          "after_4bytes_hex": "168030b3"
+        }
+      ]
+    }
+  ]
+}

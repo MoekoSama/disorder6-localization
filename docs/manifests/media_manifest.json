@@ -1,0 +1,92 @@
+{
+  "updated_at": "2026-12-12T13:09:26",
+  "game": "DISORDER6",
+  "platforms": {
+    "ps3": {
+      "videos_dir": "E:\\DISORDER6_合集\\00_干净基线\\media_export\\ps3\\videos",
+      "videos_count": 3,
+      "images": {
+        "external_png_count": 3,
+        "rio_uncompressed_png_count": 31,
+        "cr6ti": {
+          "dir": "E:\\DISORDER6_合集\\00_干净基线\\media_export\\ps3\\images\\cr6ti",
+          "count": 648,
+          "opaque_fl2": 381,
+          "transparent_fl3": 267,
+          "png_files_on_disk": 648,
+          "manifest": "E:\\DISORDER6_合集\\00_干净基线\\media_export\\ps3\\images\\cr6ti_cr8ct_manifest.json"
+        },
+        "cr8ct": {
+          "dir": "E:\\DISORDER6_合集\\00_干净基线\\media_export\\ps3\\images\\cr8ct",
+          "count": 16,
+          "png_files_on_disk": 16
+        },
+        "cac7ti": {
+          "dir": "E:\\DISORDER6_合集\\00_干净基线\\media_export\\ps3\\images\\cac7ti",
+          "objects": 617,
+          "frames": 2149,
+          "word16_exact": 2149,
+          "rem_bytes_distribution": {
+            "1": 1086,
+            "0": 1063
+          },
+          "png_files_on_disk": 2149,
+          "manifest": "E:\\DISORDER6_合集\\00_干净基线\\media_export\\ps3\\images\\cac7ti_manifest.json"
+        },
+        "trophy_trp_files": 26,
+        "trophy_trp_png_count": 24
+      },
+      "total_bytes": 967073664
+    },
+    "xbox360": {
+      "videos_dir": "E:\\DISORDER6_合集\\00_干净基线\\media_export\\xbox360\\videos",
+      "videos_count": 3,
+      "images": {
+        "external_png_count": 2,
+        "rio_uncompressed_png_count": 31,
+        "cr6ti": {
+          "dir": "E:\\DISORDER6_合集\\00_干净基线\\media_export\\xbox360\\images\\cr6ti",
+          "count": 649,
+          "opaque_fl2": 381,
+          "transparent_fl3": 268,
+          "png_files_on_disk": 649,
+          "manifest": "E:\\DISORDER6_合集\\00_干净基线\\media_export\\xbox360\\images\\cr6ti_cr8ct_manifest.json"
+        },
+        "cr8ct": {
+          "dir": "E:\\DISORDER6_合集\\00_干净基线\\media_export\\xbox360\\images\\cr8ct",
+          "count": 16,
+          "png_files_on_disk": 16
+        },
+        "cac7ti": {
+          "dir": "E:\\DISORDER6_合集\\00_干净基线\\media_export\\xbox360\\images\\cac7ti",
+          "objects": 617,
+          "frames": 2149,
+          "word16_exact": 2149,
+          "rem_bytes_distribution": {
+            "1": 1086,
+            "0": 1063
+          },
+          "png_files_on_disk": 2149,
+          "manifest": "E:\\DISORDER6_合集\\00_干净基线\\media_export\\xbox360\\images\\cac7ti_manifest.json"
+        },
+        "external_xpr_count": 2,
+        "xpr_decoded": {
+          "dir": "E:\\DISORDER6_合集\\00_干净基线\\media_export\\xbox360\\images\\xpr_decoded",
+          "resource_xpr_status": "empty_xpr2_container (num_res=0, data_sz=0)",
+          "arial_16_xpr_status": "decoded_512x84_A4R4G4B4_linear_8in16 + 4 monochrome RGBA channel splits + raw FontData.bin",
+          "png_files_on_disk": 5,
+          "files": [
+            "Arial_16_FontData.bin",
+            "Arial_16_FontTexture.png",
+            "Arial_16_chA.png",
+            "Arial_16_chB.png",
+            "Arial_16_chG.png",
+            "Arial_16_chR.png"
+          ]
+        }
+      },
+      "total_bytes": 922826261
+    }
+  },
+  "previous_summary": null
+}

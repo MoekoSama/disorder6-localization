@@ -1,0 +1,26 @@
+{
+  "project": "DISORDER6",
+  "encoding_rules": [
+    "Use platform-specific CP932 + borrow_map encoding to verify actual encoded byte length <= `max_bytes` (never approximate with `len(new_zh) * 2`, because ASCII & half-width katakana are 1 byte).",
+    "Forbid silent truncation; fail loudly on any +1B overflow.",
+    "Use U+2015 (`―`, CP932 0x815C) instead of U+2014 (`—`, invalid in CP932).",
+    "Preserve exact `pause_0x03_count`, `terminator`, and trailing voice IDs."
+  ],
+  "terms": {
+    "ジョー": "乔",
+    "シーナ": "希娜",
+    "粃": "粃（原作管理人格汉字名，保留「粃」不改）",
+    "マリカ": "真理香（统一不用马里卡/玛莉卡）",
+    "マリヲ": "真理夫（统一不用马里奥/玛里欧）",
+    "ヒナコ": "雏子",
+    "アユミ": "步美",
+    "ゲンジ": "源治",
+    "コバヤカワ": "小早川",
+    "ダテ": "伊达",
+    "ルミ": "留美",
+    "ハヤト": "隼人",
+    "ユーノ": "由乃",
+    "ジンナイ": "阵内（统一不用神内/仁奈）",
+    "セオ": "塞奥（统一不用西奥/千绪）"
+  }
+}

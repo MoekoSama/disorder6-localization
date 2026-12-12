@@ -1,0 +1,315 @@
+{
+  "project": "DISORDER6",
+  "schema_version": "3.0-byte-exact-pascal-verified",
+  "chunk_size": 500,
+  "total_entries": 16757,
+  "total_chunks": 34,
+  "chunks": [
+    {
+      "file": "chunk_001.json",
+      "count": 500,
+      "first_uid": "D6U_00001",
+      "last_uid": "D6U_00500",
+      "translated": 0,
+      "reviewed": 0,
+      "sha256": "c802a66e0abb73845520c32311ceab467ce14a10c73032b1ec300b14ff36ea6b"
+    },
+    {
+      "file": "chunk_002.json",
+      "count": 500,
+      "first_uid": "D6U_00501",
+      "last_uid": "D6U_01000",
+      "translated": 0,
+      "reviewed": 0,
+      "sha256": "507378501f220a9137d3cc2504370d86eaf324c2cb9cfc17293f9a6af3f59fd1"
+    },
+    {
+      "file": "chunk_003.json",
+      "count": 500,
+      "first_uid": "D6U_01001",
+      "last_uid": "D6U_01500",
+      "translated": 0,
+      "reviewed": 0,
+      "sha256": "b50ba32e9302fcdce574b284973d8d13a25aac97339f44ad3f40ae5c54d2b967"
+    },
+    {
+      "file": "chunk_004.json",
+      "count": 500,
+      "first_uid": "D6U_01501",
+      "last_uid": "D6U_02000",
+      "translated": 0,
+      "reviewed": 0,
+      "sha256": "04804625b3098dc1dc7100b1a8e44aa5727a130ec6168c111bb2b3c932c195b3"
+    },
+    {
+      "file": "chunk_005.json",
+      "count": 500,
+      "first_uid": "D6U_02001",
+      "last_uid": "D6U_02500",
+      "translated": 0,
+      "reviewed": 0,
+      "sha256": "32822a37ac3a31cb77b7c7f5eb30db0ddafc9493cdee00f7c9278562435f9d07"
+    },
+    {
+      "file": "chunk_006.json",
+      "count": 500,
+      "first_uid": "D6U_02501",
+      "last_uid": "D6U_03000",
+      "translated": 0,
+      "reviewed": 0,
+      "sha256": "10e19863af27619ab77f88da0e4f16e4c8795aabd583d7441e18a60302595de8"
+    },
+    {
+      "file": "chunk_007.json",
+      "count": 500,
+      "first_uid": "D6U_03001",
+      "last_uid": "D6U_03500",
+      "translated": 0,
+      "reviewed": 0,
+      "sha256": "d7fabd9ac3d7b37c4668d8818afc97a025c897b1e1a6d1d300d1ee7602d26ad5"
+    },
+    {
+      "file": "chunk_008.json",
+      "count": 500,
+      "first_uid": "D6U_03501",
+      "last_uid": "D6U_04000",
+      "translated": 0,
+      "reviewed": 0,
+      "sha256": "0a33e17b20d1f85a55d158ed79f8c287fc419be2ac96fd24258de141fae11b24"
+    },
+    {
+      "file": "chunk_009.json",
+      "count": 500,
+      "first_uid": "D6U_04001",
+      "last_uid": "D6U_04500",
+      "translated": 0,
+      "reviewed": 0,
+      "sha256": "b364b5df43eee6f3bb75b50abbe9ea262ce78a9291d9900a00aa5fa6c026c73d"
+    },
+    {
+      "file": "chunk_010.json",
+      "count": 500,
+      "first_uid": "D6U_04501",
+      "last_uid": "D6U_05000",
+      "translated": 0,
+      "reviewed": 0,
+      "sha256": "0095967c78a9da5ec2ab43a1f24b70562de3b48928a0beecf24ac03510de9dd2"
+    },
+    {
+      "file": "chunk_011.json",
+      "count": 500,
+      "first_uid": "D6U_05001",
+      "last_uid": "D6U_05500",
+      "translated": 0,
+      "reviewed": 0,
+      "sha256": "acbd08085037f19f6b1e8ba2736b06924f7e950c6c0fea669edd099548a83693"
+    },
+    {
+      "file": "chunk_012.json",
+      "count": 500,
+      "first_uid": "D6U_05501",
+      "last_uid": "D6U_06000",
+      "translated": 0,
+      "reviewed": 0,
+      "sha256": "616e58c637fbc67423ed8f159e436f41e081156370ad60413719ff1602047e42"
+    },
+    {
+      "file": "chunk_013.json",
+      "count": 500,
+      "first_uid": "D6U_06001",
+      "last_uid": "D6U_06500",
+      "translated": 0,
+      "reviewed": 0,
+      "sha256": "496a12c8bd3f7458a630cd8ecb5a502d5b0b7aab89b47fe9750dffe2da5dd291"
+    },
+    {
+      "file": "chunk_014.json",
+      "count": 500,
+      "first_uid": "D6U_06501",
+      "last_uid": "D6U_07000",
+      "translated": 0,
+      "reviewed": 0,
+      "sha256": "3d71c5e886d0648e838367e371dc567485c9b8fc19a20120e4a8f759690e8e19"
+    },
+    {
+      "file": "chunk_015.json",
+      "count": 500,
+      "first_uid": "D6U_07001",
+      "last_uid": "D6U_07500",
+      "translated": 0,
+      "reviewed": 0,
+      "sha256": "e71d0d95c89cc33a7a6751473c10ffb38191dc96811ecdf861a162de00b12f44"
+    },
+    {
+      "file": "chunk_016.json",
+      "count": 500,
+      "first_uid": "D6U_07501",
+      "last_uid": "D6U_08000",
+      "translated": 0,
+      "reviewed": 0,
+      "sha256": "75eeb2861cac15e4f99a22d4fa5acecc0e7996412033022c2f53c7b7bcaa9970"
+    },
+    {
+      "file": "chunk_017.json",
+      "count": 500,
+      "first_uid": "D6U_08001",
+      "last_uid": "D6U_08500",
+      "translated": 0,
+      "reviewed": 0,
+      "sha256": "7ef0a7e82c092248df37a05f16a06988f6ed11ea653c7c83b11f9def00c52687"
+    },
+    {
+      "file": "chunk_018.json",
+      "count": 500,
+      "first_uid": "D6U_08501",
+      "last_uid": "D6U_09000",
+      "translated": 0,
+      "reviewed": 0,
+      "sha256": "0d8368216ff4a134173b7d3cc0ac3c80804aed7cc4416dbbdebd1003ddd4f813"
+    },
+    {
+      "file": "chunk_019.json",
+      "count": 500,
+      "first_uid": "D6U_09001",
+      "last_uid": "D6U_09500",
+      "translated": 0,
+      "reviewed": 0,
+      "sha256": "ae2dc91ab664cd5e1703f3107b195fb4509068cd77dc5c33a3463e04553f281b"
+    },
+    {
+      "file": "chunk_020.json",
+      "count": 500,
+      "first_uid": "D6U_09501",
+      "last_uid": "D6U_10000",
+      "translated": 0,
+      "reviewed": 0,
+      "sha256": "4ab8a2b785e0826aa16ed580699171349f7a35d4e33b8a85f4f3663925cf0d5d"
+    },
+    {
+      "file": "chunk_021.json",
+      "count": 500,
+      "first_uid": "D6U_10001",
+      "last_uid": "D6U_10500",
+      "translated": 0,
+      "reviewed": 0,
+      "sha256": "e4be361884b18f752d6dc0892f60b2db27ba49039e67a3568e99134c13bbade4"
+    },
+    {
+      "file": "chunk_022.json",
+      "count": 500,
+      "first_uid": "D6U_10501",
+      "last_uid": "D6U_11000",
+      "translated": 0,
+      "reviewed": 0,
+      "sha256": "0e0f2995476e34aff045f77fd8cf8bcfe3ccf2e8bb68044e118f7b3a093042a7"
+    },
+    {
+      "file": "chunk_023.json",
+      "count": 500,
+      "first_uid": "D6U_11001",
+      "last_uid": "D6U_11500",
+      "translated": 0,
+      "reviewed": 0,
+      "sha256": "ccdcffe721c6877317861374a52fca266a30ea35f0e2065d5e3a204454e12031"
+    },
+    {
+      "file": "chunk_024.json",
+      "count": 500,
+      "first_uid": "D6U_11501",
+      "last_uid": "D6U_12000",
+      "translated": 0,
+      "reviewed": 0,
+      "sha256": "86c236b498bfbca098c66ac5132b8d6c2999372541912d203917b7bfb449e2a7"
+    },
+    {
+      "file": "chunk_025.json",
+      "count": 500,
+      "first_uid": "D6U_12001",
+      "last_uid": "D6U_12500",
+      "translated": 0,
+      "reviewed": 0,
+      "sha256": "5518cb7d51be085726fe240a3d39cfb6c1c01a30d777971aa1bd2c02891cd239"
+    },
+    {
+      "file": "chunk_026.json",
+      "count": 500,
+      "first_uid": "D6U_12501",
+      "last_uid": "D6U_13000",
+      "translated": 0,
+      "reviewed": 0,
+      "sha256": "938466ab0668c9128ab346493f5861209e58ed261d14cdd1fb5c0a7212da1b2d"
+    },
+    {
+      "file": "chunk_027.json",
+      "count": 500,
+      "first_uid": "D6U_13001",
+      "last_uid": "D6U_13500",
+      "translated": 0,
+      "reviewed": 0,
+      "sha256": "cfd479e3b9c4edc3b9b22217d89a732f7aa206d1520194a42996802d96d3e06d"
+    },
+    {
+      "file": "chunk_028.json",
+      "count": 500,
+      "first_uid": "D6U_13501",
+      "last_uid": "D6U_14000",
+      "translated": 0,
+      "reviewed": 0,
+      "sha256": "21da8033361bccea230e4eb19a5f2478378e66a60aef1210ce53f5063c9f2813"
+    },
+    {
+      "file": "chunk_029.json",
+      "count": 500,
+      "first_uid": "D6U_14001",
+      "last_uid": "D6U_14500",
+      "translated": 0,
+      "reviewed": 0,
+      "sha256": "b68ba994ac6a20e05c2e5e4a4398f4645f3c4fc214aa65fc2db3fc538fec8fc8"
+    },
+    {
+      "file": "chunk_030.json",
+      "count": 500,
+      "first_uid": "D6U_14501",
+      "last_uid": "D6U_15000",
+      "translated": 0,
+      "reviewed": 0,
+      "sha256": "95d7e7aabc975a6813bc80f05e47e8a8e2f4f32c4f806136e5eda507415bbec6"
+    },
+    {
+      "file": "chunk_031.json",
+      "count": 500,
+      "first_uid": "D6U_15001",
+      "last_uid": "D6U_15500",
+      "translated": 0,
+      "reviewed": 0,
+      "sha256": "0ada7261f2ec0f5922cef8898e8b6e842faed7156bfc4ff7fc2f762e1f229e7a"
+    },
+    {
+      "file": "chunk_032.json",
+      "count": 500,
+      "first_uid": "D6U_15501",
+      "last_uid": "D6U_16000",
+      "translated": 0,
+      "reviewed": 0,
+      "sha256": "ad7264673be30d8ed8d3fd3cde30633063fa7c20dd256fe57d01af4e8aa298cc"
+    },
+    {
+      "file": "chunk_033.json",
+      "count": 500,
+      "first_uid": "D6U_16001",
+      "last_uid": "D6U_16500",
+      "translated": 0,
+      "reviewed": 0,
+      "sha256": "9ebb979d8f540e4d3bbac9c2b5e4af067796ef61c617ed2771adcbfd7c846048"
+    },
+    {
+      "file": "chunk_034.json",
+      "count": 257,
+      "first_uid": "D6U_16501",
+      "last_uid": "D6U_16757",
+      "translated": 0,
+      "reviewed": 0,
+      "sha256": "94d71cde889404eda392dc5a1a3c573bad3306314dd21e866a270bc4cb106cb1"
+    }
+  ]
+}

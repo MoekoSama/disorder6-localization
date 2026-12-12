@@ -1,0 +1,6443 @@
+{
+  "chunk_id": "034",
+  "schema_version": "3.0-byte-exact-pascal-verified",
+  "range": {
+    "start_index": 16500,
+    "count": 257,
+    "first_uid": "D6U_16501",
+    "last_uid": "D6U_16757"
+  },
+  "old_zh_trusted": false,
+  "entries": [
+    {
+      "uid": "D6U_16501",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 24,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18711"
+      ],
+      "jp": "「ま、腕だけは確かだな」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「嘛，技术倒是不错」",
+      "xbox360_old_zh_sample": "「嘛，技术倒是不错」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16502",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 34,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18712"
+      ],
+      "jp": "「おや、引っかかる言い方をするな」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「哎呀，别这么说」",
+      "xbox360_old_zh_sample": "「哎呀，别这么说」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16503",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 44,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18713"
+      ],
+      "jp": "「気にすんなよ。それより先生、ちょっと……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「别在意。话说，医生，稍微……」",
+      "xbox360_old_zh_sample": "「别在意。话说，医生，稍微……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16504",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 60,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18715"
+      ],
+      "jp": "「いいから。ああ、二人はそこに座って、ちょっと待っててくれ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「没事的。你们两个就在那边坐着，稍等一下」",
+      "xbox360_old_zh_sample": "「没事的。你们两个就在那边坐着，稍等一下」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16505",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 72,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18716"
+      ],
+      "jp": "ヒナコさんは僕たちを残して、ジンナイ先生と一緒に隣の部屋に消えていった。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "雏子她留下我们，和阵内老师一起消失在隔壁房间里。",
+      "xbox360_old_zh_sample": "雏子她留下我们，和阵内老师一起消失在隔壁房间里。",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16506",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 16,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18717"
+      ],
+      "jp": "「診療所か……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「诊所吗……」",
+      "xbox360_old_zh_sample": "「诊所吗……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16507",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 64,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18718"
+      ],
+      "jp": "僕たちが座ると、年季が入ったソファのスプリングがギギギと鳴った。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "我们坐下时，老旧沙发的弹簧发出咯吱咯吱的声音。",
+      "xbox360_old_zh_sample": "我们坐下时，老旧沙发的弹簧发出咯吱咯吱的声音。",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16508",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 55,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18719"
+      ],
+      "jp": "鼻を突く薬品の匂い。\n戸棚に並んだ、たくさんのガラス瓶。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "刺鼻的药品气味。柜子\n里排满了许多玻璃瓶。",
+      "xbox360_old_zh_sample": "刺鼻的药品气味。柜子\n里排满了许多玻璃瓶。",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16509",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 114,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18720"
+      ],
+      "jp": "こういう場所に来たことがあるような、ないような……まあ、きっと病院や診療所なんて、どこもこんな感じなんだろうけど。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "好像来过这种地方，又好像没来过……嘛，医院和诊所大概都是这个样子吧。",
+      "xbox360_old_zh_sample": "好像来过这种地方，又好像没来过……嘛，医院和诊所大概都是这个样子吧。",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16510",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 64,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18722"
+      ],
+      "jp": "ふとシーナを見ると、不安そうに唇をかみしめ、息を押し殺していた。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "我忽然看向希娜，她紧咬着嘴唇，神情不安，屏住了呼吸。",
+      "xbox360_old_zh_sample": "我忽然看向希娜，她紧咬着嘴唇，神情不安，屏住了呼吸。",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16511",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 34,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18723"
+      ],
+      "jp": "「もしかして……病院、嫌いなの？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「难道……不喜欢医院吗？」",
+      "xbox360_old_zh_sample": "「难道……不喜欢医院吗？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16512",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 44,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18725"
+      ],
+      "jp": "「どうして？　何かいやな思い出でもあるの？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「为什么？有什么不好的回忆吗？」",
+      "xbox360_old_zh_sample": "「为什么？有什么不好的回忆吗？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16513",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 87,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18726"
+      ],
+      "jp": "シーナは唇を一文字につぐみ、押し黙ってしまった。\n何かよほどのことがあったんだろうか……",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "希娜把嘴唇抿成一条线，沉默不语。难道发生了什么大\n事……",
+      "xbox360_old_zh_sample": "希娜把嘴唇　成一条线，沉默不语。难道发生了什么大\n事……",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified",
+        "internal_fullwidth_space_possible_missing_glyph"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16514",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 72,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18727"
+      ],
+      "jp": "「お待たせ。とりあえず、二人があたいにとって何者なのか、話しておいたぜ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「让你们久等了。先说说你们对我来说是什么人吧」",
+      "xbox360_old_zh_sample": "「让你们久等了。先说说你们对我来说是什么人吧」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16515",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 68,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18728"
+      ],
+      "jp": "「大体のところは聞いたよ。君ら、厄介事に巻き込まれているみたいだな」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「大致听说了。你们好像卷入了麻烦呢」",
+      "xbox360_old_zh_sample": "「大致听说了。你们好像卷入了麻烦呢」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16516",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 68,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18729"
+      ],
+      "jp": "「……らしいです。自分のことをらしいですって言うのも変ですけど……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「……是的。说自己是这样也挺奇怪的……」",
+      "xbox360_old_zh_sample": "「……是的。说自己是这样也挺奇怪的……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16517",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 34,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18730"
+      ],
+      "jp": "「そこんとこの事情も、一応聞いた」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「关于这方面的事情，我也听说了一些",
+      "xbox360_old_zh_sample": "「关于这方面的事情，我也听说了一些",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified",
+        "possible_end_truncation"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified",
+        "possible_end_truncation"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16518",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 136,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18731"
+      ],
+      "jp": "「私は患者のプライバシーには、必要以上に踏み込まない主義なんだが……君らみたいなケースの場合、するべきことはしとかなきゃいかんだろうな」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「私は患者のプライバシーには、ＤＩＤ患者有一些共同点，比如说，很多情况下，发病的契机是幼时\\x8e 玛莉欧是个女孩。神内说的那个女孩似乎对我们知",
+      "xbox360_old_zh_sample": "「私は患者のプライバシーには、ＤＩＤ患者有一些共同点，比如说，很多情况下，发病的契机是幼时\\x8e 玛莉欧是个女孩。神内说的那个女孩似乎对我们知",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified",
+        "mixed_jp_hiragana_residual",
+        "katakana_residual",
+        "possible_end_truncation",
+        "name_inconsistency_神内仁奈_vs_阵内"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified",
+        "mixed_jp_hiragana_residual",
+        "katakana_residual",
+        "possible_end_truncation",
+        "name_inconsistency_神内仁奈_vs_阵内"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16519",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 44,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18732"
+      ],
+      "jp": "「僕たちみたいな場合に、するべきこと……？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「像我们这样的情况，应该做的事情……？」",
+      "xbox360_old_zh_sample": "「像我们这样的情况，应该做的事情……？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16520",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 58,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18733"
+      ],
+      "jp": "「単刀直入に言うと、誰かに暴行されてないかのチェックだよ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「直截了当地说，就是检查一下有没有被人侵犯」",
+      "xbox360_old_zh_sample": "「直截了当地说，就是检查一下有没有被人侵犯」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16521",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 16,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18734"
+      ],
+      "jp": "「暴行って……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「暴行是……」",
+      "xbox360_old_zh_sample": "「暴行是……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16522",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 30,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18736"
+      ],
+      "jp": "「いわゆる、多重人格のことだ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「也就是说，多重人格的事」",
+      "xbox360_old_zh_sample": "「也就是说，多重人格的事」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16523",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 30,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18737"
+      ],
+      "jp": "「ああ、それなら、わかります」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「啊，那我明白了」",
+      "xbox360_old_zh_sample": "「啊，那我明白了」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16524",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 68,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18738"
+      ],
+      "jp": "「そうか。ってことで、診察させてもらうよ。まずは、シーナくんからだ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「是吗。那么，我要开始诊察了。首先是，希娜」",
+      "xbox360_old_zh_sample": "「是吗。那么，我要开始诊察了。首先是，希娜」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16525",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 30,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18739"
+      ],
+      "jp": "「あっ……！　ジョーくん……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「啊……！乔君……」",
+      "xbox360_old_zh_sample": "「啊……！乔君……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16526",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 50,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18740"
+      ],
+      "jp": "シーナは不安そうに、僕の腕にギュッとしがみついた。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "希娜不安地紧紧抓住我的手臂。",
+      "xbox360_old_zh_sample": "希娜不安地紧紧抓住我的手臂。",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16527",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 60,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18741"
+      ],
+      "jp": "「君のために必要な診察だよ。だから、先生の言うことを聞こう」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「这是为了你的必要诊察。所以，要听老师的话哦」",
+      "xbox360_old_zh_sample": "「这是为了你的必要诊察。所以，要听老师的话哦」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16528",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 32,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18742"
+      ],
+      "jp": "「シーナのために……必要なの？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「为了希娜……真的有必要吗？」",
+      "xbox360_old_zh_sample": "「为了希娜……真的有必要吗？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16529",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 32,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18743"
+      ],
+      "jp": "「うん、僕たちのためでもあるよ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「嗯，也是为了我们」",
+      "xbox360_old_zh_sample": "「嗯，也是为了我们」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16530",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 46,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18744"
+      ],
+      "jp": "「わかった……ジョーくんが、そう言うなら……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「我明白了……如果乔君这么说的话……」",
+      "xbox360_old_zh_sample": "「我明白了……如果乔君这么说的话……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16531",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 64,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18745"
+      ],
+      "jp": "「心配しなくていい。すぐに終わるし、何も痛いことはしないからね」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「不用担心。很快就结束，也不会做什么痛苦的事」",
+      "xbox360_old_zh_sample": "「不用担心。很快就结束，也不会做什么痛苦的事」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16532",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 128,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18747"
+      ],
+      "jp": "「んなわけで……これからの検査は、年頃の女子にとって、プライベートな検査なわけ。悪いけど、ジョーは、ちょっと席を外しといてくれ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「因为一个身体里寄宿着多个人格，所以每当人格切换时，记忆就会出现空白。那种断断续续的状态。",
+      "xbox360_old_zh_sample": "「因为一个身体里寄宿着多个人格，所以每当人格切换时，记忆就会出现空白。那种断断续续的状态。",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16533",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 36,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18748"
+      ],
+      "jp": "「それは構わないけど、これじゃ……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「这倒没问题，但这样的话……」",
+      "xbox360_old_zh_sample": "「这倒没问题，但这样的话……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16534",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 54,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18749"
+      ],
+      "jp": "僕は、手首にしっかりはまった手錠をヒナコさんに見せた。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "我把紧紧锁住手腕的手铐给雏子看。",
+      "xbox360_old_zh_sample": "我把紧紧锁住手腕的手铐给雏子看。",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16535",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 54,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18750"
+      ],
+      "jp": "「そうだよなぁ。どっか行くわけにはいかねーよなぁ……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「是啊，没办法去哪里啊……」",
+      "xbox360_old_zh_sample": "「是啊，没办法去哪里啊……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16536",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 60,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18751"
+      ],
+      "jp": "そう呟きながら、ヒナコさんは僕の後ろに回り、肩に手を置いた。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "希娜酱一边喃喃自语，一边绕到我身后，手放在我的肩膀上。",
+      "xbox360_old_zh_sample": "希娜酱一边喃喃自语，一边绕到我身后，手放在我的肩膀上。",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16537",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 36,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18752"
+      ],
+      "jp": "「悪いが、ちょっと眠っててもらうぜ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「抱歉啊，让你稍微睡一下」",
+      "xbox360_old_zh_sample": "「抱歉啊，让你稍微睡一下」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16538",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 48,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18755"
+      ],
+      "jp": "首の後ろに衝撃を受け、意識が遠くなっていった……",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "我感到脖子后面一阵冲击，意识渐渐模糊……",
+      "xbox360_old_zh_sample": "我感到脖子后面一阵冲击，意识渐渐模糊……",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16539",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 12,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18757"
+      ],
+      "jp": "「んん……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「嗯嗯……」",
+      "xbox360_old_zh_sample": "「嗯嗯……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16540",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 16,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18758"
+      ],
+      "jp": "「……はっ！？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「……哈！？」",
+      "xbox360_old_zh_sample": "「……哈！？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16541",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 24,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18759"
+      ],
+      "jp": "「あ……あれ、僕は……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「啊……我这是……」",
+      "xbox360_old_zh_sample": "「啊……我这是……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16542",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 16,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18760"
+      ],
+      "jp": "「目が覚めた？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「醒了吗？」",
+      "xbox360_old_zh_sample": "「醒了吗？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16543",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 32,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18761"
+      ],
+      "jp": "「あっ……！　シーナ、診察は？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「啊……！希娜，检查结束了吗？」",
+      "xbox360_old_zh_sample": "「啊……！希娜，检查结束了吗？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16544",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 18,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18762"
+      ],
+      "jp": "「もう終わったよ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「已经结束了」",
+      "xbox360_old_zh_sample": "「已经结束了」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16545",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 48,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18763"
+      ],
+      "jp": "「え？　だって、これから始めるって、先生が……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「诶？可是，老师不是说要开始吗……」",
+      "xbox360_old_zh_sample": "「诶？可是，老师不是说要开始吗……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16546",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 46,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18764"
+      ],
+      "jp": "「だって、ジョーくん、気絶しちゃったから……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「因为，乔君你晕过去了嘛……」",
+      "xbox360_old_zh_sample": "「因为，乔君你晕过去了嘛……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16547",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 38,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18766"
+      ],
+      "jp": "そういえば、ヒナコさんに首の後ろを……",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "说起来，是希娜酱把我脖子后面……",
+      "xbox360_old_zh_sample": "说起来，是希娜酱把我脖子后面……",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16548",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 36,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18767"
+      ],
+      "jp": "「悪かったな、ジョー。痛くねぇか？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「抱歉啊，乔。没痛吧？」",
+      "xbox360_old_zh_sample": "「抱歉啊，乔。没痛吧？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16549",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 42,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18768"
+      ],
+      "jp": "「痛いと言われれば、痛い気がするけど……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「如果说痛的话，感觉有点痛……」",
+      "xbox360_old_zh_sample": "「如果说痛的话，感觉有点痛……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16550",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 48,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18769"
+      ],
+      "jp": "「はははっ。男なんだから、それっくらい我慢しな」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「哈哈哈。你是男生嘛，忍耐一下就好」",
+      "xbox360_old_zh_sample": "「哈哈哈。你是男生嘛，忍耐一下就好」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16551",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 66,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18771"
+      ],
+      "jp": "「まっ、しょーがねーだろ？　この手錠の鎖、簡単に切れそうもねーし」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「嘛，没办法吧？这手铐的链子，看起来也不容易切断」",
+      "xbox360_old_zh_sample": "「嘛，没办法吧？这手铐的链子，看起来也不容易切断」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16552",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 58,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18772"
+      ],
+      "jp": "「でも、眠らせるなら眠らせるで、別の方法があるんじゃ……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「不过，如果要让她睡着的话，应该还有别的方法吧……」",
+      "xbox360_old_zh_sample": "「不过，如果要让她睡着的话，应该还有别的方法吧……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16553",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 44,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18773"
+      ],
+      "jp": "「贅沢言うな。麻酔だってタダじゃないんだぞ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「别奢望了。麻醉也不是免费的」",
+      "xbox360_old_zh_sample": "「别奢望了。麻醉也不是免费的」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16554",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 38,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18774"
+      ],
+      "jp": "「まあ、そうかも知れないですけど……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「嘛，可能是这样……」",
+      "xbox360_old_zh_sample": "「嘛，可能是这样……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16555",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 26,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18775"
+      ],
+      "jp": "「それじゃ、次に行こうか」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「那么，接下来我们去吧」",
+      "xbox360_old_zh_sample": "「那么，接下来我们去吧」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16556",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 54,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18776"
+      ],
+      "jp": "「次？　シーナの診察は、終わったんじゃないんですか？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「接下来？希娜的检查不是已经结束了吗？」",
+      "xbox360_old_zh_sample": "「接下来？希娜的检查不是已经结束了吗？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16557",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 24,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18777"
+      ],
+      "jp": "「うん、もう終わったよ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「嗯，已经结束了」",
+      "xbox360_old_zh_sample": "「嗯，已经结束了」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16558",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 18,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18778"
+      ],
+      "jp": "「今度は君の番だ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「这次轮到你了」",
+      "xbox360_old_zh_sample": "「这次轮到你了」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16559",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 28,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18779"
+      ],
+      "jp": "「えっ？　いったいなんで？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「诶？到底为什么？」",
+      "xbox360_old_zh_sample": "「诶？到底为什么？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16560",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 60,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18780"
+      ],
+      "jp": "「記憶がないなら、君も誰かに暴行された可能性は否定できない」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「如果你没有记忆，也不能否定你被谁袭击的可能性」",
+      "xbox360_old_zh_sample": "「如果你没有记忆，也不能否定你被谁袭击的可能性」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16561",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 28,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18781"
+      ],
+      "jp": "「僕が？　そんなはずは……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「我被？不可能吧……」",
+      "xbox360_old_zh_sample": "「我被？不可能吧……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16562",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 86,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18782"
+      ],
+      "jp": "「ってなわけで、今度はシーナに眠っててもらわなきゃな。男子のプライベートな問題だから」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「所以，这次得让希娜睡着。因为这是男生的私事」",
+      "xbox360_old_zh_sample": "「所以，这次得让希娜睡着。因为这是男生的私事」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16563",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 34,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18784"
+      ],
+      "jp": "「ちょ、ちょっと、ヒナコさん！！」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「等、等一下，雏子小姐！！」",
+      "xbox360_old_zh_sample": "「等、等一下，雏子小姐！！」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16564",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 18,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18785"
+      ],
+      "jp": "「許せよ、姉貴！」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「原谅我，姐姐大人",
+      "xbox360_old_zh_sample": "「原谅我，姐姐大人",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified",
+        "possible_end_truncation"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified",
+        "possible_end_truncation"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16565",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 62,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18787"
+      ],
+      "jp": "首に手刀を喰らったシーナは、一瞬にしてソファの上に崩れ落ちた。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "希娜被手刀击中，瞬间倒在了沙发上。",
+      "xbox360_old_zh_sample": "希娜被手刀击中，瞬间倒在了沙发上。",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16566",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 12,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18788"
+      ],
+      "jp": "「酷い……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「太过分了…",
+      "xbox360_old_zh_sample": "「太过分了…",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16567",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 74,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18789"
+      ],
+      "jp": "「大丈夫だって。怪我なんかさせやしねーよ。ジョーだって、大丈夫だったろ？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「没事的。不会受伤的。乔也没事吧？」",
+      "xbox360_old_zh_sample": "「没事的。不会受伤的。乔也没事吧？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16568",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 28,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18790"
+      ],
+      "jp": "「確かに、そうですけど……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「确实是这样，不过……」",
+      "xbox360_old_zh_sample": "「确实是这样，不过……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16569",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 58,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18791"
+      ],
+      "jp": "「いつもやってることなんだから、あたいの腕を信用しろって」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「反正都是常做的事，信任我的技术吧」",
+      "xbox360_old_zh_sample": "「反正都是常做的事，信任我的技术吧」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16570",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 42,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18792"
+      ],
+      "jp": "「麻酔代が節約できて、うちは助かってるよ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「省下麻醉费，对我们来说很有帮助」",
+      "xbox360_old_zh_sample": "「省下麻醉费，对我们来说很有帮助」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16571",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 48,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18793"
+      ],
+      "jp": "「ははっ。麻酔要らずのヒナコとはあたいのことだ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「哈哈，麻醉不需要的雏子就是我」",
+      "xbox360_old_zh_sample": "「哈哈，麻醉不需要的雏子就是我」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16572",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 80,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18794"
+      ],
+      "jp": "「まあ、それは置いといてだ。ヒナコ、ちょっと向こうの部屋に行っててくれないか？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「嘛，先不说这个。雏子，能去那边的房间一下吗？」",
+      "xbox360_old_zh_sample": "「嘛，先不说这个。雏子，能去那边的房间一下吗？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16573",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 10,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18795"
+      ],
+      "jp": "「あいよ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「好的」",
+      "xbox360_old_zh_sample": "「好的」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16574",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 98,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18796"
+      ],
+      "jp": "隣の部屋にヒナコさんが消えると、先生の顔は急に真剣になり、飄々とした雰囲気が嘘のようになくなった。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "雏子一消失在隔壁房间，老师的脸色突然变得严肃，之前轻松的气氛瞬间消失了。",
+      "xbox360_old_zh_sample": "雏子一消失在隔壁房间，老师的脸色突然变得严肃，之前轻松的气氛瞬间消失了。",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16575",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 56,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18797"
+      ],
+      "jp": "「君は、多重人格について、どのくらい知っているのかな？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「你对多重人格了解多少呢？」",
+      "xbox360_old_zh_sample": "「你对多重人格了解多少呢？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16576",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 72,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18798"
+      ],
+      "jp": "「あの……名称くらいしか。怪しい奴がシーナのことをそうだと言ってて……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「那个……也就只知道名字而已。有个可疑的人说希娜是那样的……」",
+      "xbox360_old_zh_sample": "「那个……也就只知道名字而已。有个可疑的人说希娜是那样的……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16577",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 14,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18799"
+      ],
+      "jp": "「怪しい奴？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「可疑的人？」",
+      "xbox360_old_zh_sample": "「可疑的人？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16578",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 128,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18800"
+      ],
+      "jp": "「マリヲって女の子です。僕たちのこと、何か知ってそうだったんですけど、その子、僕のことが嫌いらしくて……その、殺されそうに……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「被陌生人面红耳赤地责骂着。　　　　　　　　　　　　　　　　　　　　　　　　　　　　　，但她好像不喜欢我……所以……我感觉快要\\x94",
+      "xbox360_old_zh_sample": "「被陌生人面红耳赤地责骂着。　　　　　　　　　　　　　　　　　　　　　　　　　　　　　，但她好像不喜欢我……所以……我感觉快要\\x94",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified",
+        "possible_end_truncation"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified",
+        "possible_end_truncation"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16579",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 72,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18801"
+      ],
+      "jp": "「ふむ。それは穏やかじゃないな。で、君は、そのマリヲって子に見覚えは？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「嗯，那可不太平静。那么，你对那个真理夫有印象吗？」",
+      "xbox360_old_zh_sample": "「嗯，那可不太平静。那么，你对那个真理夫有印象吗？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16580",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 18,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18802"
+      ],
+      "jp": "「ないと思います」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「我想没有」",
+      "xbox360_old_zh_sample": "「我想没有」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16581",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 68,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18804"
+      ],
+      "jp": "手元にある万年筆をくるんと手遊びしてから、ジンナイ先生は口を開いた。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "老师玩弄着手里的钢笔，开口说道。",
+      "xbox360_old_zh_sample": "老师玩弄着手里的钢笔，开口说道。",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16582",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 90,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18805"
+      ],
+      "jp": "「君に眠ってもらっている間、彼女が本当にそれかどうか判断するために、問診をさせてもらった」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「在你睡着的时候，我进行了问诊，以判断她是否真的是那样」",
+      "xbox360_old_zh_sample": "「在你睡着的时候，我进行了问诊，以判断她是否真的是那样」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16583",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 38,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18806"
+      ],
+      "jp": "「そ、それで何かわかったんですか！？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「那，那有什么结果吗！？」",
+      "xbox360_old_zh_sample": "「那，那有什么结果吗！？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16584",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 86,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18807"
+      ],
+      "jp": "「心の病は難しい。どんな種類か判断するのに何ヶ月も、何年もかかることだってザラなんだ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「心理疾病很复杂。判断是哪种类型可能需要几个月，甚至几年」",
+      "xbox360_old_zh_sample": "「心理疾病很复杂。判断是哪种类型可能需要几个月，甚至几年」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16585",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 22,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18808"
+      ],
+      "jp": "「そうなんですか……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「是这样吗……」",
+      "xbox360_old_zh_sample": "「是这样吗……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16586",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 74,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18809"
+      ],
+      "jp": "「多重人格……私たちの世界では、ＤＩＤ。日本語では解離性同一性障害という」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「多重人格……在我们的世界里，叫做ＤＩＤ。日语是解离性同一性障碍」",
+      "xbox360_old_zh_sample": "「多重人格……在我们的世界里，叫做ＤＩＤ。日语是解离性同一性障碍」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16587",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 86,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18810"
+      ],
+      "jp": "「今の時点で言えるのは、シーナくんは、そのＤＩＤである可能性が少なくないということだ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「现在能说的是，希娜君有可能是ＤＩＤ」",
+      "xbox360_old_zh_sample": "「现在能说的是，希娜君有可能是ＤＩＤ」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16588",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 114,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18811"
+      ],
+      "jp": "「多重人格を狐憑きみたいなオカルトや、フィクションの世界の存在だと思ってる人もいるようだが、現実にある病症なんだ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「有人把多重人格当成狐憑之类的灵异现象或虚构的存在，但这确实是现实中的疾病」",
+      "xbox360_old_zh_sample": "「有人把多重人格当成狐憑之类的灵异现象或虚构的存在，但这确实是现实中的疾病」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16589",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 58,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18812"
+      ],
+      "jp": "ジンナイ先生は、僕の体をてきぱきと調べながら、話を続けた。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "阵内老师一边迅速检查我的身体，一边继续说着。",
+      "xbox360_old_zh_sample": "阵内老师一边迅速检查我的身体，一边继续说着。",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16590",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 150,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18813"
+      ],
+      "jp": "「一つの体に、いくつもの人格が宿っているから、人格が切り替わるたび、記憶に空白ができる。そのブツ切りのまま、人格毎の記憶のストックが溜まっていくんだ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「电脑里，每个用户都有固定的记录位置，用户之间无法窥视彼此的记录。　　　　　　　　　　　　　　　　　　　　，记忆的库存会随着人格的不同而积累」",
+      "xbox360_old_zh_sample": "「电脑里，每个用户都有固定的记录位置，用户之间无法窥视彼此的记录。　　　　　　　　　　　　　　　　　　　　，记忆的库存会随着人格的不同而积累」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16591",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 122,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18814"
+      ],
+      "jp": "「ある人格が、ふと気がつくと、知らない間に時間が経っていたり、知らない場所で、知らない人から顔を真っ赤にして怒られていた」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「某个人格回过神来，发现时间已经过去，或是身在陌生的地方，被陌生人气得满脸通红地责骂。」",
+      "xbox360_old_zh_sample": "「某个人格回过神来，发现时间已经过去，或是身在陌生的地方，被陌生人气得满脸通红地责骂。」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16592",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 32,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18815"
+      ],
+      "jp": "（シーナの言ってたことと同じだ）",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "（和希娜说的事情一样）",
+      "xbox360_old_zh_sample": "（和希娜说的事情一样）",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16593",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 50,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18816"
+      ],
+      "jp": "「そんなことが起こり得るのが、ＤＩＤの世界なんだ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「这样的事情在ＤＩＤ的世界中是可能发生的」",
+      "xbox360_old_zh_sample": "「这样的事情在ＤＩＤ的世界中是可能发生的」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16594",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 118,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18817"
+      ],
+      "jp": "「いうなれば、一つのパソコンを、何人ものユーザーで共有している状態に例えればいいかな。パソコンが体、人格がユーザーだ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「可以把它比作一个电脑被多个用户共享。电脑是身体，人格是用户」",
+      "xbox360_old_zh_sample": "「可以把它比作一个电脑被多个用户共享。电脑是身体，人格是用户」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16595",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 128,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18818"
+      ],
+      "jp": "「パソコンの中では、それぞれのユーザーごとに記録する場所が決められていて、ユーザー同士はお互いの記録を覗き見することができない」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「电脑会给每个用户分配各自的记录空间，用户之间无法查看彼此的记录。」",
+      "xbox360_old_zh_sample": "「电脑会给每个用户分配各自的记录空间，用户之间无法查看彼此的记录。」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16596",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 144,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18819"
+      ],
+      "jp": "「同じことが人の体の中でも起きていて、それぞれの人格は、それぞれの記憶だけを頼りに成立している。だから、人格とは記憶そのものである、とも言える」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「同样的事情在人身上发生着。　，每个人格仅凭各自的记忆而存在。所以，可以说人格就是记忆本身」",
+      "xbox360_old_zh_sample": "「同样的事情在人身上发生着。　，每个人格仅凭各自的记忆而存在。所以，可以说人格就是记忆本身」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16597",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 42,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18821"
+      ],
+      "jp": "（わかったような……わからないような……）",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "（有点明白……又不太明白……）",
+      "xbox360_old_zh_sample": "（有点明白……又不太明白……）",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16598",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 136,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18822"
+      ],
+      "jp": "「シーナくんについては、時間をかけて調べなければ、彼女が本当にＤＩＤかどうかは判断できない。似たような病症は、他にもたくさんあるからね」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「因此，希娜君也　，必须花时间进行调查，才能判断她是否真的有ＤＩＤ。因为还有很多类似的病症」",
+      "xbox360_old_zh_sample": "「因此，希娜君也　，必须花时间进行调查，才能判断她是否真的有ＤＩＤ。因为还有很多类似的病症」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16599",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 62,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18823"
+      ],
+      "jp": "「それと、もう一つ……気がかりなのは、ジョーくん、君のことだ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「还有一点……让我担心的是，乔君，你的事」",
+      "xbox360_old_zh_sample": "「还有一点……让我担心的是，乔君，你的事」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16600",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 8,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18824"
+      ],
+      "jp": "「僕？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「僕？」",
+      "xbox360_old_zh_sample": "「僕？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16601",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 48,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18825"
+      ],
+      "jp": "「ああ。君は、目覚めた以前の記憶がないそうだね」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「啊。听说你没有觉醒前的记忆」",
+      "xbox360_old_zh_sample": "「啊。听说你没有觉醒前的记忆」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16602",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 92,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18827"
+      ],
+      "jp": "「人格が切り替わると蓄えられている記憶のストックも人格に連動して切り替わる、と、言ったよね」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「你说人格切换时，记忆的存储也会跟着切换，对吧」",
+      "xbox360_old_zh_sample": "「你说人格切换时，记忆的存储也会跟着切换，对吧」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16603",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 14,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18828"
+      ],
+      "jp": "「はい……？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「是……吗？」",
+      "xbox360_old_zh_sample": "「是……吗？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16604",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 56,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18829"
+      ],
+      "jp": "「もしかしたら、君の場合もそうかも知れないということだ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「也许在你身上也是这样」",
+      "xbox360_old_zh_sample": "「也许在你身上也是这样」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16605",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 36,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18830"
+      ],
+      "jp": "「僕も、多重人格かも知れない……？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「我也可能是多重人格……？」",
+      "xbox360_old_zh_sample": "「我也可能是多重人格……？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16606",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 28,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18831"
+      ],
+      "jp": "ジンナイ先生は無言で頷いた。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "神内老师默默地点了点头。",
+      "xbox360_old_zh_sample": "神内老师默默地点了点头。",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified",
+        "name_inconsistency_神内仁奈_vs_阵内"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified",
+        "name_inconsistency_神内仁奈_vs_阵内"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16607",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 86,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18832"
+      ],
+      "jp": "「症例としては、一年……いや、何年も自分ではない他の人格が現れ続けたこともあるそうだ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「作为病例，有的人可能会一年……不，几年都在其他人格中存在」",
+      "xbox360_old_zh_sample": "「作为病例，有的人可能会一年……不，几年都在其他人格中存在」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16608",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 88,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18833"
+      ],
+      "jp": "「さっき記憶の欠落について話したが、記憶の喪失とは似ているようで、まったく異なるものだ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「刚才谈到记忆缺失，虽然似乎相似，但其实完全不同」",
+      "xbox360_old_zh_sample": "「刚才谈到记忆缺失，虽然似乎相似，但其实完全不同」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16609",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 72,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18834"
+      ],
+      "jp": "「だから君も、ＤＩＤを疑っての診察を受けてもらった方がいいかもしれない」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「所以你也许应该怀疑一下ＤＩＤ，去做个检查」",
+      "xbox360_old_zh_sample": "「所以你也许应该怀疑一下ＤＩＤ，去做个检查」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16610",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 38,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18835"
+      ],
+      "jp": "「僕が……いや、僕もシーナと同じ……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「我……不，我也跟希娜一样……」",
+      "xbox360_old_zh_sample": "「我……不，我也跟希娜一样……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16611",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 118,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18836"
+      ],
+      "jp": "「そうかも知れないし、そうじゃないかも知れない。彼女がそうでも、君は違うかも知れない。現状では、なんとも言えないかな」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「也许是这样，也许不是。她是这样，但你可能不同。现在还不能确定」",
+      "xbox360_old_zh_sample": "「也许是这样，也许不是。她是这样，但你可能不同。现在还不能确定」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16612",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 54,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18837"
+      ],
+      "jp": "「あるいは、僕がそうで、シーナが違うって可能性も……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「或者，我是这样，希娜却不同的可能性……」",
+      "xbox360_old_zh_sample": "「或者，我是这样，希娜却不同的可能性……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16613",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 20,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18838"
+      ],
+      "jp": "「ゼロとは言えない」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「这并不是零的可能性",
+      "xbox360_old_zh_sample": "「这并不是零的可能性",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified",
+        "possible_end_truncation"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified",
+        "possible_end_truncation"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16614",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 26,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18839"
+      ],
+      "jp": "「……そう……なんだ……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「……是……这样……」",
+      "xbox360_old_zh_sample": "「……是……这样……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16615",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 82,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18840"
+      ],
+      "jp": "「まあ、とにかく時間をかけることだ。特に心の病はね。診察も、治療も、記憶の回復も」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「总之，慢慢来吧。特别是心理方面的病。检查、治疗、记忆恢复都需要时间」",
+      "xbox360_old_zh_sample": "「总之，慢慢来吧。特别是心理方面的病。检查、治疗、记忆恢复都需要时间」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16616",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 72,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18842"
+      ],
+      "jp": "「そういえば、君と昔、会ったことがあるって、シーナくんが言ったそうだな」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「对了，希娜说过以前见过你吧」",
+      "xbox360_old_zh_sample": "「对了，希娜说过以前见过你吧」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16617",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 124,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18844"
+      ],
+      "jp": "「もしかしたら、君の記憶を取り戻す鍵も、彼女の言動がＤＩＤ的に変化するのも……どこか一本の線で繋がっているのかも知れないね」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「打开门后，　\\x9b 西纳君说你们以前见过面」　　　　　　　　　　　　　　　　　　　どこか一本の線で繋がっているのかも知れないね」",
+      "xbox360_old_zh_sample": "「打开门后，　\\x9b 西纳君说你们以前见过面」　　　　　　　　　　　　　　　　　　　どこか一本の線で繋がっているのかも知れないね」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified",
+        "mixed_jp_hiragana_residual"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified",
+        "mixed_jp_hiragana_residual"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16618",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 20,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18845"
+      ],
+      "jp": "「僕とシーナが……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「我和希娜……」",
+      "xbox360_old_zh_sample": "「我和希娜……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16619",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 90,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18846"
+      ],
+      "jp": "「まあ、それも診察を重ねていけばわかるかもしれない。始めさせてもらってもかまわないかな？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「嘛，随着诊察的进行，或许会明白的。可以开始吗？」",
+      "xbox360_old_zh_sample": "「嘛，随着诊察的进行，或许会明白的。可以开始吗？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16620",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 28,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18847"
+      ],
+      "jp": "「はっ、はい。お願いします」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「是、是的。拜托了」",
+      "xbox360_old_zh_sample": "「是、是的。拜托了」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16621",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 48,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18848"
+      ],
+      "jp": "「ふむ……今日はこのくらいにしておくとしようか」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「嗯……今天就到这里吧」",
+      "xbox360_old_zh_sample": "「嗯……今天就到这里吧」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16622",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 20,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18849"
+      ],
+      "jp": "「は……はい～……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「是……是的～……」",
+      "xbox360_old_zh_sample": "「是……是的～……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16623",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 52,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18850"
+      ],
+      "jp": "ジンナイ先生からの終了の声に、思わずため息が漏れた。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "听到阵内老师结束的声音，不由得叹了口气。",
+      "xbox360_old_zh_sample": "听到阵内老师结束的声音，不由得叹了口气。",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16624",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 34,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18851"
+      ],
+      "jp": "「すまなかったね、疲れただろう？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「抱歉，让你累了吧？」",
+      "xbox360_old_zh_sample": "「抱歉，让你累了吧？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16625",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 24,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18852"
+      ],
+      "jp": "「い、いえ。大丈夫です」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「不、没事。没问题」",
+      "xbox360_old_zh_sample": "「不、没事。没问题」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16626",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 112,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18853"
+      ],
+      "jp": "「私に遠慮することはないよ。実際、色々と聞かれたくないだろうことも聞かなくてはいけない。君が消耗するのは当然だ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「不用对我客气。实际上，有些事情你可能不想被问到，但我还是得问。你感到疲惫是理所当然的」",
+      "xbox360_old_zh_sample": "「不用对我客气。实际上，有些事情你可能不想被问到，但我还是得问。你感到疲惫是理所当然的」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16627",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 30,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18854"
+      ],
+      "jp": "「しょ、正直、疲れました……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「说、说实话，我累了……」",
+      "xbox360_old_zh_sample": "「说、说实话，我累了……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16628",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 148,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18855"
+      ],
+      "jp": "「ははは。よしよし。で、診断結果について、ヒナコにも聞いておいてもらいたいことがある。コーヒーを持って来てもらって、３人で話してもかまわないかな？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「当然。实际上，有些事情是必须问的，你肯定不想被问到。你感到疲惫是理所当然的」",
+      "xbox360_old_zh_sample": "「当然。实际上，有些事情是必须问的，你肯定不想被问到。你感到疲惫是理所当然的」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16629",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 20,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18856"
+      ],
+      "jp": "「ヒナコさんにも？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「也要请雏子吗？」",
+      "xbox360_old_zh_sample": "「也要请雏子吗？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16630",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 80,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18857"
+      ],
+      "jp": "「ヒナコにも、ＤＩＤについて、簡単にレクチャーしておきたい。それと、もうひとつ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「我想简单给雏子讲解一下ＤＩＤ。还有，另外一件事」",
+      "xbox360_old_zh_sample": "「我想简单给雏子讲解一下ＤＩＤ。还有，另外一件事」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16631",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 20,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18858"
+      ],
+      "jp": "「もうひとつ……？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「还有一个……？」",
+      "xbox360_old_zh_sample": "「还有一个……？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16632",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 106,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18859"
+      ],
+      "jp": "「ああ。シーナくんに聞いた。君たちが目が覚めたらどこかの倉庫の中で、知らない女の人が血塗れで倒れていたと」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「啊。我听希娜说，你们醒来时在某个仓库里，看到一个不认识的女人满身是血倒在那里。」",
+      "xbox360_old_zh_sample": "「啊。我听希娜说，你们醒来时在某个仓库里，看到一个不认识的女人满身是血倒在那里。」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16633",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 32,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18860"
+      ],
+      "jp": "「それは、この事件のことかな？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「那是关于这个事件吗？」",
+      "xbox360_old_zh_sample": "「那是关于这个事件吗？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16634",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 38,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18861"
+      ],
+      "jp": "ジンナイ先生は、僕の膝に新聞を置いた。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "阵内老师把报纸放在我的膝盖上。",
+      "xbox360_old_zh_sample": "阵内老师把报纸放在我的膝盖上。",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16635",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 62,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18863"
+      ],
+      "jp": "新聞の一面に、倉庫の写真と、セオさんの顔写真が掲載されていた。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "报纸头版上，刊登着仓库的照片和塞奥的脸照。",
+      "xbox360_old_zh_sample": "报纸头版上，刊登着仓库的照片和塞奥的脸照。",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16636",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 106,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18864"
+      ],
+      "jp": "「ぼっ……僕がやったんじゃない！　シ、シーナでもないと思う…でも、どっちも本当にそうか、自信がなくて……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「我……我不是干的！我、我觉得希娜也不是……但是，我对这两者都没有信心……」",
+      "xbox360_old_zh_sample": "「我……我不是干的！我、我觉得希娜也不是……但是，我对这两者都没有信心……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16637",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 50,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18865"
+      ],
+      "jp": "「落ち着きなさい。私は君たちを警察に渡す気はない」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「冷静点。我不打算把你们交给警察。」",
+      "xbox360_old_zh_sample": "「冷静点。我不打算把你们交给警察。」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16638",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 84,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18867"
+      ],
+      "jp": "「だが、君たちの面倒をみることにしたヒナコには、事情を知らせておいた方がいいと思う」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「不过，照顾你们的雏子，最好还是告诉她事情的经过。」",
+      "xbox360_old_zh_sample": "「不过，照顾你们的雏子，最好还是告诉她事情的经过。」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16639",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 66,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18868"
+      ],
+      "jp": "「で、でも……ヒナコさん、僕たちのことを知ったら、怖がるかも……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「可、可是……如果雏子知道我们的事，可能会害怕……」",
+      "xbox360_old_zh_sample": "「可、可是……如果雏子知道我们的事，可能会害怕……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16640",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 38,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18869"
+      ],
+      "jp": "「あのヒナコがか？　ぷっふ、ふふ……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「那个雏子吗？哈哈，真有趣……」",
+      "xbox360_old_zh_sample": "「那个雏子吗？哈哈，真有趣……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16641",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 90,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18870"
+      ],
+      "jp": "「すまない。ヒナコの過去を知ったら、君たちの方がヒナコのことを恐れるかもしれんと思ってな」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「抱歉。我是觉得，知道雏子的过去后，你们可能会更害怕她。」",
+      "xbox360_old_zh_sample": "「抱歉。我是觉得，知道雏子的过去后，你们可能会更害怕她。」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16642",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 56,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18871"
+      ],
+      "jp": "「走り屋チームの元総長だと聞いてますけど……そんなに？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「听说她是跑车队的前队长……真有那么可怕吗？」",
+      "xbox360_old_zh_sample": "「听说她是跑车队的前队长……真有那么可怕吗？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16643",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 56,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18872"
+      ],
+      "jp": "「ああ、そこそこな。あいつも荒れていたことがあったから」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「嗯，差不多。她也曾经很叛逆过。」",
+      "xbox360_old_zh_sample": "「嗯，差不多。她也曾经很叛逆过。」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16644",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 48,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18873"
+      ],
+      "jp": "「そ、想像出来るような、そうでもないような……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「我、我能想象，但又不太能……」",
+      "xbox360_old_zh_sample": "「我、我能想象，但又不太能……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16645",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 126,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18874"
+      ],
+      "jp": "「そういえば、チキンをやったとか言ってたな。なら、あいつの気性はもうわかってるだろう。で、どうかな？　君がいやならやめておく」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「说起来　　、对了，听说他做过鸡肉。那样的话，他的性格应该已经知道了。那么，　　　　　　　どうかな？　君がいやならやめておく」",
+      "xbox360_old_zh_sample": "「说起来　　、对了，听说他做过鸡肉。那样的话，他的性格应该已经知道了。那么，　　　　　　　どうかな？　君がいやならやめておく」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified",
+        "mixed_jp_hiragana_residual"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified",
+        "mixed_jp_hiragana_residual"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16646",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 14,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18875"
+      ],
+      "jp": "「……ん……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「……嗯……」",
+      "xbox360_old_zh_sample": "「……嗯……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16647",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 50,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18876"
+      ],
+      "jp": "（どうしよう……ヒナコさんはいい人っぽいけど……）",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "（怎么办……雏子看起来是个好人……）",
+      "xbox360_old_zh_sample": "（怎么办……雏子看起来是个好人……）",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16648",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 64,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18877"
+      ],
+      "jp": "（でも、僕一人じゃ、どうすればいいか、さっぱりわからないし……）",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "（但是，我一个人完全不知道该怎么办……）",
+      "xbox360_old_zh_sample": "（但是，我一个人完全不知道该怎么办……）",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16649",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 58,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18878"
+      ],
+      "jp": "（ヒナコさんなら協力してもらえれば心強い。よし、それなら）",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "（如果能得到雏子的帮助就太好了。好，那就）",
+      "xbox360_old_zh_sample": "（如果能得到雏子的帮助就太好了。好，那就）",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16650",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 30,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18879"
+      ],
+      "jp": "「わかりました。お願いします」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「我明白了。拜托你了」",
+      "xbox360_old_zh_sample": "「我明白了。拜托你了」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16651",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 52,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18880"
+      ],
+      "jp": "ジンナイ先生は静かに頷いて、インターホンに向かった。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "阵内老师静静地点了点头，走向了对讲机。",
+      "xbox360_old_zh_sample": "阵内老师静静地点了点头，走向了对讲机。",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16652",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 50,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18881"
+      ],
+      "jp": "「ヒナコ、コーヒーを３つ持って、こっちに来てくれ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「雏子，带三杯咖啡过来这边」",
+      "xbox360_old_zh_sample": "「雏子，带三杯咖啡过来这边」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16653",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 20,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18882"
+      ],
+      "jp": "「え、いいのかい？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「诶，可以吗？」",
+      "xbox360_old_zh_sample": "「诶，可以吗？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16654",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 34,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18884"
+      ],
+      "jp": "「お、おう。ちょっと待っててくれ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「哦，好的。稍等一下」",
+      "xbox360_old_zh_sample": "「哦，好的。稍等一下」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16655",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 90,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18885"
+      ],
+      "jp": "少しすると、ヒナコさんはコーヒーを３つ乗せたトレイを持って、おそるおそる部屋に入って来た。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "过了一会儿，雏子小心翼翼地端着三杯咖啡走进了房间。",
+      "xbox360_old_zh_sample": "过了一会儿，雏子小心翼翼地端着三杯咖啡走进了房间。",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16656",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 54,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18886"
+      ],
+      "jp": "「ほんとにいいのかい？　あたいも話、聞いちまって……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「真的可以吗？我也听到话了……」",
+      "xbox360_old_zh_sample": "「真的可以吗？我也听到话了……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16657",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 28,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18887"
+      ],
+      "jp": "「は、はい……ごめんなさい」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「是、是的……对不起」",
+      "xbox360_old_zh_sample": "「是、是的……对不起」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16658",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 40,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18888"
+      ],
+      "jp": "「や、かまわねーけど、なんかあるんだな」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「没、没关系，不过好像有什么事」",
+      "xbox360_old_zh_sample": "「没、没关系，不过好像有什么事」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16659",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 80,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18889"
+      ],
+      "jp": "「そういうことだ。おって説明するから、まずはそのコーヒーを私たちにくれないかな」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「就是这个意思。等会儿会解释，先把咖啡给我们吧」",
+      "xbox360_old_zh_sample": "「就是这个意思。等会儿会解释，先把咖啡给我们吧」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16660",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 12,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18890"
+      ],
+      "jp": "「お、おう」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「哦，好的」",
+      "xbox360_old_zh_sample": "「哦，好的」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16661",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 24,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18893"
+      ],
+      "jp": "「で、どんな話なんだよ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「那么，是什么样的事情呢",
+      "xbox360_old_zh_sample": "「那么，是什么样的事情呢",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified",
+        "possible_end_truncation"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified",
+        "possible_end_truncation"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16662",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 72,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18894"
+      ],
+      "jp": "「まずは、診断報告だ。二人とも暴行を受けた形跡は、どこにも認められない」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「首先，诊断报告。你们俩都没有受到暴力的痕迹」",
+      "xbox360_old_zh_sample": "「首先，诊断报告。你们俩都没有受到暴力的痕迹」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16663",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 24,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18895"
+      ],
+      "jp": "「シ、シーナもですか？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「希、希娜也是吗？」",
+      "xbox360_old_zh_sample": "「希、希娜也是吗？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16664",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 16,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18897"
+      ],
+      "jp": "よ、良かった……",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "太好了……",
+      "xbox360_old_zh_sample": "太好了……",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16665",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 112,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18898"
+      ],
+      "jp": "「ただ……体の傷が完全に癒えているほどの昔に何かあったのかもしれない。もしくは、言葉での暴力という可能性もある」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「不过……可能在很久以前就发生过什么，身体的伤已经完全愈合了。或者，也有语言暴力的可能性」",
+      "xbox360_old_zh_sample": "「不过……可能在很久以前就发生过什么，身体的伤已经完全愈合了。或者，也有语言暴力的可能性」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16666",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 64,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18899"
+      ],
+      "jp": "「次に、君やヒナコたちが対峙した、シーナくん以外の人格だが……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「接下来，关于你和雏子他们对峙的，除了希娜君以外的人格……」",
+      "xbox360_old_zh_sample": "「接下来，关于你和雏子他们对峙的，除了希娜君以外的人格……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16667",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 122,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18900"
+      ],
+      "jp": "「マリカに、ハヤト。それともう一人……ジュースを無茶苦茶飲みたがっていた、やたら子供っぽい子……今のところ、それだけかな」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「玛莉卡，还有隼人。还有一个……很想喝果汁、特别孩子气的孩子……现在，只有这些吗",
+      "xbox360_old_zh_sample": "「玛莉卡，还有隼人。还有一个……很想喝果汁、特别孩子气的孩子……现在，只有这些吗",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified",
+        "possible_end_truncation",
+        "name_inconsistency_马里卡_玛莉卡"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified",
+        "possible_end_truncation",
+        "name_inconsistency_马里卡_玛莉卡"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16668",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 66,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18901"
+      ],
+      "jp": "「えっ……ジュースを欲しがっていたのは、シーナじゃないんですか？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「诶……想要果汁的不是希娜吗？」",
+      "xbox360_old_zh_sample": "「诶……想要果汁的不是希娜吗？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16669",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 80,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18902"
+      ],
+      "jp": "「シーナくんが、ジュースをたくさん飲んだ記憶がなかったのなら、その可能性はある」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「如果希娜君没有喝很多果汁的记忆，那是有可能的」",
+      "xbox360_old_zh_sample": "「如果希娜君没有喝很多果汁的记忆，那是有可能的」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16670",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 126,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18903"
+      ],
+      "jp": "「ＤＩＤは、オリジナルの自分……基本人格や主人格と言うのだが、ショックなことを主人格が受け、耐えきれなくなったら……切り離す」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「ＤＩＤ是指原始的自己……基本人格和主人格。如果主人格受到冲击，无法忍受的话……就会切离",
+      "xbox360_old_zh_sample": "「ＤＩＤ是指原始的自己……基本人格和主人格。如果主人格受到冲击，无法忍受的话……就会切离",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified",
+        "possible_end_truncation"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified",
+        "possible_end_truncation"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16671",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 60,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18904"
+      ],
+      "jp": "ジンナイ先生は、手元にあった消しゴムを、五分の一ほど切った。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "阵内老师把手边的橡皮擦切掉了五分之一。",
+      "xbox360_old_zh_sample": "阵内老师把手边的橡皮擦切掉了五分之一。",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16672",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 122,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18905"
+      ],
+      "jp": "「この小さな消しゴムが、マリカであり、ハヤトであり、子供の人格だ。それぞれ、その場面にあった行動のために必要な人格となる」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "“这个小小的橡皮擦，就是真理香，也是隼人。”，也是孩子的人格。各自，在那个场景中有适当的行为　　　　めに必要な人格となる」",
+      "xbox360_old_zh_sample": "“这个小小的橡皮擦，就是真理香，也是隼人。”，也是孩子的人格。各自，在那个场景中有适当的行为　　　　めに必要な人格となる」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified",
+        "mixed_jp_hiragana_residual"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified",
+        "mixed_jp_hiragana_residual"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16673",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 60,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18906"
+      ],
+      "jp": "「じゃあ、この大きな消しゴムが、主人格…シーナ……ですか？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「那么，这个大橡皮擦就是主导人格……希娜……吗？」",
+      "xbox360_old_zh_sample": "「那么，这个大橡皮擦就是主导人格……希娜……吗？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16674",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 48,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18907"
+      ],
+      "jp": "「そうかもしれないし、そうじゃないかもしれない」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「可能是，也可能不是」",
+      "xbox360_old_zh_sample": "「可能是，也可能不是」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16675",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 112,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18909"
+      ],
+      "jp": "「今は、シーナくんという人格でいるのが得策だと思った主人格が、シーナくんという分離させた人格でいる可能性もある」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「现在，认为以希娜君的人格存在是最佳策略的主导人格，可能是将希娜君分离出的人格」",
+      "xbox360_old_zh_sample": "「现在，认为以希娜君的人格存在是最佳策略的主导人格，可能是将希娜君分离出的人格」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16676",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 24,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18910"
+      ],
+      "jp": "「え、でも、そんな……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「诶，但，这样……」",
+      "xbox360_old_zh_sample": "「诶，但，这样……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16677",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 78,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18911"
+      ],
+      "jp": "「目が覚めたら、ジョーくんが大人っぽくなっていた、と、シーナくんは言っていた」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「醒来的时候，乔君变得成熟了，希娜君是这么说的」",
+      "xbox360_old_zh_sample": "「醒来的时候，乔君变得成熟了，希娜君是这么说的」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16678",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 24,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18914"
+      ],
+      "jp": "「心当たりはあるかい？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「你有线索吗？」",
+      "xbox360_old_zh_sample": "「你有线索吗？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16679",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 86,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18915"
+      ],
+      "jp": "「マリカは僕のことを知らないと言ってました。ジュースの子とハヤトは、わかりません……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「真理香说不认识我。果汁的孩子和隼人，不太清楚……」",
+      "xbox360_old_zh_sample": "「真理香说不认识我。果汁的孩子和隼人，不太清楚……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16680",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 100,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18916"
+      ],
+      "jp": "「では、空白期間に、４人以外の人格でいた可能性がある。場合によっては、その人格が主人格かもしれない」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「那么，在空白期间，可能有除了四个人以外的人格。也许那个人格是主导人格」",
+      "xbox360_old_zh_sample": "「那么，在空白期间，可能有除了四个人以外的人格。也许那个人格是主导人格」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16681",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 70,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18917"
+      ],
+      "jp": "「そんな……シーナの中に、まだ僕も知らない人格があるってことですか？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「这……希娜体内还有我不知道的人格吗？」",
+      "xbox360_old_zh_sample": "「这……希娜体内还有我不知道的人格吗？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16682",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 72,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18918"
+      ],
+      "jp": "「珍しいことじゃない。自分の中には２３個の人格がいると主張する者もいる」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「这并不稀奇。有些人声称自己体内有２３个不同的人格」",
+      "xbox360_old_zh_sample": "「这并不稀奇。有些人声称自己体内有２３个不同的人格」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16683",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 26,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18919"
+      ],
+      "jp": "「そんなこともあるのかい」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「原来还有这种事啊」",
+      "xbox360_old_zh_sample": "「原来还有这种事啊」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16684",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 124,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18920"
+      ],
+      "jp": "「診察をしている間に、色んな人格を呼び出すことが出来るかもしれない。もしかしたら、その人格がすべてを知っている可能性もある」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「知道一切的人格被称为『管理人格』。就像电脑的『管理员用户』一样　　　　　　　　　その人格がすべてを知っている可能性もある」",
+      "xbox360_old_zh_sample": "「診察をしている間に、色んな人格を呼び出すことが出来るかもしれない。打开门后，　\\x9b その人格がすべてを知っている可能性もある」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified",
+        "mixed_jp_hiragana_residual"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified",
+        "mixed_jp_hiragana_residual"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16685",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 122,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18921"
+      ],
+      "jp": "「すべてを知っている人格のことを『管理人格』と呼ぶんだ。ちょうど、パソコンの『管理者ユーザー』のようなものだと思えばいい」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「知道一切的人格被称为『管理人格』。就像电脑里的『管理员用户』一样」",
+      "xbox360_old_zh_sample": "「知道一切的人格被称为『管理人格』。就像电脑里的『管理员用户』一样」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16686",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 66,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18922"
+      ],
+      "jp": "「でも、何も知らない人格がさらに出てくる場合もあるんですよね……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「不过，也有可能会出现什么都不知道的人格……」",
+      "xbox360_old_zh_sample": "「不过，也有可能会出现什么都不知道的人格……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16687",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 136,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18923"
+      ],
+      "jp": "「そうだな。『管理人格』は、滅多に表に出てこないとも言われているので、そこは、あまり期待しないで待っていてもらった方がいいかもしれない」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「そうだな。『管理人格』据说他很少出现在外面，即使说是失忆也未必。　　　　　　　　　　　　，也有各种可能性呢",
+      "xbox360_old_zh_sample": "「そうだな。『管理人格』据说他很少出现在外面，即使说是失忆也未必。　　　　　　　　　　　　，也有各种可能性呢",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified",
+        "mixed_jp_hiragana_residual",
+        "possible_end_truncation"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified",
+        "mixed_jp_hiragana_residual",
+        "possible_end_truncation"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16688",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 56,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18924"
+      ],
+      "jp": "「僕も……そんなシーナと同じかもしれないんですよね……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「我也……可能和希娜一样……」",
+      "xbox360_old_zh_sample": "「我也……可能和希娜一样……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16689",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 38,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18925"
+      ],
+      "jp": "「そういうことになる。今のとこだがな」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「是这样的。现在是这样」",
+      "xbox360_old_zh_sample": "「是这样的。现在是这样」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16690",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 52,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18926"
+      ],
+      "jp": "「記憶喪失っていっても、色んな可能性があるんだなぁ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「虽然说是失忆，但可能性有很多呢」",
+      "xbox360_old_zh_sample": "「虽然说是失忆，但可能性有很多呢」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16691",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 12,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18927"
+      ],
+      "jp": "「そうだな」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「是啊」",
+      "xbox360_old_zh_sample": "「是啊」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16692",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 41,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18928"
+      ],
+      "jp": "本当に……\n僕たちに、何があったんだろう。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "真的是……\n我们发生了什么呢。",
+      "xbox360_old_zh_sample": "真的是……\n我们发生了什么呢。",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16693",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 98,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18929"
+      ],
+      "jp": "「シーナくんの中の人格が何かを知っていれば、君たちが、どうしてこんな状態であるのかもわかるだろう」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「如果希娜体内的人格知道些什么，你们就会明白为什么会变成这样」",
+      "xbox360_old_zh_sample": "「如果希娜体内的人格知道些什么，你们就会明白为什么会变成这样」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16694",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 76,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18931"
+      ],
+      "jp": "「あ、でも、お前たち、警察から逃げてるんだったっけ。そういや、どうしてだ？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「啊，不过，你们是从警察那逃出来的吧。说起来，为什么呢？」",
+      "xbox360_old_zh_sample": "「啊，不过，你们是从警察那逃出来的吧。说起来，为什么呢？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16695",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 24,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18932"
+      ],
+      "jp": "「あっ、そ、それは……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「啊，那、那是……」",
+      "xbox360_old_zh_sample": "「啊，那、那是……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16696",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 40,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18933"
+      ],
+      "jp": "「ヒナコ、このニュースを知ってるかい？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「雏子，你知道这个新闻吗？」",
+      "xbox360_old_zh_sample": "「雏子，你知道这个新闻吗？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16697",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 78,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18934"
+      ],
+      "jp": "「ああ、倉庫で火事だわ、死体が見つかったわって話か。これがどうかしたのかい？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「啊啊，是说仓库着火了，发现了尸体的事吧。这跟你有什么关系吗？」",
+      "xbox360_old_zh_sample": "「啊啊，是说仓库着火了，发现了尸体的事吧。这跟你有什么关系吗？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16698",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 50,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18935"
+      ],
+      "jp": "「そ、それ……僕たち、関わってるらしいんです……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「那、那……我们好像牵扯进去了……」",
+      "xbox360_old_zh_sample": "「那、那……我们好像牵扯进去了……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16699",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 60,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18936"
+      ],
+      "jp": "「はぁぁぁ？　お前が？　殺しなんか出来るタマじゃねぇだろ？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「哈啊啊？　你们？　你们根本就不是能杀人的类型吧？」",
+      "xbox360_old_zh_sample": "「哈啊啊？　你们？　你们根本就不是能杀人的类型吧？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16700",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 106,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18938"
+      ],
+      "jp": "「度胸はあるけど、場慣れしてねぇ。あと、お前たちの性格だったら、殺しやってりゃ、始終、態度に出るタイプだ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「有胆量，但不熟练。而且你们的性格，如果真杀了人，肯定会一直表现出来的。」",
+      "xbox360_old_zh_sample": "「有胆量，但不熟练。而且你们的性格，如果真杀了人，肯定会一直表现出来的。」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16701",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 70,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18939"
+      ],
+      "jp": "「だから、お前たちじゃねぇだろ？　どうして、そんなことになったんだ？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「所以，不是你们吧？　怎么会变成这样？」",
+      "xbox360_old_zh_sample": "「所以，不是你们吧？　怎么会变成这样？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16702",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 60,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18941"
+      ],
+      "jp": "なんだかヘタレって言われた気がしたけど、信用されている……？",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "感觉被说成废物，但被信任了……？",
+      "xbox360_old_zh_sample": "感觉被说成废物，但被信任了……？",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16703",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 40,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18942"
+      ],
+      "jp": "「な、なんで泣きそうな顔してんだよ……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「为、为什么一副快要哭的样子……」",
+      "xbox360_old_zh_sample": "「为、为什么一副快要哭的样子……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16704",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 76,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18943"
+      ],
+      "jp": "「泣きたくもなるだろう。目が覚めたら記憶がなくて、死体と一緒にいたのだから」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「想哭也是正常的。醒来时失去了记忆，还和尸体在一起。」",
+      "xbox360_old_zh_sample": "「想哭也是正常的。醒来时失去了记忆，还和尸体在一起。」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16705",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 60,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18945"
+      ],
+      "jp": "「僕たちにもわからないんです……何がどうなっているのか……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「我们也不知道……到底发生了什么……」",
+      "xbox360_old_zh_sample": "「我们也不知道……到底发生了什么……」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16706",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 26,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18946"
+      ],
+      "jp": "「そいつは、気の毒だなぁ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「那真是太可怜了。」",
+      "xbox360_old_zh_sample": "「那真是太可怜了。」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16707",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 42,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18947"
+      ],
+      "jp": "「あの……それだけ？　怖くないんですか？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「那……就这些？　不害怕吗？」",
+      "xbox360_old_zh_sample": "「那……就这些？　不害怕吗？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16708",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 124,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18949"
+      ],
+      "jp": "「僕たち、人を殺してるかもしれないんですよ？　ううん、記憶がなくなってるのだって、もっと酷いことをしたせいかもしれない……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「我们，可能杀了人哦？不。，失去记忆也许是因为做了更糟糕的事……",
+      "xbox360_old_zh_sample": "「我们，可能杀了人哦？不。，失去记忆也许是因为做了更糟糕的事……",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16709",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 48,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18950"
+      ],
+      "jp": "「そんな人間がそばにいて……怖くないんですか？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「身边有这样的人……不害怕吗？」",
+      "xbox360_old_zh_sample": "「身边有这样的人……不害怕吗？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16710",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 12,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18951"
+      ],
+      "jp": "「痛い！？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「疼！？」",
+      "xbox360_old_zh_sample": "「疼！？」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16711",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 116,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18952"
+      ],
+      "jp": "「あのなあ、さっき、あたいの話、聞いてなかったのか？　お前らは、人を殺せるタマじゃねえ。だから怖くもなーんともねぇ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "“喂，你刚才没听我说话吗？你们根本不是能杀人的角色。所以我一点都不怕。”",
+      "xbox360_old_zh_sample": "“喂，你刚才没听我说话吗？你们根本不是能杀人的角色。所以我一点都不怕。”",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16712",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 120,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18953"
+      ],
+      "jp": "「もし、なんかあっても、今みたいにあたいが一発殴って、目を覚まさせてやるよ。なんなら、もっときついのお見舞いしてやるさ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "“如果有什么事，我会像现在这样给你一拳，让你清醒过来。要是需要，我还可以给你更狠的。”",
+      "xbox360_old_zh_sample": "“如果有什么事，我会像现在这样给你一拳，让你清醒过来。要是需要，我还可以给你更狠的。”",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16713",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 46,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18954"
+      ],
+      "jp": "そう言って笑ったヒナコさんの顔を見て、僕は……",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "看着笑着的雏子，我……",
+      "xbox360_old_zh_sample": "看着笑着的雏子，我……",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16714",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 18,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18955"
+      ],
+      "jp": "「ばーか、泣くな」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "“笨蛋，别哭。”",
+      "xbox360_old_zh_sample": "“笨蛋，别哭。”",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16715",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 22,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18956"
+      ],
+      "jp": "「す、すみま、せ……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "“对、对不起……”",
+      "xbox360_old_zh_sample": "“对、对不起……”",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16716",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 36,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18960"
+      ],
+      "jp": "「へっ。このくらい、なんともねーさ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "“嘿，这点事没什么大不了的。”",
+      "xbox360_old_zh_sample": "“嘿，这点事没什么大不了的。”",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16717",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 58,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18961"
+      ],
+      "jp": "「で、でも、二人とも、見ず知らずの僕たちに……どうして？」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "“但、但是，你们两个为什么要帮助我们这些陌生人……”",
+      "xbox360_old_zh_sample": "“但、但是，你们两个为什么要帮助我们这些陌生人……”",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16718",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 120,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18962"
+      ],
+      "jp": "「私は、自身のポリシーのためさ。闇医者をやっているのもそのせいだ。捨てるものが何もない方が、私のポリシーを貫けるからな」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "“这是我自己的原则。我做黑市医生也是为了这个。没有什么可以失去的，才能坚持我的原则。”",
+      "xbox360_old_zh_sample": "“这是我自己的原则。我做黑市医生也是为了这个。没有什么可以失去的，才能坚持我的原则。”",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16719",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 42,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18963"
+      ],
+      "jp": "「あたいはまあ、乗りかかった舟ってやつさ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "“我嘛，是顺便帮忙。”",
+      "xbox360_old_zh_sample": "“我嘛，是顺便帮忙。”",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16720",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 24,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18964"
+      ],
+      "jp": "「う……う、ううっ……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "“呜……呜呜……”",
+      "xbox360_old_zh_sample": "“呜……呜呜……”",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16721",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 54,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18965"
+      ],
+      "jp": "「いつまでも泣いてっと、シーナが目覚めたら心配するぞ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "“要是一直哭下去，希娜醒了会担心的。”",
+      "xbox360_old_zh_sample": "“要是一直哭下去，希娜醒了会担心的。”",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16722",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 40,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18966"
+      ],
+      "jp": "「そっ…そうですね……ごめんなさい……」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "“是、是呢……对不起……”",
+      "xbox360_old_zh_sample": "“是、是呢……对不起……”",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16723",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 42,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18967"
+      ],
+      "jp": "「何も悪いことしてねぇんだから、謝るなよ」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "“你没做错事，别道歉。”",
+      "xbox360_old_zh_sample": "“你没做错事，别道歉。”",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16724",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 62,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18969"
+      ],
+      "jp": "「だが、いつまでも警察に言わないというわけにもいかないだろう」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "“不过，也不能一直不告诉警察吧。”",
+      "xbox360_old_zh_sample": "“不过，也不能一直不告诉警察吧。”",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16725",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 88,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18970"
+      ],
+      "jp": "「診察を進め、君たちに何があったのかわかるようであれば、その時、またどうするか考えよう」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "“继续检查，如果能知道你们发生了什么，那时候再考虑怎么办。”",
+      "xbox360_old_zh_sample": "“继续检查，如果能知道你们发生了什么，那时候再考虑怎么办。”",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16726",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 84,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18971"
+      ],
+      "jp": "「無実なら、堂々としていればいい。もし……違う場合は、その時は君たちの意思に任せる」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「如果你是无辜的，就坦然面对。如果……不是的话，那就听从你们的意愿吧」",
+      "xbox360_old_zh_sample": "「如果你是无辜的，就坦然面对。如果……不是的话，那就听从你们的意愿吧」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16727",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 92,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18972"
+      ],
+      "jp": "「多重人格という病の人間のうちのひとつの人格が犯人であった場合、裁判でどうなるかわからない」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「如果多重人格中的某个性格是犯人，审判结果就无法预料」",
+      "xbox360_old_zh_sample": "「如果多重人格中的某个性格是犯人，审判结果就无法预料」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16728",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 50,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18974"
+      ],
+      "jp": "「それ以前に……私もヒナコと同じことを思っている」",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "「在此之前……我也和雏子有同样的想法」",
+      "xbox360_old_zh_sample": "「在此之前……我也和雏子有同样的想法」",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16729",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 76,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18977"
+      ],
+      "jp": "ジンナイ先生が、笑う。\nヒナコさんが笑う。\nとても頼もしい二人の笑顔を見て……",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "阵内老师笑了，雏子也笑\n了。看到这两人充满\n信心的笑容……",
+      "xbox360_old_zh_sample": "阵内老师笑了，雏子也笑\n了。看到这两人充满\n信心的笑容……",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16730",
+      "platform": "both",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 26,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18978"
+      ],
+      "jp": "僕はまた、泣いてしまった。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "我又哭了。",
+      "xbox360_old_zh_sample": "我又哭了。",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16731",
+      "platform": "ps3_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 64,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 0,
+      "stable_ids": [
+        "D6_18979"
+      ],
+      "jp": "トロフィーをチェックしています。本体の電源を切らないでください。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "正在检查奖杯。请不要关闭主机电源。",
+      "xbox360_old_zh_sample": null,
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16732",
+      "platform": "ps3_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 164,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 0,
+      "stable_ids": [
+        "D6_18980"
+      ],
+      "jp": "ハードディスクの空き容量が不足しています。\r\nトロフィーデータを作成するためには、空き容量が４ＭＢ以上必要です。\r\nゲームを終了して、必要な空き容量を確保してください。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "硬盘可用空间不足。　　　　　　　　　　　　\r\n创建奖杯数据需要至少４ＭＢ可用空间。　　　　　　　　　　　　　　　\r\n请退出游戏，腾出所需空间。",
+      "xbox360_old_zh_sample": null,
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16733",
+      "platform": "ps3_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 80,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 0,
+      "stable_ids": [
+        "D6_18981"
+      ],
+      "jp": "トロフィーデータのロードに失敗しました。\r\nゲームを終了して、やりなおして下さい。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "加载奖杯数据失败。　　　　　　　　　　　\r\n请退出游戏，重新尝试。",
+      "xbox360_old_zh_sample": null,
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16734",
+      "platform": "ps3_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 36,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 0,
+      "stable_ids": [
+        "D6_18982"
+      ],
+      "jp": "システムデータをチェックしています。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "正在检查系统数据。",
+      "xbox360_old_zh_sample": null,
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16735",
+      "platform": "ps3_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 64,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 0,
+      "stable_ids": [
+        "D6_18983"
+      ],
+      "jp": "このシステムデータは別のユーザーのものです。ゲームを終了して、『",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "该系统数据是其他用户的。请退出游戏，　　　　　　　　　　　　　『",
+      "xbox360_old_zh_sample": null,
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16736",
+      "platform": "ps3_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 36,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 0,
+      "stable_ids": [
+        "D6_18984"
+      ],
+      "jp": "』のセーブデータを削除してください。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "』删除的存档数据。",
+      "xbox360_old_zh_sample": null,
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16737",
+      "platform": "ps3_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 56,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 0,
+      "stable_ids": [
+        "D6_18985"
+      ],
+      "jp": "このままゲームを開始すると、トロフィーを取得できません。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "如果继续开始游戏，将无法获得奖杯。",
+      "xbox360_old_zh_sample": null,
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16738",
+      "platform": "ps3_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 64,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 0,
+      "stable_ids": [
+        "D6_18986"
+      ],
+      "jp": "システムデータが存在しないため、\r\n初期状態でゲームを開始します。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "未找到系统数据，　　　　　　　　\r\n将以初始状态开始游戏。",
+      "xbox360_old_zh_sample": null,
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16739",
+      "platform": "ps3_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 58,
+      "ps3_occurrences": 2,
+      "xbox360_occurrences": 0,
+      "stable_ids": [
+        "D6_18987",
+        "D6_18989"
+      ],
+      "jp": "システムデータが破損しています。\r\nもう一度読み込みますか？",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "系统数据已损坏。　　　　　　　　\r\n要再加载一次吗？",
+      "xbox360_old_zh_sample": null,
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16740",
+      "platform": "both",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 28,
+      "ps3_occurrences": 3,
+      "xbox360_occurrences": 5,
+      "stable_ids": [
+        "D6_18988",
+        "D6_18990",
+        "D6_18992",
+        "D6_19011",
+        "D6_19013"
+      ],
+      "jp": "初期状態でゲームを開始します",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "将以初始状态开始游戏",
+      "xbox360_old_zh_sample": "将以初始状态开始游戏",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16741",
+      "platform": "ps3_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 64,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 0,
+      "stable_ids": [
+        "D6_18991"
+      ],
+      "jp": "システムデータのロードに失敗しました。\r\nもう一度読み込みますか？",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "系统数据加载失败。　　　　　　　　　　\r\n要再加载一次吗？",
+      "xbox360_old_zh_sample": null,
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16742",
+      "platform": "both",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 74,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18993"
+      ],
+      "jp": "システムデータを保存しますか？\r\n保存しない場合、現在のデータは失われます。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "要保存系统数据吗？　　　　　　\r\n如果不保存，当前的数据将会丢失。",
+      "xbox360_old_zh_sample": "要保存系统数据吗？　　　　　　\r\n如果不保存，当前的数据将会丢失。",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16743",
+      "platform": "both",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 74,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18994"
+      ],
+      "jp": "システムデータが破損しています。\r\n破損したシステムデータに上書きしますか？",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "系统数据已损坏。　　　　　　　　\r\n要覆盖损坏的系统数据吗？",
+      "xbox360_old_zh_sample": "系统数据已损坏。　　　　　　　　\r\n要覆盖损坏的系统数据吗？",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16744",
+      "platform": "ps3_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 100,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 0,
+      "stable_ids": [
+        "D6_18995"
+      ],
+      "jp": "別のユーザーのシステムデータが既に存在します。\r\nこのデータに自分のセーブデータとして上書きしますか？",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "这里已有其他用户的系统数据。　　　　　　　　　\r\n要用自己的数据覆盖吗？",
+      "xbox360_old_zh_sample": null,
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16745",
+      "platform": "both",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 50,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18996"
+      ],
+      "jp": "システムデータが既に存在します。\r\n上書きしますか？",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "系统数据已经存在。　　　　　　　\r\n确定覆盖吗？",
+      "xbox360_old_zh_sample": "系统数据已经存在。　　　　　　　\r\n确定覆盖吗？",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16746",
+      "platform": "both",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 88,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18998"
+      ],
+      "jp": "システムデータの保存に失敗しました。\r\n空き容量が不足しています。\r\nもう一度保存しますか？",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "系统数据保存失败。　　　　　　　　　\r\n可用空间不足。　　　　　　\r\n要再次尝试保存吗？",
+      "xbox360_old_zh_sample": "系统数据保存失败。　　　　　　　　　\r\n可用空间不足。　　　　　　\r\n要再次尝试保存吗？",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16747",
+      "platform": "both",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 60,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_18999"
+      ],
+      "jp": "システムデータの保存に失敗しました。\r\nもう一度保存しますか？",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "系统数据保存失败。　　　　　　　　　\r\n要再试一次保存吗？",
+      "xbox360_old_zh_sample": "系统数据保存失败。　　　　　　　　　\r\n要再试一次保存吗？",
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16748",
+      "platform": "xbox360_only",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 126,
+      "ps3_occurrences": 0,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_19000"
+      ],
+      "jp": "どうしてかわからないのが、自分でももどかしい。\nだけど、ここは勘に頼っておこう。\n話の流れ次第では、してもいいかもしれないし……",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": null,
+      "xbox360_old_zh_sample": "どうしてかわからないのが、“犹豫ももどかしい。\n“不过，这里还是靠直觉吧。”　　\n“根据谈话的进展，或许可以说。もしれないし……",
+      "ps3_old_zh_issues_union": [],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified",
+        "mixed_jp_hiragana_residual"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16749",
+      "platform": "xbox360_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 124,
+      "ps3_occurrences": 0,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_19001"
+      ],
+      "jp": "サインインされていません。\r\nこのままゲームを始めるとプレイデータを保存することが\r\nできなくなりますが、このまま開始しますか？",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": null,
+      "xbox360_old_zh_sample": "当前尚未登录。　　　　　　\r\n继续游戏将无法保存进度。　　　　　　　　　　　　　　\r\n仍要开始游戏吗？",
+      "ps3_old_zh_issues_union": [],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16750",
+      "platform": "xbox360_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 62,
+      "ps3_occurrences": 0,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_19002"
+      ],
+      "jp": "プレイデータを保存するストレージデバイスを選択してください。『",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": null,
+      "xbox360_old_zh_sample": "请选择保存游戏数据的位置。『",
+      "ps3_old_zh_issues_union": [],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16751",
+      "platform": "xbox360_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 68,
+      "ps3_occurrences": 0,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_19003"
+      ],
+      "jp": "』のデータを保存するためには約１３Ｍバイト以上の空き容量が必要です。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": null,
+      "xbox360_old_zh_sample": "』的存档需要约１３ＭＢ以上可用空间。",
+      "ps3_old_zh_issues_union": [],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16752",
+      "platform": "xbox360_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 102,
+      "ps3_occurrences": 0,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_19004"
+      ],
+      "jp": "選択されたデバイスが見つかりませんでした。もう一度プレイデータを保存するデバイスを選択してください。『",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": null,
+      "xbox360_old_zh_sample": "未找到所选存储位置。请重新选择保存游戏数据的位置。『",
+      "ps3_old_zh_issues_union": [],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16753",
+      "platform": "xbox360_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 64,
+      "ps3_occurrences": 0,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_19005"
+      ],
+      "jp": "』のデータを保存するためには約１３Ｍバイトの空き容量が必要です。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": null,
+      "xbox360_old_zh_sample": "』的存档需要约１３ＭＢ可用空间。",
+      "ps3_old_zh_issues_union": [],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16754",
+      "platform": "xbox360_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 154,
+      "ps3_occurrences": 0,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_19006"
+      ],
+      "jp": "選択されたストレージデバイスの空き容量が不足しています。\r\nこのままゲームを始めるとプレイデータを保存することが\r\nできなくなりますが、このまま開始しますか？",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": null,
+      "xbox360_old_zh_sample": "所选存储位置的可用空间不足。　　　　　　　　　　　　　　\r\n继续游戏将无法保存进度。　　　　　　　　　　　　　　\r\n仍要开始游戏吗？",
+      "ps3_old_zh_issues_union": [],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16755",
+      "platform": "xbox360_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 138,
+      "ps3_occurrences": 0,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_19007"
+      ],
+      "jp": "ストレージデバイスが選択されていません。\r\nこのままゲームを始めるとプレイデータを保存することが\r\nできなくなりますが、このまま開始しますか？",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": null,
+      "xbox360_old_zh_sample": "尚未选择存储位置。　　　　　　　　　　　\r\n继续游戏将无法保存进度。　　　　　　　　　　　　　　\r\n仍要开始游戏吗？",
+      "ps3_old_zh_issues_union": [],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16756",
+      "platform": "xbox360_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 88,
+      "ps3_occurrences": 0,
+      "xbox360_occurrences": 2,
+      "stable_ids": [
+        "D6_19008",
+        "D6_19012"
+      ],
+      "jp": "選択されたデバイスからのプレイデータの読み込みに失敗しました。\r\nもう一度読み込みますか？",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": null,
+      "xbox360_old_zh_sample": "读取所选位置的游戏数据失败。　　　　　　　　　　　　　　　　　\r\n要再次尝试读取吗？",
+      "ps3_old_zh_issues_union": [],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16757",
+      "platform": "xbox360_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 78,
+      "ps3_occurrences": 0,
+      "xbox360_occurrences": 2,
+      "stable_ids": [
+        "D6_19009",
+        "D6_19010"
+      ],
+      "jp": "選択されたデバイスのシステムデータが破損しています。\r\nもう一度読み込みますか？",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": null,
+      "xbox360_old_zh_sample": "所选位置的系统数据已损坏。　　　　　　　　　　　　　\r\n要再次尝试读取吗？",
+      "ps3_old_zh_issues_union": [],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    }
+  ]
+}

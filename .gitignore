@@ -1,0 +1,70 @@
+# Copyrighted game images, discs, archives, executables, and fonts (NEVER commit)
+*.iso
+*.rio
+*.ici
+*.xex
+*.bin
+*.rfr
+*.xpr
+*.trp
+*.sfo
+*.edat
+*.self
+*.sprx
+*.pup
+*.PUP
+
+# Exported media assets (images / videos / audio)
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.tga
+*.dds
+*.avi
+*.wmv
+*.mp4
+*.wav
+*.ogg
+*.adx
+*.at3
+
+# Compiled binaries and reverse-engineering dumps
+*.exe
+*.dll
+*.pdb
+*.obj
+*.o
+*.so
+*.idc
+disasm_*.txt
+default_base*
+default_unpacked*
+
+# Secrets and local environment configuration
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*secret*
+*token*
+credentials.json
+
+# Large derived location tables (reproducible from clean discs + tools)
+bilingual_handoff/
+disorder6_full_jp_cn_handoff.json
+disorder6_name_cards_locations.json
+disorder6_unique_jp_cn_handoff.json
+
+# Python / OS / IDE caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+tmp/
+_tmp*/

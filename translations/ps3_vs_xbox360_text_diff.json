@@ -1,0 +1,525 @@
+{
+  "project": "DISORDER6",
+  "schema_version": "3.0-byte-exact-pascal-verified",
+  "generated_at": "2026-12-12 13:09:19",
+  "summary": {
+    "shared_unique_jp": 16735,
+    "ps3_only_unique_jp": 12,
+    "xbox360_only_unique_jp": 10
+  },
+  "ps3_only": [
+    {
+      "uid": "D6U_05073",
+      "platform": "ps3_only",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 126,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 0,
+      "stable_ids": [
+        "D6_05508"
+      ],
+      "jp": "どうしてかわからないのが、自分でももどしかい。\nだけど、ここは勘に頼っておこう。\n話の流れ次第では、してもいいかもしれないし……",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "どうしてかわからないのが、“犹豫ももどしかい。\n“不过，这里还是靠直觉吧。”　　\n“根据谈话的进展，或许可以说。もしれないし……",
+      "xbox360_old_zh_sample": null,
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified",
+        "mixed_jp_hiragana_residual"
+      ],
+      "xbox360_old_zh_issues_union": [],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16731",
+      "platform": "ps3_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 64,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 0,
+      "stable_ids": [
+        "D6_18979"
+      ],
+      "jp": "トロフィーをチェックしています。本体の電源を切らないでください。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "正在检查奖杯。请不要关闭主机电源。",
+      "xbox360_old_zh_sample": null,
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16732",
+      "platform": "ps3_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 164,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 0,
+      "stable_ids": [
+        "D6_18980"
+      ],
+      "jp": "ハードディスクの空き容量が不足しています。\r\nトロフィーデータを作成するためには、空き容量が４ＭＢ以上必要です。\r\nゲームを終了して、必要な空き容量を確保してください。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "硬盘可用空间不足。　　　　　　　　　　　　\r\n创建奖杯数据需要至少４ＭＢ可用空间。　　　　　　　　　　　　　　　\r\n请退出游戏，腾出所需空间。",
+      "xbox360_old_zh_sample": null,
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16733",
+      "platform": "ps3_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 80,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 0,
+      "stable_ids": [
+        "D6_18981"
+      ],
+      "jp": "トロフィーデータのロードに失敗しました。\r\nゲームを終了して、やりなおして下さい。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "加载奖杯数据失败。　　　　　　　　　　　\r\n请退出游戏，重新尝试。",
+      "xbox360_old_zh_sample": null,
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16734",
+      "platform": "ps3_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 36,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 0,
+      "stable_ids": [
+        "D6_18982"
+      ],
+      "jp": "システムデータをチェックしています。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "正在检查系统数据。",
+      "xbox360_old_zh_sample": null,
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16735",
+      "platform": "ps3_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 64,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 0,
+      "stable_ids": [
+        "D6_18983"
+      ],
+      "jp": "このシステムデータは別のユーザーのものです。ゲームを終了して、『",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "该系统数据是其他用户的。请退出游戏，　　　　　　　　　　　　　『",
+      "xbox360_old_zh_sample": null,
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16736",
+      "platform": "ps3_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 36,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 0,
+      "stable_ids": [
+        "D6_18984"
+      ],
+      "jp": "』のセーブデータを削除してください。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "』删除的存档数据。",
+      "xbox360_old_zh_sample": null,
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16737",
+      "platform": "ps3_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 56,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 0,
+      "stable_ids": [
+        "D6_18985"
+      ],
+      "jp": "このままゲームを開始すると、トロフィーを取得できません。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "如果继续开始游戏，将无法获得奖杯。",
+      "xbox360_old_zh_sample": null,
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16738",
+      "platform": "ps3_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 64,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 0,
+      "stable_ids": [
+        "D6_18986"
+      ],
+      "jp": "システムデータが存在しないため、\r\n初期状態でゲームを開始します。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "未找到系统数据，　　　　　　　　\r\n将以初始状态开始游戏。",
+      "xbox360_old_zh_sample": null,
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16739",
+      "platform": "ps3_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 58,
+      "ps3_occurrences": 2,
+      "xbox360_occurrences": 0,
+      "stable_ids": [
+        "D6_18987",
+        "D6_18989"
+      ],
+      "jp": "システムデータが破損しています。\r\nもう一度読み込みますか？",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "系统数据已损坏。　　　　　　　　\r\n要再加载一次吗？",
+      "xbox360_old_zh_sample": null,
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16741",
+      "platform": "ps3_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 64,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 0,
+      "stable_ids": [
+        "D6_18991"
+      ],
+      "jp": "システムデータのロードに失敗しました。\r\nもう一度読み込みますか？",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "系统数据加载失败。　　　　　　　　　　\r\n要再加载一次吗？",
+      "xbox360_old_zh_sample": null,
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16744",
+      "platform": "ps3_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 100,
+      "ps3_occurrences": 1,
+      "xbox360_occurrences": 0,
+      "stable_ids": [
+        "D6_18995"
+      ],
+      "jp": "別のユーザーのシステムデータが既に存在します。\r\nこのデータに自分のセーブデータとして上書きしますか？",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": "这里已有其他用户的系统数据。　　　　　　　　　\r\n要用自己的数据覆盖吗？",
+      "xbox360_old_zh_sample": null,
+      "ps3_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "xbox360_old_zh_issues_union": [],
+      "new_zh": "",
+      "review_status": "pending"
+    }
+  ],
+  "xbox360_only": [
+    {
+      "uid": "D6U_16748",
+      "platform": "xbox360_only",
+      "categories": [
+        "dialogue"
+      ],
+      "min_byte_budget": 126,
+      "ps3_occurrences": 0,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_19000"
+      ],
+      "jp": "どうしてかわからないのが、自分でももどかしい。\nだけど、ここは勘に頼っておこう。\n話の流れ次第では、してもいいかもしれないし……",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": null,
+      "xbox360_old_zh_sample": "どうしてかわからないのが、“犹豫ももどかしい。\n“不过，这里还是靠直觉吧。”　　\n“根据谈话的进展，或许可以说。もしれないし……",
+      "ps3_old_zh_issues_union": [],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified",
+        "mixed_jp_hiragana_residual"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16749",
+      "platform": "xbox360_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 124,
+      "ps3_occurrences": 0,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_19001"
+      ],
+      "jp": "サインインされていません。\r\nこのままゲームを始めるとプレイデータを保存することが\r\nできなくなりますが、このまま開始しますか？",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": null,
+      "xbox360_old_zh_sample": "当前尚未登录。　　　　　　\r\n继续游戏将无法保存进度。　　　　　　　　　　　　　　\r\n仍要开始游戏吗？",
+      "ps3_old_zh_issues_union": [],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16750",
+      "platform": "xbox360_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 62,
+      "ps3_occurrences": 0,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_19002"
+      ],
+      "jp": "プレイデータを保存するストレージデバイスを選択してください。『",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": null,
+      "xbox360_old_zh_sample": "请选择保存游戏数据的位置。『",
+      "ps3_old_zh_issues_union": [],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16751",
+      "platform": "xbox360_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 68,
+      "ps3_occurrences": 0,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_19003"
+      ],
+      "jp": "』のデータを保存するためには約１３Ｍバイト以上の空き容量が必要です。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": null,
+      "xbox360_old_zh_sample": "』的存档需要约１３ＭＢ以上可用空间。",
+      "ps3_old_zh_issues_union": [],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16752",
+      "platform": "xbox360_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 102,
+      "ps3_occurrences": 0,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_19004"
+      ],
+      "jp": "選択されたデバイスが見つかりませんでした。もう一度プレイデータを保存するデバイスを選択してください。『",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": null,
+      "xbox360_old_zh_sample": "未找到所选存储位置。请重新选择保存游戏数据的位置。『",
+      "ps3_old_zh_issues_union": [],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16753",
+      "platform": "xbox360_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 64,
+      "ps3_occurrences": 0,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_19005"
+      ],
+      "jp": "』のデータを保存するためには約１３Ｍバイトの空き容量が必要です。",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": null,
+      "xbox360_old_zh_sample": "』的存档需要约１３ＭＢ可用空间。",
+      "ps3_old_zh_issues_union": [],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16754",
+      "platform": "xbox360_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 154,
+      "ps3_occurrences": 0,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_19006"
+      ],
+      "jp": "選択されたストレージデバイスの空き容量が不足しています。\r\nこのままゲームを始めるとプレイデータを保存することが\r\nできなくなりますが、このまま開始しますか？",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": null,
+      "xbox360_old_zh_sample": "所选存储位置的可用空间不足。　　　　　　　　　　　　　　\r\n继续游戏将无法保存进度。　　　　　　　　　　　　　　\r\n仍要开始游戏吗？",
+      "ps3_old_zh_issues_union": [],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16755",
+      "platform": "xbox360_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 138,
+      "ps3_occurrences": 0,
+      "xbox360_occurrences": 1,
+      "stable_ids": [
+        "D6_19007"
+      ],
+      "jp": "ストレージデバイスが選択されていません。\r\nこのままゲームを始めるとプレイデータを保存することが\r\nできなくなりますが、このまま開始しますか？",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": null,
+      "xbox360_old_zh_sample": "尚未选择存储位置。　　　　　　　　　　　\r\n继续游戏将无法保存进度。　　　　　　　　　　　　　　\r\n仍要开始游戏吗？",
+      "ps3_old_zh_issues_union": [],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16756",
+      "platform": "xbox360_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 88,
+      "ps3_occurrences": 0,
+      "xbox360_occurrences": 2,
+      "stable_ids": [
+        "D6_19008",
+        "D6_19012"
+      ],
+      "jp": "選択されたデバイスからのプレイデータの読み込みに失敗しました。\r\nもう一度読み込みますか？",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": null,
+      "xbox360_old_zh_sample": "读取所选位置的游戏数据失败。　　　　　　　　　　　　　　　　　\r\n要再次尝试读取吗？",
+      "ps3_old_zh_issues_union": [],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    },
+    {
+      "uid": "D6U_16757",
+      "platform": "xbox360_only",
+      "categories": [
+        "system_save_ui"
+      ],
+      "min_byte_budget": 78,
+      "ps3_occurrences": 0,
+      "xbox360_occurrences": 2,
+      "stable_ids": [
+        "D6_19009",
+        "D6_19010"
+      ],
+      "jp": "選択されたデバイスのシステムデータが破損しています。\r\nもう一度読み込みますか？",
+      "old_zh_trusted": false,
+      "ps3_old_zh_sample": null,
+      "xbox360_old_zh_sample": "所选位置的系统数据已损坏。　　　　　　　　　　　　　\r\n要再次尝试读取吗？",
+      "ps3_old_zh_issues_union": [],
+      "xbox360_old_zh_issues_union": [
+        "machine_translation_unverified"
+      ],
+      "new_zh": "",
+      "review_status": "pending"
+    }
+  ]
+}

@@ -1,0 +1,523 @@
+{
+  "generated_at": "2026-12-12 11:36:28",
+  "duration_sec": 24.4,
+  "ps3": {
+    "ps3_iso_path": "E:\\DISORDER6_合集\\原版游戏_PS3\\Disorder 6 (Japan).iso",
+    "ps3_iso_size": 1743126528,
+    "ps3_iso_sha256": "1b0c7b7efbcb211a22cd6b6f1593b245ebba65aa59f66b38fc2459948f49db15",
+    "ps3_iso_encrypted": false,
+    "sample_magics": {
+      "PS3_GAME/PARAM.SFO": "0050534601010000d400000050010000",
+      "PS3_GAME/USRDIR/EBOOT.BIN": "5343450000000002001c000100000410",
+      "PS3_GAME/USRDIR/disorder6.rio": "10fa9568c330f28910cf384c0e39ef44"
+    },
+    "iso_file_count": 70,
+    "old_dir_file_count": 69,
+    "sha256_matched_count": 69,
+    "mismatched": [],
+    "missing_in_old": [
+      {
+        "path": "PS3_UPDATE/PS3UPDAT.PUP",
+        "iso_size": 268435456,
+        "iso_sha256": "dcc4f407036a9ed291f606fb586e55635d3601b6dbeda5d1138c8360824c1a3d"
+      }
+    ],
+    "extra_in_old": [],
+    "iso_files": [
+      {
+        "path": "PS3_DISC.SFB",
+        "size": 1536,
+        "sha256": "bd18fc2e21cc1d961cf343d806558fae0060286020b81aa103f81f0f0e8bca9d"
+      },
+      {
+        "path": "PS3_GAME/ICON0.PNG",
+        "size": 58980,
+        "sha256": "52a904c18dff38ef6da05b54156edc1f4a0f60143e862e90923433ab92566a31"
+      },
+      {
+        "path": "PS3_GAME/LICDIR/LIC.DAT",
+        "size": 65536,
+        "sha256": "506c9af5ac768ade4bce9171048db29551185a619b4f31638150a16910f3282c"
+      },
+      {
+        "path": "PS3_GAME/PARAM.SFO",
+        "size": 1040,
+        "sha256": "2ce9d6560479cc525cf6e0a608247d929d3db1b9b14b5fb443ccbf9338f2deec"
+      },
+      {
+        "path": "PS3_GAME/PIC1.PNG",
+        "size": 2967101,
+        "sha256": "daf7c72cfc5e48add07bcd24963b5dbb3a1fb5a7e626b895c92fe8c9df19bcb9"
+      },
+      {
+        "path": "PS3_GAME/PS3LOGO.DAT",
+        "size": 5120,
+        "sha256": "e08430957ac3f4ee719dc2ed04d3443c395dd3b997d8f34f68a1b5c37d92f425"
+      },
+      {
+        "path": "PS3_GAME/TROPDIR/NPWR04716_00/TROPHY.TRP",
+        "size": 2871424,
+        "sha256": "b07034e93d4adaf80fb3cbd4da569caee976bb8499fc4cae5f49926af92472f1"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/DF_CHYUMARUGOTHIC%#30%$-B%$-A.rfr",
+        "size": 3055562,
+        "sha256": "dd67955a5e06d8ee7aafb34d99a440e10e73a2524f84e29787c2c5b4d480b3d9"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/DF_KAKOUMINCHOW5%#30%$-B%$-A.rfr",
+        "size": 3208602,
+        "sha256": "a00b9a80f87b40e568bc278e7fa1d3888de8be07ca93ed1dc65fe03850b8887a"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/EBOOT.BIN",
+        "size": 4432116,
+        "sha256": "a54024c413d291f4e865b07f08377ace09568350a7a7133ea1314f1a926a086e"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/SAVEICON/BLJM61067/ICON0.PNG",
+        "size": 58980,
+        "sha256": "52a904c18dff38ef6da05b54156edc1f4a0f60143e862e90923433ab92566a31"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/UUCT_NL.RIO",
+        "size": 1237,
+        "sha256": "e2a9f4361a0bab76d21400a73bbb40910531c8ed63421095138de9f0eeff29a7"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/disorder6.rio",
+        "size": 990576236,
+        "sha256": "a9200834f1fa17e3a4916cab838b43482d5daa277076426685bad6d8aec2ebd2"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/disorder6.rio.ici",
+        "size": 4360,
+        "sha256": "ecf6520bcee25de11ec6f784baa3c85e9dee7372e9c9555be7e8aeb4be825bc2"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/movie/END01.avi",
+        "size": 194309110,
+        "sha256": "aa87b448e9f27bcce0a7ca6f986ef80b68465bb33455631a8ed233cee32ab0e9"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/movie/END02.avi",
+        "size": 148254954,
+        "sha256": "ab828a5d86bd9ac518b680483a59ffabdaa939885e2b8206a57232c1b584bdf4"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/movie/OP01.avi",
+        "size": 123537064,
+        "sha256": "349c7e1dfa7db06f38a22c5defccff06e9957ffaf7d5416df4fbcd0b3f693dab"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/nl_am_11.rip",
+        "size": 1911,
+        "sha256": "d6340e2415697d92d4af6b9279c77a787afe8ea9e39a8630b02b76092d607c9b"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/nl_am_22.rip",
+        "size": 1929,
+        "sha256": "478f1da23fd81a37dc0956e50b64e983f5f1553c3504e9168ac7165ee794bb16"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/nl_am_33.rip",
+        "size": 1933,
+        "sha256": "6afd3d676341b02b472d5fcb0010fe247f3336ed908566995fc0c210901052d9"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/nl_am_44.rip",
+        "size": 1897,
+        "sha256": "95cccabf7f0c6fccb328a0eea76a2523b50bbf21260b6592204802b90c9ed4a2"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsNonTexture2D.cgelf",
+        "size": 726,
+        "sha256": "bfac08b0b6f87ef87f06d3f57ca8d96bb056330decb152504550a39571f5b634"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsNonTexture3D.cgelf",
+        "size": 726,
+        "sha256": "8ddb07dd2fef287590343cca1435fe291afbd86741e330c30522cf76695534d9"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsParticle_UseTexture.cgelf",
+        "size": 966,
+        "sha256": "ed8c11c05f04d7679024c5237629afdf1607e5199dfec5f366d087a2e184bc69"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsParticle_VertexCollar.cgelf",
+        "size": 782,
+        "sha256": "0915dfbe4242ba58fd834a6dc1900e4d48dbdc97c5d073fb2a37f0c1cb2e20a4"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsPolDraw_Char_Fog_Alpha.cgelf",
+        "size": 1042,
+        "sha256": "c2970a7538d0a364d72f4547cf20cb2c63ae1d8c9d4508381ca77dbd30b26f9a"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsPolDraw_Char_Fog_DisregardPixelAlpha_OpacityOnly.cgelf",
+        "size": 944,
+        "sha256": "65ea6891fb64c96eaacd68c4a003c090b1a8e36a5ae5a9911632d19de16f4b3f"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsPolDraw_Fog_Gouraud.cgelf",
+        "size": 700,
+        "sha256": "6de731e6e2f356feb58725588dfce582edc5355438ce996f56574f3e98e05404"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsPolDraw_Fog_Texture.cgelf",
+        "size": 1004,
+        "sha256": "d94662137094297015cbb8e0fb3dd1f9d6d45715447bb804d763af3a17d10db7"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsUseFontTexture2D.cgelf",
+        "size": 928,
+        "sha256": "c85132a7c4f21494ccc5875ca2532a7d6f05c5c1240e172df264455462e4dc5c"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsUseTexture2D.cgelf",
+        "size": 1152,
+        "sha256": "15c6c3df69f6e51950ff4730711be133bae99f30aba75105b257003f29d77922"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsUseTexture2D_Alpha_Z_Bg.cgelf",
+        "size": 876,
+        "sha256": "cf5ca1403e42b872efb47355e5312af8b2b3d0f98500a2ef4870bf0c71d36416"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsUseTexture2D_DiagonalFisheyeLens.cgelf",
+        "size": 2258,
+        "sha256": "400e6e0e72ec9a32fc3e2a92ac7c74ce8d5920d408cdc5a6d2bc720de6a72c55"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsUseTexture2D_Dis_Alpha_UvClip.cgelf",
+        "size": 892,
+        "sha256": "7b007ea47f86c071e4c7967625e0760a3a5b295c0bd17f5e005f5d2e74889f9c"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsUseTexture2D_DisregardPixelAlpha_OpacityOnly.cgelf",
+        "size": 830,
+        "sha256": "eb6e5992ad406fdd3dc9113baf38a2637fc45264b898f5a3ca02f486c6681bcf"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsUseTexture2D_FadeCarten_D2U.cgelf",
+        "size": 1008,
+        "sha256": "f4fba79f1766dfd963141d847463e6accff707784b2c8b460934096c172c5b41"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsUseTexture2D_FadeCarten_L2R.cgelf",
+        "size": 910,
+        "sha256": "1a75a550156fe87e05a63d4c01a0167095450a2e70fcbf62deecb09af9ff21a2"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsUseTexture2D_FadeCarten_R2L.cgelf",
+        "size": 944,
+        "sha256": "8377a172c871d3cfe6b771f1b6d8547d4aad4cf6bbbc2f9676f684a2bac13e5c"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsUseTexture2D_FadeCarten_U2D.cgelf",
+        "size": 944,
+        "sha256": "9d8aa2e61543b4f88c4962113c1de45a6cb8850f8b91745ee0471ce8d242033c"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsUseTexture2D_FadeInvert.cgelf",
+        "size": 1008,
+        "sha256": "68ce098d4ba8e221b08565e21f63d5011029133f4b7f93d99ea3024cbac13813"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsUseTexture2D_FadeMozaik.cgelf",
+        "size": 1384,
+        "sha256": "f8b00c26ec95c10e5ab0d1da9804d68749a0c7ea517e65a2374017decf743976"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsUseTexture2D_FadeMulHorz.cgelf",
+        "size": 1444,
+        "sha256": "fc011364867bf11c9dfbf5aaa21543df78cad1d23bf1080b7a8ace39ccce3dbe"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsUseTexture2D_FadeXsCircleRaster.cgelf",
+        "size": 1924,
+        "sha256": "b8c385177b2f30766caffd3b7c341ccd8e9e2267add400a93ffb94ec212ecf3b"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsUseTexture2D_FadeXsHRasterHOffset.cgelf",
+        "size": 1338,
+        "sha256": "197149cb6264d8edb91d17658a072542e336ddaa3eca22aadb302cbfa1e07ba7"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsUseTexture2D_FadeXsRasterNoize0.cgelf",
+        "size": 2014,
+        "sha256": "87c3e7f00d4783ff4dfe2e75caf192d37dd2035f41da6baad64c56500563ae5a"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsUseTexture2D_FadeXsRasterNoize3.cgelf",
+        "size": 1574,
+        "sha256": "6ff5abe0a52dbfda1818822bd233982d70083ebe27c6731e5e16e5cd78256378"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsUseTexture2D_FadeXsRasterNoize6.cgelf",
+        "size": 2316,
+        "sha256": "34a53b73cbb723d705916d23f041f01b05baa5fc90550403aee4bbb01b4c8bbd"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsUseTexture2D_FadeXsRasterNoize8.cgelf",
+        "size": 1506,
+        "sha256": "285d5cab28d0a1b4b323ddd1efa42ff9234244662ac2e59cd28125f4adce661a"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsUseTexture2D_FadeXsRasterNoize9.cgelf",
+        "size": 2504,
+        "sha256": "64b474d683c34e36008382f86a371d93fed66e96ceb78492398bbfe08a66c0e3"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsUseTexture2D_FadeXsSqrRaster_HRasterV_VRasterH.cgelf",
+        "size": 1454,
+        "sha256": "4d3d663c4965faaa69738768f7b11587562185d22a598fcf1cb05829e3ccb187"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsUseTexture2D_FadeXsSrcRotate.cgelf",
+        "size": 1938,
+        "sha256": "565c91adbc70a93ccf5ad8d67d4da7200e809dde289cf55dcfe4476a5f8dd39f"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsUseTexture2D_LumMulAddFog_UvClip.cgelf",
+        "size": 1238,
+        "sha256": "2771f6f52f5f29a7f0bb6e81a05bbfbe6b6bb5c1b6410d739c683e2645e38c94"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsUseTexture2D_Movie_FillTexture.cgelf",
+        "size": 814,
+        "sha256": "7b5630e0f1ffd9697c1c5912e490b15afb406c183421454bfa183864fdccadb9"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsUseTexture2D_Movie_UnderAlphaMask.cgelf",
+        "size": 926,
+        "sha256": "f049d87eb5789f0daf88f625a657f41f504b288e03c6968fd9ea1537493810cd"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsUseTexture2D_MulLighting_FillColor.cgelf",
+        "size": 896,
+        "sha256": "aa161d467aa1909e713e22a3f42f84679cfab06d76028f204cc6b91ac305d392"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsUseTexture2D_MulLighting_MaskTexture.cgelf",
+        "size": 1010,
+        "sha256": "38ced0b9caf688d718a450203c8964d722fc66c6ade6de88a3a5b5467c9fb51f"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsUseTexture2D_PatternTransition.cgelf",
+        "size": 1016,
+        "sha256": "c1891b63fb9316ee58c2d54d66c70c57936da74151ed466fe3cf0081d99d813c"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsUseTexture2D_TelevisionWipe.cgelf",
+        "size": 1304,
+        "sha256": "8c3844b77b45b1fce4194574fcc84184b5174a08ee02802953a4b234d1419f95"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsUseTexture2D_Tile.cgelf",
+        "size": 976,
+        "sha256": "5d42a41c37c62599e3c704f09e14dd96d53ecc89a5414ae845ea9216b03317d3"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/fsUseTexture2D_XsHRasterHOffset.cgelf",
+        "size": 1938,
+        "sha256": "5ba8e3b63575ea791deeed9a7088dee3074a0f472bc253d77995013fa25114ab"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/vsNonTexture2D.cgelf",
+        "size": 788,
+        "sha256": "772fcaaa71f71b4f1ff8e75f291b72f2d71bff7d112740350506acf76b1d387e"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/vsNonTexture3D.cgelf",
+        "size": 984,
+        "sha256": "adb3a07e83bb53019e8ebd13b0e93b18be046b99ef11364f0982408d6b3a078b"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/vsParticle_Bullet_Bloom.cgelf",
+        "size": 1092,
+        "sha256": "5582b1ccb80fba23aaef1b66e644778afe9cabc7ff8e9f11b6948248da95d3ab"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/vsParticle_UseTexture.cgelf",
+        "size": 932,
+        "sha256": "9f5e68db5516e99de7fad288edaa9abaca12ab6051eb25e8177d383851aaf1b9"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/vsParticle_VertexCollar.cgelf",
+        "size": 932,
+        "sha256": "3cc8323b91161ef90a9cb9378f31dde31dc25dff0db2a46850d15802e68b4728"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/vsPolDraw_Char_Fog_Alpha.cgelf",
+        "size": 932,
+        "sha256": "1133e810a4b3e4f149eda9e3751c5d9e627313458a701840b9bb4a9d27b2df1d"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/vsPolDraw_Fog_Gouraud.cgelf",
+        "size": 1164,
+        "sha256": "ce5e1967c30d635ad869600ee61e02d4a822a35351730c66bcc405ead104705e"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/vsPolDraw_Fog_Texture.cgelf",
+        "size": 1236,
+        "sha256": "3ece46de6127116ed78b2039d11b9f13e072424768c8bd9a673c60750da5721a"
+      },
+      {
+        "path": "PS3_GAME/USRDIR/shaders/vsUseTexture2D.cgelf",
+        "size": 876,
+        "sha256": "2d10d5557e9e9f677f1d2728eea91893cd70acd75e17b29d6beae7e441ae707c"
+      },
+      {
+        "path": "PS3_UPDATE/PS3UPDAT.PUP",
+        "size": 268435456,
+        "sha256": "dcc4f407036a9ed291f606fb586e55635d3601b6dbeda5d1138c8360824c1a3d"
+      }
+    ],
+    "old_dir_files": null
+  },
+  "xbox360": {
+    "xbox_iso_path": "E:\\DISORDER6_合集\\原版游戏_Xbox360\\Disorder 6 (Japan).iso",
+    "xbox_iso_size": 7838695424,
+    "xbox_iso_sha256": "15318aa9525f39234b496a66a33e71d0c1a0f14a3972fc17a9d76c79c56d95d5",
+    "xdvdfs_base_offset": "0xfd90000",
+    "xex_baseline_dir": "E:\\DISORDER6_合集\\00_干净基线\\Xbox360_XEX",
+    "file_count": 19,
+    "files": [
+      {
+        "path": "$SystemUpdate/su20076000_00000000",
+        "size": 11726848,
+        "sha256": "cddc0059279bd686a5d1b451375710ccbbe1029f3e098f2432878aa9921c085b",
+        "md5": "8ef699833e79a50613cca84585e7c59f",
+        "sector": 1066473
+      },
+      {
+        "path": "$SystemUpdate/system.manifest",
+        "size": 30980,
+        "sha256": "c9c0bb46f923108bca829aa147604145e4e6297aa18c20c289b18cb01e23fc78",
+        "md5": "bd0304ce3d19ceecaf41a669845c67b2",
+        "sector": 1072199
+      },
+      {
+        "path": "AvatarAssetPack",
+        "size": 13799424,
+        "sha256": "7159bf29cb70879b0b71eeb4e197c6b1e272a46d94d84629f1fddf09b737fe6d",
+        "md5": "c9465b61a52e65b1965702d16d6f3aca",
+        "sector": 1076713
+      },
+      {
+        "path": "Media/Fonts/Arial_16.xpr",
+        "size": 118796,
+        "sha256": "a81b97c5433a9ab633b5ea2cb06194d2a61e1b5b572d4eea76cc3a135460ad8f",
+        "md5": "8b08cefca9ec972949bbf4eccd3407f8",
+        "sector": 1083451
+      },
+      {
+        "path": "Media/resource.xpr",
+        "size": 2060,
+        "sha256": "12153e570278afe9125a29dbb9d42ab908179e77a64b5f95f619809228ae9eea",
+        "md5": "589d4d1d5e3cd2134c427749dab17a0e",
+        "sector": 1083510
+      },
+      {
+        "path": "game/movie/OP01.wmv",
+        "size": 121829912,
+        "sha256": "e63bc6beb1107e56217f34c5c576e6675c05759b318a1be418fb96bbb9bb35b1",
+        "md5": "56c764a2a371a376f69b8c23846f6564",
+        "sector": 1083513
+      },
+      {
+        "path": "game/movie/END02.wmv",
+        "size": 131804537,
+        "sha256": "4ec79d9848a8cd54606a58dba7644184250d07fefa7b4d5ead1fed7c74459fd9",
+        "md5": "34b51e768f3d8e4992af4a91e1330ec4",
+        "sector": 1143001
+      },
+      {
+        "path": "game/movie/END01.wmv",
+        "size": 174029888,
+        "sha256": "5fe1a58ae36feadcbb5b11e11fc5a0d956c39d3b8fe4be5e308718f083286011",
+        "md5": "270aabfedeaae26a5f1c0ce1f90c1c13",
+        "sector": 1207359
+      },
+      {
+        "path": "game/UUCT_NL.RIO",
+        "size": 1237,
+        "sha256": "e2a9f4361a0bab76d21400a73bbb40910531c8ed63421095138de9f0eeff29a7",
+        "md5": "559781af4e6a8666f8e0def69c23270c",
+        "sector": 1292335
+      },
+      {
+        "path": "game/nl_am_44.rip",
+        "size": 1897,
+        "sha256": "95cccabf7f0c6fccb328a0eea76a2523b50bbf21260b6592204802b90c9ed4a2",
+        "md5": "1ae836482e72e75080e5f1eb4c87515c",
+        "sector": 1292336
+      },
+      {
+        "path": "game/nl_am_33.rip",
+        "size": 1933,
+        "sha256": "6afd3d676341b02b472d5fcb0010fe247f3336ed908566995fc0c210901052d9",
+        "md5": "822576056a0e421c2789003d7469ed5a",
+        "sector": 1292337
+      },
+      {
+        "path": "game/nl_am_22.rip",
+        "size": 1929,
+        "sha256": "478f1da23fd81a37dc0956e50b64e983f5f1553c3504e9168ac7165ee794bb16",
+        "md5": "4384e9b6b2968ee1be20d2eb025b92a6",
+        "sector": 1292338
+      },
+      {
+        "path": "game/nl_am_11.rip",
+        "size": 1911,
+        "sha256": "d6340e2415697d92d4af6b9279c77a787afe8ea9e39a8630b02b76092d607c9b",
+        "md5": "5a2d2adfe1c4ef55a31a4d3f1a576264",
+        "sector": 1292339
+      },
+      {
+        "path": "game/disorder6.rio.ici",
+        "size": 4360,
+        "sha256": "93fece6545fe50ed44385f1e017c298c17f94461e33038a214308d65bc8f9086",
+        "md5": "6b2b36d64bfe3a44f1b3ebbbc088fba0",
+        "sector": 1292341
+      },
+      {
+        "path": "game/disorder6.rio",
+        "size": 990631244,
+        "sha256": "c4b91e148611d425b040f797ad826c6e45ded90072b00ce4ba2eca1ad2ef54ca",
+        "md5": "b149fe9feb82f75569f6260b65878533",
+        "sector": 1292344
+      },
+      {
+        "path": "game/DF_KAKOUMINCHOW5%#30%$-B%$-A.rfr",
+        "size": 3208602,
+        "sha256": "a00b9a80f87b40e568bc278e7fa1d3888de8be07ca93ed1dc65fe03850b8887a",
+        "md5": "462711080a2004317f436b632ca3df7a",
+        "sector": 1776051
+      },
+      {
+        "path": "game/DF_CHYUMARUGOTHIC%#30%$-B%$-A.rfr",
+        "size": 3055562,
+        "sha256": "dd67955a5e06d8ee7aafb34d99a440e10e73a2524f84e29787c2c5b4d480b3d9",
+        "md5": "eb98e38b6bcde1cbf602a9875c7a4bd1",
+        "sector": 1777618
+      },
+      {
+        "path": "nxeart",
+        "size": 3186688,
+        "sha256": "86136347cd0c5c7e509e11dc986cd198cf4b18a72dd70311572bdb79e4e72b98",
+        "md5": "9093149a74b287b75f4513af045eb3d5",
+        "sector": 1779110
+      },
+      {
+        "path": "default.xex",
+        "size": 6692864,
+        "sha256": "cf883fc795fea128bf4a2d43ef622a2902762ea3f142fc70926eb75e32aca225",
+        "md5": "7c4547fd0e4208842fc37d495f26275d",
+        "sector": 1780668
+      }
+    ]
+  }
+}
